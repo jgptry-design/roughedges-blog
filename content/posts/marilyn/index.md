@@ -50,6 +50,14 @@ We returned back to Henslers and had a mooch down some of the crawls. Later, aft
 
 The connection towards Bar Pot was as slightly awkward as always. We were soon at the turn off to Gaping Gill main chamber when we spied a red rope over a pool. This turned out to be Pool Traverse, something I'd only learned about when Ian Patrick wrote that he'd rigged it for the CPC winch meet. I'm glad I didn't have to rig it, it was smooth without an abundance of footholds and there weren't many bolts. There were some drilled holes but not big enough for 9 or 10mm rope, only what looked like 6mm cord. It wasn't very confidence inspiring.
 
+
+<figure style="text-align: center;">
+  <img src="pool_traverse-3.jpeg" 
+       alt="failed to load image" 
+       style="max-width: 100%; height: auto;">
+  <figcaption><i>Pool Traverse</i></figcaption>
+</figure>
+
 <figure style="text-align: center;">
   <img src="gg_main_chamber.jpeg" 
        alt="failed to load image" 
