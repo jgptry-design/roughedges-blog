@@ -8,7 +8,6 @@ tags:
   - caving
   - Peak-District
 ---
-
 # JH & Leviathan
 **30th September 2026**
 
