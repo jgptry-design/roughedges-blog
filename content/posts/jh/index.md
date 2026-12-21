@@ -12,7 +12,7 @@ tags:
 # James Hall Mine, Peak District
 **30th September 2025 with John Martin**
 
-This was the second time I'd been here and my memories were of less than ideal bolts, lots of dodgy deads and a general feeling off "can we go now".
+This was the second time I'd been here and my memories were of less than ideal bolts, lots of dodgy deads and a general feeling of "can we go now".
 
 Surprisingly my memories were correct. The rift pitch had rope rub, there were really dodgy looking deads everywhere and I had to constantly tell myself not to look all the hanging death. Well worth a visit.
 
