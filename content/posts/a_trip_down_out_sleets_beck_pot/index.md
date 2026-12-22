@@ -21,10 +21,10 @@ Jonathan Tompkins, Henry Exon, "Water" Mark Stoneman
   <img src="survey.jpg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>Survey from Cave Maps, hosted on the CNCC website</i></figcaption>
+  <figcaption><i>Survey from cavemaps.org</i></figcaption>
 </figure>
 
-[Surveys]([http://cavemaps.org/cavePages/Penyghent%20Gill__Out%20Sleets%20Beck%20Pot.htm](https://cavemaps.uk/surveys/caveid.php?id=9))
+[Surveys](https://cavemaps.uk/surveys/caveid.php?id=9)
 
 The plan was a caving trip down [Out Sleets Beck Pot](http://maps.google.co.uk/maps/ms?msid=213270321147128846386.0004b0955b4a20a6a15e0&msa=0&ll=54.158949,-2.203582&spn=0.000853,0.001725)(SD 86800 73710), a cave that requires settled weather as the entrance is below the level of the stream and there are some low crawls. Sunday's forecast was dry but overcast and there were still low clouds on the hill tops when we met up at the [track to Litton](http://maps.google.co.uk/maps/ms?msid=213270321147128846386.0004b0955b4a20a6a15e0&msa=0) (SD856729). It had rained on Saturday and overnight; [MyLocalWeather](http://www.mylocalweather.org.uk/upperwharfedale/) recorded 8mm. 
 
