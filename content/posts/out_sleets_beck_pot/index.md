@@ -1,5 +1,5 @@
 ---
-title: A trip down Out Sleets Beck Pot
+title: Out Sleets Beck Pot
 date: 2011-10-30
 draft: false
 tags:
