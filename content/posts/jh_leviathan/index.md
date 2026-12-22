@@ -5,9 +5,9 @@ draft: false
 date: 2026-09-30
 author: Tompkins Jonathan
 tags:
+  - caving
+  - Peak-District
 ---
-#what/blog #topic/caving #where/England/Peak_District 
-___
 
 # JH & Leviathan
 **30th September 2026**
@@ -38,6 +38,13 @@ The following pictures are from the bottom up.
   <figcaption><i>The way on to Peak Cavern.</i></figcaption>
 </figure>
 
+
+<figure style="text-align: center;">
+  <img src="stemples.jpg" 
+       alt="failed to load image" 
+       style="max-width: 100%; height: auto;">
+  <figcaption><i>Stemples, luckily not in use.</i></figcaption>
+</figure>
 
 
 <figure style="text-align: center;">
