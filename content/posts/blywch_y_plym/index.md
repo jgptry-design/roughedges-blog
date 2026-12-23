@@ -12,7 +12,7 @@ tags:
 # Blywch-y-Plym lead mine
 **16th December 2026**
 
-[[John Martin]] wanted to do some caves out of the Dales as he works towards his [CIC](https://www.caveinstructor.org.uk/cave_instructor_certificate). so we headed to North Wales to do three mines. Originally there were six of us but one got ill, one head butted a scaffold pole and two got last minute work, so that left two of us. On the plus side that was less snoring to listen to although in the end I slept in my van to avoids John's snoring. 
+John Martin wanted to do some caves out of the Dales as he works towards his [CIC](https://www.caveinstructor.org.uk/cave_instructor_certificate). so we headed to North Wales to do three mines. Originally there were six of us but one got ill, one head butted a scaffold pole and two got last minute work, so that left two of us. On the plus side that was less snoring to listen to although in the end I slept in my van to avoids John's snoring. 
 
 We were staying in the [Clogwyn Mountaineering Club hut](https://www.clogwyn.org.uk/clogwyn_mountaineering_club_hut.php) which is near Croesor, just round the corner from Blaenau Ffestiniog. All three mines we'd visit were in this area, basically mining under the same mountain. One of the mines, Cwmorthin, required permission and a key from [Go Below](https://www.go-below.co.uk) so we drove there on Wednesday to check out the situation and then came back to do Blywch-y-Plym, a lead mine that's not far from the hut. 
 
@@ -99,15 +99,11 @@ There's a trip report / description on the [York Caving Club Webpage](https://yo
   <p><i>It was wetter than this looks.</i></p>
 </div>
 
-https://www.youtube.com/shorts/ciWGIbtIL9I?feature=share
-
-
-
-
 <figure style="text-align: center;">
   <img src="end.jpg" 
-       alt="ALT TEXT" 
+       alt="failed to load image" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i></i></figcaption>
+  <figcaption><i>CAPTION</i></figcaption>
 </figure>
+
 
