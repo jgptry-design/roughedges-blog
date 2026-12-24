@@ -2,7 +2,7 @@
 tags:
   - road-cycling
   - bikepacking
-  - where/England
+  - England
 title: LEJOG day 5 Wye YHA to Bridges, Shropshire
 description: Land's End to John O'Groats day 5, Wye YHA to Bridges, Shropshire
 draft: false

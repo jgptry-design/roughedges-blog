@@ -6,6 +6,7 @@ tags:
   - caving
   - kit
 draft: false
+description: Caving harness choices
 ---
 
 The tape on the waist buckle of my [Petzl Fractio](http://www.petzl.com/us/outdoor/verticality/harnesses/caving-harnesses/fractio) was wearing through so it was time for a new harness. I first started out with a [Petzl SuperAvanti](http://www.petzl.com/us/outdoor/verticality/harnesses/caving-harnesses/superavanti), a simple, no frills harness that lots of people swear by but I always thought that the waist belt sat a bit low at the back and sides. After that I tried a [Petzl Fractio](http://www.petzl.com/us/outdoor/verticality/harnesses/caving-harnesses/fractio), the added waist belt provided more support and the metal attachment points made attaching your central maillon very easy. I occasionally bemoaned the lack of decent gear loops but the extra waist belt did actually make the harness feel more secure.

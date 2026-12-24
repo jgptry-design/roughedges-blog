@@ -3,6 +3,7 @@ tags:
   - mtb
   - kit
   - Lake-District
+  - England
 title: More Ragley Piglet testing
 description: The still continuing saga of choosing a new bike
 draft: false

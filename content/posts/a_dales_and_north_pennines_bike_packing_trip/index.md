@@ -8,6 +8,7 @@ tags:
   - mtb
   - bikepacking
   - wildcamping
+  - England
 draft: false
 description: A bikepacking trip through the Yorkshire Dales and North Pennines
 ---

@@ -7,12 +7,13 @@ author: Tompkins Jonathan
 tags:
   - caving
   - Peak-District
+  - England
 ---
 
 # JH & Leviathan
 **30th September 2026**
 
-A trip down JH and into Leviathan in the Peak with [[John Martin|John Martin]]  after work (thanks for the photos John). A slightly delayed start as we'd forgot our Derbyshire key. I thought I had an adjustable spanner in my van but only returned with long nose pliers, which didn't work. John's wheel nut spanner did the job though. 
+A trip down JH and into Leviathan in the Peak with John Martin after work (thanks for the photos John). A slightly delayed start as we'd forgot our Derbyshire key. I thought I had an adjustable spanner in my van but only returned with long nose pliers, which didn't work. John's wheel nut spanner did the job though. 
 
 We had 250 metres of rope  (a quarter of a kilometre sounds better), squeezed into three bags, one of which we could dump at the bottom of the 60 metre entrance pitch, leaving a bag each. I accidentally let John carry the heaviest bag.
 

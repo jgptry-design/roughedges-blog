@@ -11,6 +11,7 @@ tags:
   - bikepacking
   - wildcamping
   - mtb
+  - England
 ---
 
 # Bikepacking to Scotland - not quite, Northumberland was far enough

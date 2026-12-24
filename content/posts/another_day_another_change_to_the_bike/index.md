@@ -6,6 +6,7 @@ tags:
   - mtb
   - kit
 draft: false
+description: More bike part decisions
 ---
 
 I've changed a variety of bits on my Blue Pig recently, some successful, some not.

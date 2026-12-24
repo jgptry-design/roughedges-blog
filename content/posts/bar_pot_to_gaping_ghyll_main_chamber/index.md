@@ -4,8 +4,8 @@ date: 2012-01-05
 author: Tompkins Jonathan
 tags:
   - caving
-  - England
   - Yorkshire-Dales
+  - England
 draft: false
 description: A caving trip down Gaping Gill in the Yorkshire Dales, to the largest underground chamber in the UK
 ---

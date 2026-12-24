@@ -8,6 +8,7 @@ tags:
   - backpacking
   - Lake-District
   - wildcamping
+  - England
 ---
 # A backpacking trip around Langdale with Bessie
 **15th - 17th July 2020**

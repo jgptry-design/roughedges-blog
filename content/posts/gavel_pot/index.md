@@ -2,6 +2,7 @@
 tags:
   - caving
   - Yorkshire-Dales
+  - England
 description: A "follow your nose" caving trip down Gavel Pot on the Yorkshire Dales
 draft: false
 date: 2013-03-14

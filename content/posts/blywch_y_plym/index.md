@@ -7,6 +7,7 @@ author: Tompkins Jonathan
 tags:
   - caving
   - North-Wales
+  - Wales
 ---
 
 # Blywch-y-Plym lead mine

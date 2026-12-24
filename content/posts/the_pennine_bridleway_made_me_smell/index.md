@@ -5,6 +5,7 @@ tags:
   - wildcamping
   - Yorkshire-Dales
   - Peak-District
+  - England
 title: The Pennine Bridleway.
 description: Bikepacking the Pennine Bridleway from north to south.
 draft: false
