@@ -13,13 +13,13 @@ tags:
 # Blywch-y-Plym lead mine
 **16th December 2026**
 
-[!WARNING] - My description of this mine downplays the seriousness of the trip, as I'm an experienced vertical caver. Don't attempt it unless you're competent with SRT and experienced in mines.
+**WARNING - My description of this mine downplays the seriousness of the trip, as I'm an experienced vertical caver. Don't attempt it unless you're competent with SRT and experienced in mines.**
 
 John Martin wanted to do some caves out of the Dales as he works towards his [CIC](https://www.caveinstructor.org.uk/cave_instructor_certificate) so we headed to North Wales to do three mines. Originally there were six of us but one got ill, one head butted a scaffold pole and two got last minute work, so that left two of us. On the plus side that was less snoring to listen to although in the end I slept in my van to avoids John's snoring. 
 
 We were staying in the [Clogwyn Mountaineering Club hut](https://www.clogwyn.org.uk/clogwyn_mountaineering_club_hut.php) which is near Croesor, just round the corner from Blaenau Ffestiniog. All three mines we'd visit were in this area, basically mining under the same mountain. One of the mines, Cwmorthin, required permission and a key from [Go Below](https://www.go-below.co.uk) so we drove there on Wednesday to check out the situation and then came back to do Blywch-y-Plym, a lead mine that's not far from the hut. 
 
-There are some parts of this mine that have rossting bats, there is a topo available at [Train4Underground](https://www.train4underground.co.uk/bwlch-y-plwm-plan/)
+There's a route description at the [York Caving Club website](https://yorkcavingclub.org.uk/blog/20221205-north-wales-slate-mines-2022) and there are some parts of this mine that have roosting bats, these areas are on the topo at [Train4Underground](https://www.train4underground.co.uk/bwlch-y-plwm-plan/)
 
 <figure style="text-align: center;">
   <img src="bwlchyplwmsurveygt-1.jpg" 
