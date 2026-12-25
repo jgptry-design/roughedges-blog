@@ -1,71 +1,86 @@
-/* Force images to the RIGHT on post lists */
-article.relative.flex {
-    flex-direction: row-reverse !important;
-    display: flex !important;
-    align-items: flex-start !important;
+/* --- Post List Cards (Thumbnails on the Right) --- */
+:is(main, section) article.relative.flex {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: 1.5rem;
 }
 
-/* Give text breathing room */
-article.relative.flex > div:first-child {
-    flex: 1 1 auto !important;
-    padding-right: 2rem !important;
+:is(main, section) article.relative.flex > div:first-child {
+    flex: 1 1 auto;
+    min-width: 0; /* Prevents long titles/URLs from blowing out flex rows */
 }
 
-/* Fix thumbnail container */
-article.relative.flex a.thumbnail {
-    width: 150px !important;
-    min-width: 150px !important;
-    flex-shrink: 0 !important;
-    margin-left: 1.5rem !important;
-    position: relative !important;
+:is(main, section) article.relative.flex a.thumbnail {
+    flex: 0 0 150px;
+    width: 150px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 0.375rem;
 }
 
-/* Fix image cropping - override theme's object-cover */
-article img.not-prose.absolute.object-cover {
-    position: relative !important;
-    inset: auto !important;
-    width: 100% !important;
-    height: auto !important;
-    max-height: 150px !important;
-    object-fit: contain !important;
+:is(main, section) article.relative.flex a.thumbnail,
+:is(main, section) .thumbnail-shadow {
+    box-shadow: none;
+    border: 0;
+    background: transparent;
 }
 
-/* Remove blue border/shadow from thumbnails */
-article.relative.flex a.thumbnail,
-.thumbnail-shadow {
-    box-shadow: none !important;
-    border: none !important;
-    background: none !important;
-    background-color: transparent !important;
+/* Keep thumbnails uncropped without fighting EXIF/aspect ratios */
+:is(main, section) article img.not-prose.absolute.object-cover {
+    position: static;
+    inset: auto;
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 150px;
+    object-fit: contain;
 }
 
-/* Remove indentation everywhere */
-.max-w-prose {
-    max-width: 100% !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
+/* --- Full-Width Prose Container --- */
+.prose .max-w-prose,
+article .max-w-prose {
+    max-width: 100%;
+    margin-inline: 0;
 }
-/* --- Internal Post Image Fixes --- */
 
-/* Limit image size on desktop but keep them responsive */
+/* --- Internal Post Images & Spacing --- */
+.prose :is(img, figure) {
+    margin-block: 1.75rem;
+}
+
 .prose img {
     display: block;
-    margin: 2rem auto !important; /* Centers images and adds vertical space */
-    max-width: 80% !important;    /* Prevents images from filling the whole screen width on PC */
-    height: auto !important;
-    max-height: 75vh !important;  /* Prevents tall images from being taller than the screen */
+    margin-inline: auto;
+    max-width: min(100%, 80%);
+    width: auto;
+    height: auto;
+    max-height: 75vh;
     border-radius: 0.5rem;
 }
 
-/* Ensure captions or small images don't stretch to 80% if they are naturally small */
-.prose img[width] {
-    width: auto !important;
+/* Stack consecutive images with a little extra breathing room */
+.prose img + img,
+.prose figure + figure {
+    margin-top: 2rem;
 }
 
-/* Mobile specific: Let images take up more space on small screens */
 @media (max-width: 768px) {
+    :is(main, section) article.relative.flex {
+        gap: 1rem;
+    }
+
+    :is(main, section) article.relative.flex a.thumbnail {
+        flex-basis: 110px;
+        width: 110px;
+    }
+
+    .prose :is(img, figure) {
+        margin-block: 1.25rem;
+    }
+
     .prose img {
-        max-width: 100% !important;
-        margin: 1rem auto !important;
+        max-width: 100%;
+        max-height: none;
     }
 }

@@ -111,8 +111,10 @@ There's then a variety of bridges to cross small flooded chambers. These obvious
   <img src="bridge_remains.jpg" 
        alt="ALT TEXT" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i></i></figcaption>
+  <figcaption><i>Looking down doesn't always help.</i></figcaption>
 </figure>
+
+
 <figure style="text-align: center;">
   <img src="half_bridge-2.jpg" 
        alt="ALT TEXT" 
