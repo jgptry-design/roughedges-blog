@@ -168,7 +168,7 @@ There's loads to see and multiple routes to take, especially if there aren't any
   <img src="info-4.jpg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>The chains hanging here were used by the last Rockman to climb the rockface, wrapping a chain around his thigh in a half-hitch. The roof is a "Whinstone Dyke", a band of quartz which poured into cracks in the slate (still mud in ... or ... rendering the zone of contact in the slate unusable. Look behind you through holes in 2 dykes to see the New Vein width.</i></figcaption>
+  <figcaption><i>The chains hanging here were used by the last Rockman to climb the rockface, wrapping a chain around his thigh in a half-hitch. The roof is a "Whinstone Dyke", a band of quartz which poured into cracks in the slate (still mud in form) rendering the zone of contact in the slate unusable. Look behind you through holes in 2 dykes to see the New Vein width.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
