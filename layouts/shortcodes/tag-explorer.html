@@ -48,6 +48,7 @@
     '#tag-explorer .te-tags{display:flex;flex-wrap:wrap;gap:.4rem}',
     '#tag-explorer .te-tag{cursor:pointer;border:1px solid rgba(125,125,125,.4);border-radius:.5rem;padding:.15rem .55rem;font-size:.85rem;opacity:.85;user-select:none}',
     '#tag-explorer .te-tag:hover{opacity:1}',
+    '#tag-explorer .te-tag.te-disabled{cursor:default;opacity:.25;pointer-events:none}',
     '#tag-explorer .te-tag.active{background:var(--primary,#4b5563);border-color:var(--primary,#4b5563);color:var(--primary-contrast,#fff);opacity:1}',
     '#tag-explorer .te-selected{margin:0 0 .75rem 0;font-size:.9rem}',
     '#tag-explorer .te-clear{cursor:pointer;text-decoration:underline;margin-left:.5rem}',
@@ -59,12 +60,30 @@
   ].join('');
   document.head.appendChild(css);
 
+  function matches(p) {
+    for (var i = 0; i < selected.length; i++) {
+      if ((p.tags || []).indexOf(selected[i]) === -1) return false;
+    }
+    return true;
+  }
+
   function renderBuckets() {
+    // Posts matching the current selection (all posts when nothing selected)
+    var current = POSTS.filter(matches);
     var byBucket = { Places: {}, Activities: {}, Other: {} };
     Object.keys(counts).forEach(function (t) {
-      var b = bucket(t);
       if (t.toLowerCase() === 'late-writeup') return; // noise tag, hide
-      byBucket[b][t] = counts[t];
+      var b = bucket(t);
+      if (selected.indexOf(t) !== -1) {
+        byBucket[b][t] = current.length; // selected tag: show current result count
+      } else {
+        // unselected tag: how many matches would remain if this tag were added too
+        var n = 0;
+        current.forEach(function (p) {
+          if ((p.tags || []).indexOf(t) !== -1) n++;
+        });
+        byBucket[b][t] = n;
+      }
     });
     ['Places', 'Activities', 'Other'].forEach(function (b) {
       var tags = Object.keys(byBucket[b]).sort(function (a, c) {
@@ -79,7 +98,9 @@
       box.className = 'te-tags';
       tags.forEach(function (t) {
         var el = document.createElement('span');
-        el.className = 'te-tag' + (selected.indexOf(t) !== -1 ? ' active' : '');
+        var active = selected.indexOf(t) !== -1;
+        var dead = !active && byBucket[b][t] === 0 && selected.length > 0;
+        el.className = 'te-tag' + (active ? ' active' : '') + (dead ? ' te-disabled' : '');
         el.textContent = t + ' (' + byBucket[b][t] + ')';
         el.onclick = function () {
           var i = selected.indexOf(t);
@@ -92,13 +113,6 @@
       wrap.appendChild(box);
       root.appendChild(wrap);
     });
-  }
-
-  function matches(p) {
-    for (var i = 0; i < selected.length; i++) {
-      if ((p.tags || []).indexOf(selected[i]) === -1) return false;
-    }
-    return true;
   }
 
   function renderPosts() {
