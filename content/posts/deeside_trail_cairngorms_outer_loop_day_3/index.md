@@ -4,13 +4,14 @@ tags:
   - mtb
   - wildcamping
   - bikepacking
-title: Deeside Trail & Cairngorms Outer Loop, Day 3 Braemar to Aviemore
+title: Deeside Trail & Cairngorms Outer Loop, day 3
 description: A mountain bike bikepacking trip on a self made Deeside Cairngorms Outer loop route
 draft: false
 date: 2019-04-27
 author: Tompkins Jonathan
 ---
 
+# 27th April, Braemar to Aviemore
 <figure style="text-align: center;">
   <img src="misty_dee_valley_past_braemar.jpg" 
        alt="failed to load image" 

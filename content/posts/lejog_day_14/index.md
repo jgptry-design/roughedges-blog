@@ -3,12 +3,13 @@ tags:
   - bikepacking
   - Scotland
   - road-cycling
-title: LEJOG day 14 Tongue to John O'Groats
+title: LEJOG, day 14
 description: Land's End to John O'Groats day 14 Tongue to John O'Groats
 draft: false
 date: 2018-09-10
 author: Tompkins Jonathan
 ---
+# 10th September, Tongue to John O'Groats
 A young couple turned up at the hostel yesterday evening who were doing JOGLE in six weeks. They hadn't done much cycling so were taking it easy and visiting lots of places. It'd be nice to have that much time.
 
 The forecast was for showers all day today but we only had one right at the end. It was also forecast to be windy, 26mph, but a tailwind, all day! Fantastic. It was a hilly start and it seemed to take 2 hours for my legs to get going.

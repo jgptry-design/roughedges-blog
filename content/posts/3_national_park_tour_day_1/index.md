@@ -1,5 +1,7 @@
 ---
-title: 3 x National Park Tour - Day 1, Airton to Leighton
+title: 3 National Park Tour, day 1
+aliases:
+  - /posts/3_national_park_tour_day_1_4th_july_airton_to_leighton_hall/
 description: Bikepacking round the Yorkshire Dales, North Pennines and the Lake District
 tags:
   - bikepacking
@@ -13,7 +15,7 @@ draft: false
 date: 2020-07-04
 author: Tompkins Jonathan
 ---
-## Day 1 - Airton to Leighton
+# 4th July, Airton to Leighton Hall
 I'd planned this trip as a replacement for doing the Highland 550 which I had to cancel due to the Covid-19 outbreak. Originally it was to be a 4 park tour and included the North York Moors but for some reason which I've forgotten I changed it. I would wild camp all the way, unless a bothy was open and empty. I also had a new bike for the trip, a Sonder Broken Road with a Pinion gearbox. I'd bought it as a winter bikepacking bike that was more reliable than my full suspension bike. It has significantly fewer moving parts than my Yeti. All my previous rides on it had been great, except for a snapped chain which was very strange as it was a brand new chain.
 
 <figure style="text-align: center;"> <img src="sonder_broken_road_loaded_up_2.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>Sonder Broken Road Pinion loaded up</i></figcaption> </figure>

@@ -1,5 +1,5 @@
 ---
-title: Double C2C - Day 4
+title: Double C2C, day 4
 date: 2019-09-04
 author: Tompkins Jonathan
 tags:
@@ -10,7 +10,7 @@ tags:
 description: A bikepacking road trip on 2 Coast to Coast routes across Lancashire, Yorkshire and Cumbria.
 draft: false
 ---
-## Day 4 Richmond to Boggle Hole
+# 4th September, Richmond to Boggle Hole
 
 **112km 5h35m 1559vm**
 

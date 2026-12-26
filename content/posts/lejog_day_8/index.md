@@ -4,13 +4,14 @@ tags:
   - bikepacking
   - England
   - Scotland
-title: LEJOG day 8 Windermere to Marthrown of Mabie, Dumfries
+title: LEJOG, day 8
 description: LEJOG day 8 Windermere to Marthrown of Mabie, Dumfries
 draft: false
 date: 2018-09-04
 author: Tompkins Jonathan
 ---
 
+# 4th September, Windermere to Marthrown of Mabie, Dumfries
 Helen and Sue would be at Windermere and on the ride in we decided we'd have a game of spouse bingo and what they would tell us at the cottage. 
 
 Helen would:

@@ -1,5 +1,7 @@
 ---
-title: 3 National Park Tour - Day 4 Alston to Spithope Bothy, Northumberland
+title: 3 National Park Tour, day 4
+aliases:
+  - /posts/3_national_park_tour_day_4_alston_to_spithope_bothy_northumberland/
 description: Bikepacking round the Yorkshire Dales, North Pennines and the Lake District
 author: Tompkins Jonathan
 tags:
@@ -13,7 +15,7 @@ tags:
 draft: false
 date: 2020-07-07
 ---
-## Day 4 Alston to Spithope Bothy, Northumberland
+# 7th July, Alston to Spithope Bothy, Northumberland
 **87.39km**
 **13.9kph av**
 **6hr 17min riding**

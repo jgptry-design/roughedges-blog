@@ -1,5 +1,5 @@
 ---
-title: Double C2C - Day 5
+title: Double C2C, day 5
 date: 2019-09-05
 author: Tompkins Jonathan
 tags:
@@ -10,7 +10,7 @@ tags:
 draft: false
 description: A bikepacking road trip on 2 Coast to Coast routes across Lancashire, Yorkshire and Cumbria.
 ---
-## Day 5 Boggle Hole to York via Bridlington
+# 5th September, Boggle Hole to York via Bridlington
 
 
 <figure style="text-align: center;">

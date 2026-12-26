@@ -4,6 +4,8 @@ tags:
   - bikepacking
   - wildcamping
   - mtb
+  - North-Wales
+  - South-Wales
 title: Welsh 550 bikepacking trip
 description: A bikepacking trip on the Welsh version of the Highland 550 devised by Mike Raine
 draft: false

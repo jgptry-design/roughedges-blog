@@ -1,5 +1,7 @@
 ---
-title: 3 National Park Tour - day 6 - Blakehope Nick to Lingy Hut, Skiddaw
+title: 3 National Park Tour, day 6
+aliases:
+  - /posts/3_national_park_tour_day_6_blakehope_nick_to_lingy_hut_skiddaw/
 description: Bikepacking round the Yorkshire Dales, North Pennines and the Lake District
 author: Tompkins Jonathan
 tags:
@@ -13,7 +15,7 @@ tags:
 draft: false
 date: 2020-07-09
 ---
-## Day 6 - Blakehope Nick to Lingy Hut, Skiddaw
+# 9th July, Blakehope Nick to Lingy Hut, Skiddaw
 
 **114.9km**
 **8hrs 7 mins**

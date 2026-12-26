@@ -1,5 +1,7 @@
 ---
-title: 3 National Park Tour - Day 5 - Spithope Bothy to Blakehope Nick
+title: 3 National Park Tour, day 5
+aliases:
+  - /posts/3_national_park_tour_day_5_spithope_bothy_to_blakehope_nick/
 description: Bikepacking round the Yorkshire Dales, North Pennines and the Lake District
 author: Tompkins Jonathan
 tags:
@@ -13,7 +15,7 @@ tags:
 draft: false
 date: 2020-07-08
 ---
-## Day 5 - Spithope Bothy to Blakehope Nick
+# 8th July, Spithope Bothy to Blakehope Nick
 
 **6hr 33 min ride time**
 **69.3km**

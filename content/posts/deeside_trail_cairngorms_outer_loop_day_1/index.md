@@ -1,5 +1,5 @@
 ---
-title: Bikepacking on the Deeside Trail & Cairngorms Outer loop, day 1
+title: Deeside Trail & Cairngorms Outer Loop, day 1
 date: 2019-04-26
 author: Tompkins Jonathan
 tags:
@@ -10,6 +10,7 @@ tags:
 draft: false
 description: A mountain bike bikepacking trip on a self made Deeside Cairngorms Outer loop route
 ---
+# 26th April, Banchory to Lamawhillis Hill
 My original plan was either the Highland 550 or the Cairngorms Inner and Outer loop. I was put off by potential snow problems blocking the route although as it turned out I needn't have worried, we'd had a heatwave recently and I suspect I could ride anywhere.
 
 Anyway, to avoid snow I linked the Deeside Trail to the Cairngorms Outer loop, 350km from Banchory south of the river Dee to Aviemore and then back to Banchory on the north side. I had 6 or 7 days which should make it quite leisurely, I had no intention of riding as far as possible every day.

@@ -7,6 +7,8 @@ tags:
   - mtb
   - bikepacking
   - wildcamping
+  - North-Wales
+  - South-Wales
 draft: false
 description: A self planned bikepacking trip through Wales, south to north
 ---

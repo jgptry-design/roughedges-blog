@@ -1,5 +1,7 @@
 ---
-title: 3 National Park Tour - Day 2 5th July - Leighton Hall to Crackpot Hall, Swaledale
+title: 3 National Park Tour, day 2
+aliases:
+  - /posts/3_national_park_tour_day_2_5h_july_leighton_hall_to_crackpot_hall_swaledale/
 description: Bikepacking round the Yorkshire Dales, North Pennines and the Lake District
 author: Tompkins Jonathan
 tags:
@@ -13,7 +15,7 @@ tags:
 draft: false
 date: 2020-07-05
 ---
-## Day 2 - Leighton Hall to Crackpot Hall, Swaledale
+# 5th July, Leighton Hall to Crackpot Hall, Swaledale
 
 **71.61km**
 **6hr 51min riding**

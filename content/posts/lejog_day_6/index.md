@@ -3,12 +3,13 @@ tags:
   - road-cycling
   - bikepacking
   - England
-title: LEJOG day 6 Bridges, Shropshire to Wigan
+title: LEJOG, day 6
 description: Land's End to John O'Groats day 6, Bridges, Shropshire to Wigan
 draft: false
 date: 2018-09-02
 author: Tompkins Jonathan
 ---
+# 2nd September, Bridges, Shropshire to Wigan
 Cockyard. 
 
 The best place name from yesterday and probably a clear winner for the whole trip.

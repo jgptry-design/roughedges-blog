@@ -4,12 +4,13 @@ tags:
   - bikepacking
   - mtb
   - wildcamping
-title: Deeside Trail & Cairngorms Outer Loop, Day 4 Aviemore to Tomintoul and Ballater
+title: Deeside Trail & Cairngorms Outer Loop, day 4
 description: A mountain bike bikepacking trip on a self made Deeside Cairngorms Outer loop route
 draft: false
 date: 2019-04-28
 author: Tompkins Jonathan
 ---
+# 28th April, Aviemore to Tomintoul & Ballater
 Warm, dry, clean and I could sit down to go to the loo. A good start. The forecast was good and I had an easy start to the day, gentle back roads and forest tracks. I had no intention of riding far today.
 
 Abernethy Forest is close to Aviemore. They are trying to regenerate the original Caledonian Forest by limiting deer numbers and I assume also removing sheep. Because it consists of native trees like the Scots pine it's a quite open, light, friendly woodland. A notice board said that the Caledonian Forest was now 1% of what it used to be, let's hope that these projects are a success and that more happen. There were other similar reforestation areas on the route that I'd seen.

@@ -1,5 +1,7 @@
 ---
-title: 3 x National Park Tour - Day 3 - Crackpot Hall to Alston
+title: 3 National Park Tour, day 3
+aliases:
+  - /posts/3_national_park_tour_day_3_crackpot_hall_to_alston/
 description: Bikepacking round the Yorkshire Dales, North Pennines and the Lake District
 author: Tompkins Jonathan
 tags:
@@ -13,7 +15,7 @@ tags:
 draft: false
 date: 2020-07-06
 ---
-## Day 3 - Crackpot Hall to Alston
+# 6th July, Crackpot Hall to Alston
 **79.3km**
 **6hr 40min ride**
 **11.9kph av**

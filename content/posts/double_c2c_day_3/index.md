@@ -4,13 +4,13 @@ tags:
   - bikepacking
   - road-cycling
   - Yorkshire-Dales
-title: Double C2C - Day 3
+title: Double C2C, day 3
 description: A bikepacking road trip on 2 Coast to Coast routes across Lancashire, Yorkshire and Cumbria.
 draft: false
 date: 2019-09-03
 author: Tompkins Jonathan
 ---
-## Day 3 - Askham to Richmond
+# 3rd September, Askham to Richmond
 
 <figure style="text-align: center;">
   <img src="day_3-20190903_093259.jpg" 

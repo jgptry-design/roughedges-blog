@@ -3,12 +3,13 @@ tags:
   - road-cycling
   - bikepacking
   - England
-title: LEJOG day 5 Wye YHA to Bridges, Shropshire
+title: LEJOG, day 5
 description: Land's End to John O'Groats day 5, Wye YHA to Bridges, Shropshire
 draft: false
 date: 2018-09-01
 author: Tompkins Jonathan
 ---
+# 1st September, Wye YHA to Bridges, Shropshire
 **5.31hrs 112.6km 20.3av 1.3vkm**
 
 <figure style="text-align: center;">

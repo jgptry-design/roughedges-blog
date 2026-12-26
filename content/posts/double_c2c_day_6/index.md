@@ -4,15 +4,15 @@ tags:
   - England
   - road-cycling
   - Yorkshire-Dales
-title: Double C2C - Day 6
+title: Double C2C, day 6
 description: A bikepacking road trip on 2 Coast to Coast routes across Lancashire, Yorkshire and Cumbria.
 draft: false
 date: 2019-09-06
 author: Tompkins Jonathan
 ---
-﻿## Day 6 York to Airton
-﻿
-﻿**101km 5hr26m 1495vm**
+# 6th September, York to Airton
+
+**101km 5hr26m 1495vm**
 
 Jim finally admitted that he needed to pack less kit and this gave me the excuse to launch into a patronising speech about kit choices. My one bag was a bit smaller than one of his panniers, and he had two panniers and a top bar bag. I suspect that the cause of his overpacking was due to Helen packing his bags - tell me it's true Helen!?
 

@@ -3,12 +3,13 @@ tags:
   - road-cycling
   - bikepacking
   - England
-title: LEJOG day 4 Taunton to Ross-on-Wye YHA
+title: LEJOG, day 4
 description: Land's End to John O'Groats day 4, Taunton to Ross-on-Wye YHA
 draft: false
 date: 2018-09-01
 author: Tompkins Jonathan
 ---
+# 1st September, Taunton to Ross-on-Wye YHA
 **149km, 7.43hrs, 1.2vkm, 19.2av**
 
 <figure style="text-align: center;">

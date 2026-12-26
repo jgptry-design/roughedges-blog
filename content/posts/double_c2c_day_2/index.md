@@ -1,5 +1,5 @@
 ---
-title: Double C2C - Day 2
+title: Double C2C, day 2
 date: 2019-09-02
 author: Tompkins Jonathan
 tags:
@@ -11,6 +11,8 @@ tags:
 description: A bikepacking road trip on 2 Coast to Coast routes across Lancashire, Yorkshire and Cumbria.
 draft: false
 ---
+# 2nd September, Ulverston to Askham via Keswick
+
 <figure style="text-align: center;">
   <img src="day_2-20190902_091724.jpg" 
        alt="failed to load image" 
@@ -26,7 +28,6 @@ draft: false
 </figure>
 
 
-## Day 2 - Ulverston to Askham via Keswick 
 
 **128km,  2800vm 7hr40m 16.7kph av!**
 

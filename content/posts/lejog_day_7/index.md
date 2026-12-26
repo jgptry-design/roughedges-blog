@@ -3,12 +3,13 @@ tags:
   - road-cycling
   - bikepacking
   - England
-title: LEJOG day 7 Wigan to Windermere
+title: LEJOG, day 7
 description: Land's End to John O'Groats day 7, Wigan to Windermere
 draft: false
 date: 2018-09-03
 author: Tompkins Jonathan
 ---
+# 3rd September, Wigan to Windermere
 **6.08hrs 126km 20.5av 1.1vkm**
 
 Both Jim and I absolutely loved this day.

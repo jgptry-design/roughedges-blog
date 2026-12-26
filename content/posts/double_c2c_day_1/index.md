@@ -1,5 +1,5 @@
 ---
-title: Double C2C - Day 1
+title: Double C2C, day 1
 date: 2019-09-02
 author: Tompkins Jonathan
 tags:
@@ -20,7 +20,7 @@ Another ride with Jim but this time shorter and with less travelling to get to. 
 
 The plan was to do the Way of the Roses and a coast to coast further north. We'd start in Airton and followed the WotR to Morecambe and then make our way to Ulverston. From there we head north round the Lake District coast before heading east through Keswick, Askham and Richmond to Whitby. Then south along the east coast to Bridlington where we would follow the WotR west back to Airton. Seven hundred and something kilometres, six days. Originally we aimed for 125km days but due to accommodation issues we had a 95km and 160km day, plus a 94km day on the last day, primarily so that I had time to get ready for work the next day. Jim agreed to the 160km day but I'm not convinced he listened to me that closely when I mentioned it.
 
-## Day 1 Airton to Ulverston via Morecambe
+# 2nd September, Airton to Ulverston via Morecambe
 
 **132km 7hr13m  1998vm**
 

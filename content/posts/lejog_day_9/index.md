@@ -3,12 +3,13 @@ tags:
   - road-cycling
   - bikepacking
   - Scotland
-title: LEJOG day 9 Mabie to Ardrossan
+title: LEJOG, day 9
 description: Land's End to John O'Groats day 9, Mabie to Ardrossan
 draft: false
 date: 2018-09-05
 author: Tompkins Jonathan
 ---
+# 5th September, Mabie to Ardrossan
 **146km 7hrs 1.225vkm 20av**
 
 Didn't get kidnapped and sold overnight, good start. There might have been some fleas though. We (me) did manage to add an extra 5km to the start by coming out of the hostel in a different direction and then having to climb the last hill that we climbed yesterday. For some reason Jim mentioned this numerous times.

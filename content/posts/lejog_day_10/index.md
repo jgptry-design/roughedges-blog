@@ -3,12 +3,13 @@ tags:
   - bikepacking
   - road-cycling
   - Scotland
-title: LEJOG day 10 Ardrossan to Oban via Arran
+title: LEJOG, day 10
 description: Land's End to John O'Groats day 10, Ardrossan to Oban via Arran
 draft: false
 date: 2018-09-06
 author: Tompkins Jonathan
 ---
+# 6th September, Ardrossan to Oban via Arran
 **6.08hrs 123.9km 1.4vkm 20.2av**
 
 <figure style="text-align: center;">

@@ -3,14 +3,14 @@ tags:
   - England
   - bikepacking
   - road-cycling
-title: LEJOG day 1, Penzance to Land's End to Penzance
+title: LEJOG, day 1
 description: Land's End to John O'Groats day 1 Penzance to Land's End to Penzance
 draft: false
 date: 2018-08-28
 author: Tompkins Jonathan
 ---
 
-## Penzance to Land's End to Penzance
+# 28th August, Penzance to Land's End to Penzance
 
 **36km, 1hr 52mins, 19.5av**
 
