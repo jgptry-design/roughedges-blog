@@ -33,7 +33,7 @@ The Glenside AirBnB in Taunton was great; clean, roomy, quiet, cool and with all
   <img src="jupiter.jpg" 
        alt="ALT TEXT" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>Not the real Jupiter. All the planets are placed to scale along this canal. Blame  Arthur C Clarke who was born around here.</i></figcaption>
+  <figcaption><i>Not the real Jupiter. All the planets are placed to scale along this canal. Blame  Arthur C. Clarke who was born around here.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
@@ -80,7 +80,7 @@ Up ahead were the Mendips, a mere blip in real terms but a colossal mountain ran
 </figure>
 
 
-It turned a bit crap after that. We ended up on a busy road, it was fast but we held up traffic and there was a bit of sphincter clenching at some of the over taking manouvers. Eventually it improved again and we followed the Sustrans 410 Avon cycleway.
+It turned a bit crap after that. We ended up on a busy road, it was fast but we held up traffic and there was a bit of sphincter clenching at some of the overtaking manoeuvres. Eventually it improved again and we followed the Sustrans 410 Avon cycleway.
 
 Crossing the River Avon on a cycleway on the M5 bridge was a highlight, as was crossing the Bristol Channel on the M4 bridge. Great views and an odd place to be on a bike.
 

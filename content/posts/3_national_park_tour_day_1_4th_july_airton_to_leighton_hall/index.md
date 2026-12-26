@@ -14,7 +14,7 @@ date: 2020-07-04
 author: Tompkins Jonathan
 ---
 ## Day 1 - Airton to Leighton
-I'd planned this trip as a replacement for doing the Highland 550 which I had to cancel due to the Covid-19 outbreak. Originally it was to be a 4 park tour and included the North York Moors but for some reason which I've forgot I changed it. I would wild camp all the way, unless a bothy was open and empty. I also had a new bike for the trip, a Sonder Broken Road with a Pinion gearbox. I'd bought it as a winter bikepacking bike that was more reliable than my full suspension bike. I has significantly fewer moving parts than my Yeti. All my previous rides on it had been great, except for a snapped chain which was very strange as it was a brand new chain.
+I'd planned this trip as a replacement for doing the Highland 550 which I had to cancel due to the Covid-19 outbreak. Originally it was to be a 4 park tour and included the North York Moors but for some reason which I've forgotten I changed it. I would wild camp all the way, unless a bothy was open and empty. I also had a new bike for the trip, a Sonder Broken Road with a Pinion gearbox. I'd bought it as a winter bikepacking bike that was more reliable than my full suspension bike. It has significantly fewer moving parts than my Yeti. All my previous rides on it had been great, except for a snapped chain which was very strange as it was a brand new chain.
 
 <figure style="text-align: center;"> <img src="sonder_broken_road_loaded_up_2.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>Sonder Broken Road Pinion loaded up</i></figcaption> </figure>
 
@@ -35,7 +35,7 @@ I saw a group (a "caravan" apparently) of stoats by the side of the track. I'd n
 
 <figure style="text-align: center;"> <img src="reservoir_above_wath.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>Reservoir above Wath</i></figcaption> </figure>
 
-I only planned to do about 70km day today and I was hoping to camp on Masham Moor, between Nidderdale and Masham. Unfortunately it turned out to be game shooting land. I saw the gamekeeper as I rode up the hill out of Bouthwaite and he looked a particularly grumpy soul. It was forecast to be windy overnight so I wanted to camp in some shelter but all I found was exposed moorland and thick heather. There were a few potential campsites bit I didn't fancy meeting the gamekeeper in the morning or having my tent blow away.  
+I only planned to do about a 70km day today and I was hoping to camp on Masham Moor, between Nidderdale and Masham. Unfortunately it turned out to be game shooting land. I saw the gamekeeper as I rode up the hill out of Bouthwaite and he looked a particularly grumpy soul. It was forecast to be windy overnight so I wanted to camp in some shelter but all I found was exposed moorland and thick heather. There were a few potential campsites but I didn't fancy meeting the gamekeeper in the morning or having my tent blow away.  
 
 I'd looked for potential camping spots on the map and made some notes before I left. There was another potential site on Caldbergh Moor and in between was only low farm land. I didn't fancy my chances around farms but in the end I found a delightful spot near a stream and in an oak woodland. It wasn't far from Leighton Hall but it was secluded enough for an early get away.
 

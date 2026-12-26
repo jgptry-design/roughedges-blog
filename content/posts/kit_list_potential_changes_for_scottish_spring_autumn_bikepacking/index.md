@@ -19,7 +19,7 @@ Leg warmers
 Summer cycling shorts - dried quickly
 Bib shorts X 2 - only used one but applied chamois cream every day, worked well
 Under vest
-Merrino wool short sleeved top
+Merino wool short sleeved top
 Arm warmers
 Windproof gilet
 Summer lightweight waterproof
@@ -106,6 +106,6 @@ Gear cable
 Oil
 
 Things to change:
-My rear came hub loose - is there a lightweight tool kit for taking off the cassette?
+My rear hub came loose - is there a lightweight tool kit for taking off the cassette?
 
 Plan overnight stops beforehand, especially in Scotland where high stops are cold

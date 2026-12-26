@@ -9,7 +9,7 @@ draft: false
 date: 2018-08-29
 author: Tompkins Jonathan
 ---
-**7.12hrs, 120km, 16.7av, 2.3vkm**
+**7.12hrs, 120km, 16.7kph av, 2.3vkm**
 
 The one essential travel item, the ear plug, worked well last night although they were overwhelmed by one tremendously loud fart that erupted from one of my roomies. I hate to think what damage would have been done to my hearing if I hadn't been wearing them.
 
@@ -36,7 +36,7 @@ Highlights of the day were definitely the two ferry crossings, one at King Harry
   <figcaption><i>Ferry crossing at Bodinnick. Down river is Fowey which looked a great place to retire to.</i></figcaption>
 </figure>
 
-We were late getting to Wheal Tor so we stopped in Liskeard at a Dominoes Pizza for a two for one deal, how do they make any money?
+We were late getting to Wheal Tor so we stopped in Liskeard at a Domino's Pizza for a two for one deal, how do they make any money?
 
 We're staying in a glamping pod tonight which will be definitely cooler than the hostel last night. Unfortunately I fear my eardrums will be assaulted again tonight as Jim's eaten a burger and a pizza today. I'm a bit scared.
 
@@ -54,7 +54,7 @@ Jim wanted me to mention that on the drive down I took a wrong turn coming out o
   <img src="michaels_mount.jpg" 
        alt="ALT TEXT" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>In the background is St Michaels Mount. In the foreground is a man slowly realising that the reason the sat nav won't navigate us out of Penzance is because he's loaded tomorrow's route and not today's.</i></figcaption>
+  <figcaption><i>In the background is St Michael's Mount. In the foreground is a man slowly realising that the reason the sat nav won't navigate us out of Penzance is because he's loaded tomorrow's route and not today's.</i></figcaption>
 </figure>
 
 

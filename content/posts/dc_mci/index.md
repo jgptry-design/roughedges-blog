@@ -14,7 +14,7 @@ So [Dave Clark](https://www.instagram.com/lakedistrictdave/) has booked his [MCI
 - using a belay device in guide mode and how to release it. We tried using my [Edelrid Gigajul](https://edelrid.com/gb-en/sport/belay-devices/giga-jul?variant=571567) in assisted braking mode combined with guide mode but it doesn't seem to work.
 - escaping the system by building a second anchor. A lot of this is avoided using slings or a cordelette instead of the ropes when building the anchor.
 
-The next day we went scrambling on Tryfan with Andy, another MCI aspirant. Between them they practiced lots of short roping, fast belay building and correct rope stacking scramble and snowy, slippy descent down one of the gullies. Thanks to Dave for the photos and video.
+The next day we went scrambling on Tryfan with Andy, another MCI aspirant. Between them they practised lots of short roping, fast belay building and correct rope stacking scramble and snowy, slippy descent down one of the gullies. Thanks to Dave for the photos and video.
 
 <figure style="text-align: center;">
   <img src="team-1.jpg" 
@@ -72,7 +72,7 @@ The next day we went scrambling on Tryfan with Andy, another MCI aspirant. Betwe
   <img src="canon.jpg" 
        alt="ALT TEXT" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>Attempting not to slip off the canon</i></figcaption>
+  <figcaption><i>Attempting not to slip off the canyon</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
@@ -112,5 +112,5 @@ The next day we went scrambling on Tryfan with Andy, another MCI aspirant. Betwe
   <figcaption><i>The descent</i></figcaption>
 </figure>
 
-Eight hours later, just as it got dark, we were back at the road. Perfect timing apparently. A really good, quality day out. Thanks to Dave and Andy for keeping my alive on that descent.
+Eight hours later, just as it got dark, we were back at the road. Perfect timing apparently. A really good, quality day out. Thanks to Dave and Andy for keeping me alive on that descent.
 

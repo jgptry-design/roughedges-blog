@@ -22,7 +22,7 @@ author: Tompkins Jonathan
   <img src="wyeyha_church.jpg" 
        alt="ALT TEXT" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>It even has it's own church</i></figcaption>
+  <figcaption><i>It even has its own church</i></figcaption>
 </figure>
 
 
@@ -54,7 +54,7 @@ Somebody, I won't say who but let's call him J, made a navigation error (with a 
   <figcaption><i>There's lots of timbered houses round here, Weobley is famous for them.</i></figcaption>
 </figure>
 
-Speaking of lunch, I had one scotch egg too much. On top of a sausage roll, donut, Cadburys Twirl and a litre of milk it made me feel light headed when we set off again.
+Speaking of lunch, I had one scotch egg too much. On top of a sausage roll, donut, Cadbury's Twirl and a litre of milk it made me feel light headed when we set off again.
 
 My legs ache today although it doesn't massively impede progress. Tomorrow is a long day so I'm hoping to recover tonight. Otherwise I'm drafting Jim all day.
 

@@ -24,7 +24,7 @@ After 5km I realised that my memory of when I last replaced my cassette was prob
 
 I did 33km in 2hr 23 minutes. It was a mixture of forest roads and nice singletrack through woodland, very pleasant although not many views. A bit drizzly towards the end but tomorrow looks dry. The small hole in the flysheet of my tent that I bodged a repair to seemed to be working. I hope it does as it's directly above my head.
 
-My wild camp was on the edge of woodland near Lamawhillis Hill over looking a cloudy valley. Should have a nice view tomorrow. I hadn't passed any streams today which I didn't think was possible in Scotland. To save water I didn't cook, instead I finished my sourdough loaf with squid in olive oil. I should pass a stream tomorrow.
+My wild camp was on the edge of woodland near Lamawhillis Hill overlooking a cloudy valley. Should have a nice view tomorrow. I hadn't passed any streams today which I didn't think was possible in Scotland. To save water I didn't cook, instead I finished my sourdough loaf with squid in olive oil. I should pass a stream tomorrow.
 
 About 20km, 2hrs 710vm 
 

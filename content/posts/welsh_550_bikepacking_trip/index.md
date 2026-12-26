@@ -12,7 +12,7 @@ author: Tompkins Jonathan
 ---
 A Welsh version of the Highland 550 devised by Mike Raine - [https://www.walesbikepacking.co.uk/post/the-welsh-550-cylchdaith-cymru](https://www.walesbikepacking.co.uk/post/the-welsh-550-cylchdaith-cymru)
 
-Overall I really enjoyed it, despite the headwind for the first week and despite numerous items breaking. The route does need some tweaking though and I didn't do the full route in the end as I missed out the Gower Penninsula.
+Overall I really enjoyed it, despite the headwind for the first week and despite numerous items breaking. The route does need some tweaking though and I didn't do the full route in the end as I missed out the Gower Peninsula.
 
 <figure style="text-align: center;">
   <img src="loaded_spot.jpg" 
@@ -87,7 +87,7 @@ I have a metal widget on the front of my bike which keeps my bar bag away from t
   <figcaption><i>Would have been the perfect accommodation last night!</i></figcaption>
 </figure>
  
-The bike shop in Llanrwst had what I needed, there was a cafe next door with outside seating, the sun was out and they let me charge some batteries. Perfect, it finally felt like summer. Just need a trekking pole for my tent now. The road climb out of Llanwrst was at least 20% in places, all for a little bit of bridleway at the top, most of which was too narrow and overgrown to be worth it. In a way I was lucky that my tent pole had broken last night because today I was going near Betws-y-coed where I successfully bought a pole at Alpkit.
+The bike shop in Llanrwst had what I needed, there was a cafe next door with outside seating, the sun was out and they let me charge some batteries. Perfect, it finally felt like summer. Just need a trekking pole for my tent now. The road climb out of Llanrwst was at least 20% in places, all for a little bit of bridleway at the top, most of which was too narrow and overgrown to be worth it. In a way I was lucky that my tent pole had broken last night because today I was going near Betws-y-coed where I successfully bought a pole at Alpkit.
 
 <figure style="text-align: center;">
   <img src="w550_d2_carreg_y_foal_gron_1.jpg" 
@@ -214,12 +214,12 @@ There was a cracking single-track descent to Afon Rheidol followed by a wide but
 </figure>
 
 
-It was getting near five o'clock and I'd hardly make any progress today. The forecast was too windy for a remote wildcamp so I diverted off the route slightly to a campsite at Devil's Bridge.
+It was getting near five o'clock and I'd hardly made any progress today. The forecast was too windy for a remote wildcamp so I diverted off the route slightly to a campsite at Devil's Bridge.
 
 ## Day 5 Devil's Bridge to Mynydd Myddfai
 **89km, 7hr 47min, 2075m elevation gain**
 
-TL,DR - Rode all day in perfect weather over superb tracks. Rescued a one eyed dog called Bonny.
+TL;DR - Rode all day in perfect weather over superb tracks. Rescued a one eyed dog called Bonny.
 
 This route seems to often include bridleways at the expense of having a sensible route. Today's start looked like it went up and down hills just to include a bridleway so I diverted round to get to the climb up to Claerwen Reservoir. This was perfect; C road up hill with a tailwind, good gravel track across the hills to the dam in a fantastic position.
 
@@ -247,7 +247,7 @@ The route out of Claerwen valley over Carnau to Llanwrtyd Wells was also superb 
   <figcaption><i>Towards Carnau</i></figcaption>
 </figure>
 
-After Llantrid Wells it was a pleasant pootle along C roads and forest tracks. This is where I found Bonny, a one eyed sausage terrier daschund hound thingy. She was very placid and friendly and was just sat down, probably tired. There was a phone number on her collar tag but I had no signal. After calling out and getting no response I picked her up, balanced her on my legs and freewheeled downhill. Up hill was harder, I had to stand her on the front bag, hold onto her and push. It would have helped if she'd been less like a limp bean bag and actually put some effort in. After a few kilometres I luckily found her house and the owner turned up just as I was about to leave. She'd run off on a walk apparently and he'd been looking for her for hours.
+After Llanwrtyd Wells it was a pleasant pootle along C roads and forest tracks. This is where I found Bonny, a one eyed sausage terrier dachshund hound thingy. She was very placid and friendly and was just sat down, probably tired. There was a phone number on her collar tag but I had no signal. After calling out and getting no response I picked her up, balanced her on my legs and freewheeled downhill. Up hill was harder, I had to stand her on the front bag, hold onto her and push. It would have helped if she'd been less like a limp bean bag and actually put some effort in. After a few kilometres I luckily found her house and the owner turned up just as I was about to leave. She'd run off on a walk apparently and he'd been looking for her for hours.
 
 <figure style="text-align: center;">
   <img src="w550_d5_bonny_2.jpg" 
@@ -278,7 +278,7 @@ A slow start today. Getting off Mynydd Myddfai involved a slow ride across grass
 </figure>
 
 
-After a pleasant visit to St Simon & St Jude Church in Llanddeusant with it's unusual ceiling I had to cross the Brecon Beacons. This involved a one hour push up to Carreg yr Ogof. I was again cursing Mike Raine but once on the top it was all worth it. The route headed south east towards Disgwylfa and eventually down towards Dan-yr-Ogof showcave (unfortunately closed). Typical moorland single-track, not always rideable but in a superb setting. The descent was awesome. Then it was just an easy ride along Sustrans 43 to Swansea.
+After a pleasant visit to St Simon & St Jude Church in Llanddeusant with its unusual ceiling I had to cross the Brecon Beacons. This involved a one hour push up to Carreg yr Ogof. I was again cursing Mike Raine but once on the top it was all worth it. The route headed south east towards Disgwylfa and eventually down towards Dan-yr-Ogof showcave (unfortunately closed). Typical moorland single-track, not always rideable but in a superb setting. The descent was awesome. Then it was just an easy ride along Sustrans 43 to Swansea.
 
 I'm definitely starting to feel it now, it feels like I've had a headwind all week.
 
@@ -298,7 +298,7 @@ I'm definitely starting to feel it now, it feels like I've had a headwind all we
 
 ## Day 7 amble round Swansea
 
-The "official" route does a 80km ish loop round the Gower Penninsula but once I got up I just couldn't be bothered, it was mostly road anyway. Instead I had a pleasant bimble around the harbour, went to see the castle, did some stretching, went to the cinema, had a great Chinese meal and got bitten by bed bugs in the hostel.
+The "official" route does an 80km ish loop round the Gower Peninsula but once I got up I just couldn't be bothered, it was mostly road anyway. Instead I had a pleasant bimble around the harbour, went to see the castle, did some stretching, went to the cinema, had a great Chinese meal and got bitten by bed bugs in the hostel.
 
 <figure style="text-align: center;">
   <img src="w550_d7-1.jpg" 
@@ -374,7 +374,7 @@ From here the old Roman road through the Gap near Fan y Big is a classic and mus
   <figcaption><i>Gap road north side</i></figcaption>
 </figure>
 
-Lots of easy riding today so I made good progress and carried on through Brecon (the cathedral is a real gem) and went to a campsite in an orchard that brews it's own beer and cider near Talgarth. [Sombremesa Drinks](https://www.sobremesadrinks.co.uk/) at [Lower Porthamel](https://www.lowerporthamel.co.uk), highly recommended. Glad I had a rest day yesterday, legs felt great today. 
+Lots of easy riding today so I made good progress and carried on through Brecon (the cathedral is a real gem) and went to a campsite in an orchard that brews its own beer and cider near Talgarth. [Sombremesa Drinks](https://www.sobremesadrinks.co.uk/) at [Lower Porthamel](https://www.lowerporthamel.co.uk), highly recommended. Glad I had a rest day yesterday, legs felt great today. 
 
 <figure style="text-align: center;">
   <img src="w550_d8_brecon_cathedral_1.jpg" 
@@ -389,7 +389,7 @@ Lots of easy riding today so I made good progress and carried on through Brecon 
 
 A quick pootle down to Glasbury and a very leisurely breakfast at the Paddlers Rest - two bacon butties, two coffees and a scone. Chatted to a young French bloke who was riding to Bangor on his gravel bike, loved British pubs and was appalled at the price of coffee.
 
-Glorious weather today, sunny, warm and only a gentle breeze. Lots of C roads and sunken bridleways over rolling farmland after Glasbury, grassy moorland over The Roundabout (the name of a hill apparently). Red Hill and Glascwm Hill was like the North Yorkshire Moors and Little Hill to New Radnor was the land of thankfully dry farm tracks but thousands of gates, more gates than kilometres I reckon.
+Glorious weather today, sunny, warm and only a gentle breeze. Lots of C roads and sunken bridleways over rolling farmland after Glasbury, grassy moorland over The Roundabout (the name of a hill apparently). Red Hill and Glascwm Hill were like the North Yorkshire Moors and Little Hill to New Radnor was the land of thankfully dry farm tracks but thousands of gates, more gates than kilometres I reckon.
 
 <figure style="text-align: center;">
   <img src="w550_d9.jpg" 
@@ -413,7 +413,7 @@ Glorious weather today, sunny, warm and only a gentle breeze. Lots of C roads an
 </figure>
 
 
-New Radnor is tiny, only 327 people but it's got a pub and a shop. Turns out the community has bought the pub and it's been renovated and the shop was closed. Luckily a local turned up and it was his sister who ran the shop. He needed food, I needed food so he called his sister and she came and opened it early. In the mean time he gave me a piece of banana cake a client had given him and two of his mother's homemade Welsh cakes, one of the best things I've ever eaten. Once again I ate a bit too much in one go and had to wait awhile before I could ride. In fact I totted it up: I had a Welsh cake, small pork pie, banana, another Welsh cake, banana cake, 450ml greek yogurt, blueberries, 110ml ice cream and a pear juice drink. 1700 calories. Possibly a tad too much. The massive push up the hill afterwards wasn't nice.
+New Radnor is tiny, only 327 people but it's got a pub and a shop. Turns out the community has bought the pub and it's been renovated and the shop was closed. Luckily a local turned up and it was his sister who ran the shop. He needed food, I needed food so he called his sister and she came and opened it early. In the meantime he gave me a piece of banana cake a client had given him and two of his mother's homemade Welsh cakes, one of the best things I've ever eaten. Once again I ate a bit too much in one go and had to wait awhile before I could ride. In fact I totted it up: I had a Welsh cake, small pork pie, banana, another Welsh cake, banana cake, 450ml Greek yogurt, blueberries, 110ml ice cream and a pear juice drink. 1700 calories. Possibly a tad too much. The massive push up the hill afterwards wasn't nice.
 
 Just a really pleasant day's riding with lots of leisurely breaks, no real trail fighting required.
 
@@ -452,11 +452,11 @@ Misty and damp all day. My body has given up today. I'm pushing up roads which I
   <figcaption><i></i></figcaption>
 </figure>
 
-## Day 12 Carrog to Rhyll
+## Day 12 Carrog to Rhyl
 
 **53.6km, 3hrs 20min,  407m elevation**
 
-During my well deserved meal and pint in The Grouse last night I'd carefully rejiged today's route. After getting up and setting off in the rain and low cloud that plan went out of the window. I followed roads to Ruthin for a coffee and cake, briefly looked at the castle and then set off to Rhyll via the castle in Denbigh, the fantastic cathedral in St Asaph and the castle in Rhuddlan. Zero enthusiasm for wet, slow bridleways today.
+During my well deserved meal and pint in The Grouse last night I'd carefully rejigged today's route. After getting up and setting off in the rain and low cloud that plan went out of the window. I followed roads to Ruthin for a coffee and cake, briefly looked at the castle and then set off to Rhyl via the castle in Denbigh, the fantastic cathedral in St Asaph and the castle in Rhuddlan. Zero enthusiasm for wet, slow bridleways today.
 
 <figure style="text-align: center;">
   <img src="w550_d12_ruddlan_castle_1.jpg" 

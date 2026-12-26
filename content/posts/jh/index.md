@@ -11,9 +11,9 @@ tags:
 ---
 This was the second time I'd been here and my memories were of less than ideal bolts, lots of dodgy deads and a general feeling of "can we go now".
 
-Surprisingly my memories were correct. The rift pitch had rope rub, there were really dodgy looking deads everywhere and I had to constantly tell myself not to look all the hanging death. Well worth a visit.
+Surprisingly my memories were correct. The rift pitch had rope rub, there were really dodgy looking deads everywhere and I had to constantly tell myself not to look at all the hanging death. Well worth a visit.
 
-<figure style="text-align: center;"> <img src="entrance_surface.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>It starts of well.</i></figcaption> </figure>
+<figure style="text-align: center;"> <img src="entrance_surface.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>It starts off well.</i></figcaption> </figure>
 
 
 <figure style="text-align: center;">
@@ -35,7 +35,7 @@ Surprisingly my memories were correct. The rift pitch had rope rub, there were r
   <img src="deads.jpg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>There's lot of deads, these look relatively safe.</i></figcaption>
+  <figcaption><i>There's a lot of deads, these look relatively safe.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">

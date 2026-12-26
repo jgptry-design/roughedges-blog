@@ -15,7 +15,7 @@ Me and Mick Ellerton being trained by Nigel Ball
 
 A navigation and cave geology day. Turns out I have a lot to learn.
 
-From County Pot we went to Confusion Corner and then Battle of Britain Chamber and then headed to the Trident series. It's a maze of passages and without a large scale survey it would be a nightmare for a first time visitor. From Splash Chamber we headed to the insitu traverse lines above Whiteline chamber and then looped round to Whiteline Chamber. It's well named, having a white line of calcite running up it. After a look at the fantastic Paper Floor Passage started to head out, checking out the dry bypass for Spout Hall on the way. 
+From County Pot we went to Confusion Corner and then Battle of Britain Chamber and then headed to the Trident series. It's a maze of passages and without a large scale survey it would be a nightmare for a first time visitor. From Splash Chamber we headed to the insitu traverse lines above Whiteline chamber and then looped round to Whiteline Chamber. It's well named, having a white line of calcite running up it. After a look at the fantastic Paper Floor Passage we started to head out, checking out the dry bypass for Spout Hall on the way. 
 
 Lots of navigation done, lots of cave geology covered and a system I really should make the effort to go back to. If only the permit system didn't make things so restrictive.
 

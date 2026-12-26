@@ -84,3 +84,28 @@ article .max-w-prose {
         max-height: none;
     }
 }
+
+/* --- Compact Pill Layout for /tags/ --- */
+section.flex.flex-wrap article.px-2.my-3 {
+    width: auto !important;
+    margin: 0.25rem !important;
+    padding: 0 !important;
+}
+
+section.flex.flex-wrap article.px-2.my-3 a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.25rem 0.7rem;
+    font-size: 0.875rem;
+    line-height: 1.25;
+    border-radius: 9999px;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    text-decoration: none;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+section.flex.flex-wrap article.px-2.my-3 a:hover {
+    border-color: rgba(148, 163, 184, 0.8);
+    background-color: rgba(148, 163, 184, 0.12);
+}

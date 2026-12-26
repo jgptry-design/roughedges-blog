@@ -25,13 +25,13 @@ I'd been down Hagg Gill Pot 8 years ago and the note in my guidebook reads "Fant
 
 <figure style="text-align: center;"> <img src="henry_rigging_hagg_gill_pot_entrance_1.jpg" style="max-width: 100%; height: auto;"> <figcaption><i></i></figcaption> </figure>
 
-We met at Raisgill Farm where according to the guidebooks you need to ask for permission or write before visiting the cave. At the risk of being controversial I'd say don't bother, mainly because the farm is empty and no one lives there. A short drive up the valley goes past Yockenthwaite which is the other side of the river and soon brings you opposite Cow Garth Barn, the first barn on the left over the river. There's a lay by a little bit further back to park in. Henry parked half on the grass, half on the road because the grass looked a bit damp. I decided to stomp around a bit and declared it safe, especially if I backed up the banking a so I could get a bit of a run up to get back onto the road.
+We met at Raisgill Farm where according to the guidebooks you need to ask for permission or write before visiting the cave. At the risk of being controversial I'd say don't bother, mainly because the farm is empty and no one lives there. A short drive up the valley goes past Yockenthwaite which is the other side of the river and soon brings you opposite Cow Garth Barn, the first barn on the left over the river. There's a lay by a little bit further back to park in. Henry parked half on the grass, half on the road because the grass looked a bit damp. I decided to stomp around a bit and declared it safe, especially if I backed up the banking so I could get a bit of a run up to get back onto the road.
 
 Just up valley is a stream near a wall, follow this up the hill until the stream goes through the wall. Don't cross the wall but turn left and walk to a dry valley. Follow this uphill till you see the obvious lidded shaft. 
 
 <figure style="text-align: center;"> <img src="henry_abseiling_down_hagg_gill_pot_1.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>Entrance abseil.</i></figcaption> </figure>
 
-<figure style="text-align: center;"> <img src="henry_abseiling_down_hagg_gill_pot_2.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>You can just see Henrys' head.The scaffolding in the shaft looks like it holds back a lot of rock but it's not far down to solid rock and the constriction. I thought this might be a bit of a pain both up and down but it turned out to be easily passable. </i></figcaption> </figure>
+<figure style="text-align: center;"> <img src="henry_abseiling_down_hagg_gill_pot_2.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>You can just see Henry's head. The scaffolding in the shaft looks like it holds back a lot of rock but it's not far down to solid rock and the constriction. I thought this might be a bit of a pain both up and down but it turned out to be easily passable. </i></figcaption> </figure>
 
 <figure style="text-align: center;"> <img src="helictites_2.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>Helictites</i></figcaption> </figure>
 

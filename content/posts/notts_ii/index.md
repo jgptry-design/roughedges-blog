@@ -15,7 +15,7 @@ Dan had visited Notts II before and wanted to return to take photos. We tagged a
 
 The entrance shaft, also known as Committee Pot and Iron Kiln Hole, is a superb engineering feat. It consists of scaffolding, concrete, wooden shoring, breeze blocks and fixed ladders, winding their way down 50 metres to Mincemeat Aven and Inlet 13. It looks a bit intimidating at first but is easy climbing, almost worth the trip for this alone!
 
-Once at the master cave (lots of evidence of flooding) we headed upstream and helped Dan take some photo's. There are some stunning formations and they seem to be undamaged. Depressingly this is not always the case and it's hard to understand why a caver would break off or throw mud at pristine formations.
+Once at the master cave (lots of evidence of flooding) we headed upstream and helped Dan take some photos. There are some stunning formations and they seem to be undamaged. Depressingly this is not always the case and it's hard to understand why a caver would break off or throw mud at pristine formations.
 
 I think we went to Curry junction and explored the two ways on. It was quite a pleasant amble and we turned round when the formations finished. The exit was physically harder than expected, a nice little workout!
 

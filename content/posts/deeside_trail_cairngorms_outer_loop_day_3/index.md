@@ -72,7 +72,7 @@ My gps said I'd done 159km but seeing how it also said my maximum speed was 156k
   <img src="climb_up_edendon_water_7.jpg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>CAPTION</i></figcaption>
+  <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">

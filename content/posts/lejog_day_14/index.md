@@ -15,7 +15,7 @@ The forecast was for showers all day today but we only had one right at the end.
 
 John o' Groats isn't as tacky as Land's End but it's an innocuous lump of land. Our minibus transfer (www.tickettoridehighlands.co.uk) to Inverness just so happened to already be there so we only had to wait 10 minutes there.
 
-A really good trip, well worth doing. Avoid the A roads, buy some good cycling chamois shorts, avoid trying too hard and anyone can do it. Thanks for being a good ride companion Jim.
+A really good trip, well worth doing. Avoid the A roads, buy some good cycling chamois shorts, avoid trying too hard and anyone can do it. Thanks for being a good ride companion, Jim.
 
 102km 22.1av 4.37hrs 70.9max 1.3vkm
 

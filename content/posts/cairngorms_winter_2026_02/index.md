@@ -16,20 +16,20 @@ I'd first climbed in winter with Stuart decades ago but only recall one trip and
 
 Last year the conditions weren't quite as good and they never quite aligned with our free time. We'd got to the age where we had to drive up one day, climb for four days at the most (although realistically three days on a Scottish winter hill was enough) and then drive back on another day. Driving and climbing on the same day was too much and seeing how Simon did all the driving and didn't want to double up, we didn't do it. We'd also had a few trips where we had one good day, one average day and then soft slushy conditions or rain.
 
-This year we booked off the time but left booking the accommodation till the a week before when conditions were good. Obviously over that week it warmed up, big loose cornices formed and of our three climbing days the last one looked rubbish. By the time we drive up the first half of the first day looked good, after that it was forecast to either be too warm or raining. Bugger.
+This year we booked off the time but left booking the accommodation till a week before when conditions were good. Obviously over that week it warmed up, big loose cornices formed and of our three climbing days the last one looked rubbish. By the time we drove up the first half of the first day looked good, after that it was forecast to either be too warm or raining. Bugger.
 
 **Saturday 28th February 2026**
-The forecast was subzero until midday then maybe getting up to 2°C, light winds and loads of sunshine. The plan was to get to the Cairngorm Coire Cas carpark by sun up at 7am and climb in Coire an t-Sneachda. It's a friendly crag and we knew it reasonably well which helps when you don't do a lot of winter climbing, or climbing in general over the past year. There were reports of big loose cornices and [Olly](https://www.ollyrobertsoutdoors.co.uk/) confirmed it with recent photo. Jacob's Edge (110m II 1 star) looked like a safe bet though so that was our target. 
+The forecast was subzero until midday then maybe getting up to 2°C, light winds and loads of sunshine. The plan was to get to the Cairngorm Coire Cas carpark by sun up at 7am and climb in Coire an t-Sneachda. It's a friendly crag and we knew it reasonably well which helps when you don't do a lot of winter climbing, or climbing in general over the past year. There were reports of big loose cornices and [Olly](https://www.ollyrobertsoutdoors.co.uk/) confirmed it with a recent photo. Jacob's Edge (110m II 1 star) looked like a safe bet though so that was our target. 
 
 <figure style="text-align: center;"> <img src="sneachda_approach.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>Coire an t-Sneachda</i></figcaption> </figure>
 
-In the end the weather was fantastic, cold, dry and not windy. Simon did his normal level of faffing at the bottom - putting on waterproof trousers, getting cold hands etc. He had two radios to use which makes communication on the pitches much easier. I'd put mine in my pocket as I thought it wouldn't stay on the my rucksack shoulder strap, Simon thought otherwise. By the time we'd soloed up the easy snow slope to the start of the first pitch there were two groups ahead of us, one was just slow.  At this point a raising of the arm by Simon launched his radio down the slope, it did some impressive cartwheels and various bits disappeared in different directions.  Then it was our turn; Simon set off to lead and his left crampon fell off. After that it was plain sailing, there was no cornice at the top and the weather stayed fantastic. Stroll off the top and down to Tiso's for coffee and cake.
+In the end the weather was fantastic, cold, dry and not windy. Simon did his normal level of faffing at the bottom - putting on waterproof trousers, getting cold hands etc. He had two radios to use which makes communication on the pitches much easier. I'd put mine in my pocket as I thought it wouldn't stay on my rucksack shoulder strap, Simon thought otherwise. By the time we'd soloed up the easy snow slope to the start of the first pitch there were two groups ahead of us, one was just slow.  At this point a raising of the arm by Simon launched his radio down the slope, it did some impressive cartwheels and various bits disappeared in different directions.  Then it was our turn; Simon set off to lead and his left crampon fell off. After that it was plain sailing, there was no cornice at the top and the weather stayed fantastic. Stroll off the top and down to Tiso's for coffee and cake.
 
 <figure style="text-align: center;">
   <img src="faffing_at_the_bottom.jpg" 
        alt="Faffing at the bottom" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>Not yet inspecting his crampon. This was just before Simon set off on the first roped pitch - after he'd launched his brand new radio down the slope but before his left crampon fell off. oops!</i></figcaption>
+  <figcaption><i>Not yet inspecting his crampon. This was just before Simon set off on the first roped pitch - after he'd launched his brand new radio down the slope but before his left crampon fell off. Oops!</i></figcaption>
 </figure>
 
 
@@ -76,7 +76,7 @@ In the end the weather was fantastic, cold, dry and not windy. Simon did his nor
 </figure>
 
 
-Tomorrow's plan: up at six, check the forecast, climb in Fiaciall buttress of the weather was good enough, walk up Fiacaill ridge if it wasn't. Olly reckoned it would be OK tomorrow, despite the mixed forecast.
+Tomorrow's plan: up at six, check the forecast, climb in Fiaciall buttress if the weather was good enough, walk up Fiacaill ridge if it wasn't. Olly reckoned it would be OK tomorrow, despite the mixed forecast.
 
 **1st March 2026**
 Walked up.

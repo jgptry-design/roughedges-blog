@@ -28,7 +28,7 @@ Dan was visiting and testing a Ragley Piglet courtesy of [Stuart](http://rider
 </figure>
 
 
-Whenever I get a new bike there's always a bit of apprehension as to whether I made the right choice. The Dawson Close track and the loose downhill to Litton didn't put me off but it was the first climb of the day that started to convince me. From Foxup we climbed a brutal grass track up the flanks of Pen-y-Ghent to join Foxup road (really a track that contours the hill). I'd never ridden the whole thing without pushing and today was no different. What was different was how little I had to push, only about 20 metres instead of the usual 100's of metres. Partly it was down to the bone dry conditions but I'm sure there was a bit of a hardtail advantage there. The track then contours along a beautiful mix of grass and limestone track before dropping down to Hull Pot and then joining the Pennine Way to Horton in Ribblesdale. I thought a section of this track, where it turns from hard pack to rough exposed limestone with large rocks scattered around, would have me wishing for a full sus. It didn't. In fact I didn't remotely miss the Blur. 
+Whenever I get a new bike there's always a bit of apprehension as to whether I made the right choice. The Dawson Close track and the loose downhill to Litton didn't put me off but it was the first climb of the day that started to convince me. From Foxup we climbed a brutal grass track up the flanks of Pen-y-Ghent to join Foxup road (really a track that contours the hill). I'd never ridden the whole thing without pushing and today was no different. What was different was how little I had to push, only about 20 metres instead of the usual 100s of metres. Partly it was down to the bone dry conditions but I'm sure there was a bit of a hardtail advantage there. The track then contours along a beautiful mix of grass and limestone track before dropping down to Hull Pot and then joining the Pennine Way to Horton in Ribblesdale. I thought a section of this track, where it turns from hard pack to rough exposed limestone with large rocks scattered around, would have me wishing for a full sus. It didn't. In fact I didn't remotely miss the Blur. 
 
 <figure style="text-align: center;">
   <img src="blue_pig_x_17.jpg" 
@@ -41,18 +41,18 @@ Whenever I get a new bike there's always a bit of apprehension as to whether I 
 From Horton we headed to the Helwith Bridge pub only to find it closed. We climbed Long Lane Track to Churn Milk Hole and then carried our bikes to the summit. We'd passed a few walkers and after asking them to berate Rich who was lagging behind we started to feel guilty. Dan and I had reached the summit and there was no sign of Rich. Two walkers appeared who we recognised from the start of the climb and they joined in with our Rich bashing. Where were all the red socked militants today? Eventually an extremely large chap appeared who we'd also passed. If he had got here before Rich then maybe he was in serious trouble! He proceeded to tell us tales about how Rich was going really slow and had fallen off. Just as I started to get really worried he appeared, complaining of cramp and not having ridden his bike since 1750, BC. Because he was an ex Marine we tried not to show much sympathy.
 
 <figure style="text-align: center;">
-  <img src="blue_pig_x_20.jpg" 
+  <img src="blue_pig_x_16.jpg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>I didn't like the curved seatstays at first but they are growing on me now. I really like the fact that they are functional, allowing the brake to mount to the chainstay.</i></figcaption>
 </figure>
 
 
-The descent back towards Hull Pot was superb. Steep enough to be fast with slabs of gritstone all over the place. Then it drops to the limestone layer and turns into a built hard pack track with rocks randomly sticking out. By the bottom my hands where numb and I was surprised I didn't have a pinch flat. Definitely need more powerful brakes and to go tubeless.
+The descent back towards Hull Pot was superb. Steep enough to be fast with slabs of gritstone all over the place. Then it drops to the limestone layer and turns into a built hard pack track with rocks randomly sticking out. By the bottom my hands were numb and I was surprised I didn't have a pinch flat. Definitely need more powerful brakes and to go tubeless.
 
 We then repeated our route to Horton, Helwith Bridge, Long Lane and back to the van. We left Rich at the Helwith Bridge as his cramp wasn't getting better. A great first ride on the Blue Pig. Dan was very happy with his Piglet test, I think he's tempted to get one and Rich texted me a few days later asking about various hardtails!
 
-**02nd April 2012**
+**2nd April 2012**
 
 It was forecast snow on Tuesday so I had to get a quick ride in before the perfect trail conditions turned to mush. I decided on my local loop - road to Otterburn, non technical bridleway to the technical climb of Stockdale Lane, across to Malham Tarn, along Mastiles Lane and then down Weets Top. Stockdale Lane is mostly easyish going on a limestone track, sometimes loose, sometimes rocky. In 3 or 4 sections it gets steep and starts loose and turns to limestone cobbles. You have to get your line right and you have to have a bit of speed, which obviously requires fitness when going up hill! I'd only ever cleaned it a few times, usually when I was fit. I was convinced that my full sus Blur would be an advantage here because you could sit down and hopefully float over the rocks. 
 

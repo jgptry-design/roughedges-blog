@@ -12,7 +12,7 @@ author: Tompkins Jonathan
 
 Me and Olly Rees
 
-If you fancy a SRT trip with fine situations and some interesting rigging then Rumbling Hole is perfect. There's nothing difficult but it makes you think and isn't straight forward. You don't need the guide book, just pack the appropriate ropes and follow your nose.
+If you fancy a SRT trip with fine situations and some interesting rigging then Rumbling Hole is perfect. There's nothing difficult but it makes you think and isn't straightforward. You don't need the guide book, just pack the appropriate ropes and follow your nose.
 
 The entrance shaft is fantastic, especially when the waterfall is flowing at the other end. The initial fence post that is the first belay looks far better than the tree that is the second belay. Two Y hangs later and you're on the way down the rift. There was enough spray at the bottom to look intimidating but it turned out to be quite tame. This is the end of the easy bit, luckily it was Olly's turn to rig the rest!
 
@@ -24,7 +24,7 @@ At the bottom the sump is just round the corner whilst the other inlet is the en
 
 A good trip requiring some thoughtful rigging.  
 
-There's a report from the 1930's about the exploration of Rumbling Hole at
+There's a report from the 1930s about the exploration of Rumbling Hole at
 
 [http://www.yrc.org.uk/yrcweb/index.php/journal/vols6-11/volume6/75-no21/332-v6n21p229](http://www.yrc.org.uk/yrcweb/index.php/journal/vols6-11/volume6/75-no21/332-v6n21p229)
 

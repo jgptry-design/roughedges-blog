@@ -38,7 +38,7 @@ Throughout the whole cave there's some pristine calcite and lots of graffiti, th
 </figure>
 
 
-## Horeshoe Cave
+## Horseshoe Cave
 **Grade 1    Length 18m**
 
 [Survey](http://cavemaps.org/surveys/yss/full/YSS%201%20Horseshoe%20Cave.png) and [here](http://cavemaps.org/surveys/Independent/full/Ind%20Thorp%20(2007)%20Horseshoe%20Cave%20-%20Attermire.png)
@@ -89,7 +89,7 @@ Should be called Litter Cave. The guidebook mentions an excavated 6 metre pitch 
 
 [Surveys](http://cavemaps.org/cavePages/Attermire__Victoria%20Cave.htm)
 
-An impressively large entrance, 9m high by 12m wide, with an equally impressive scree slope that the Victorians created when they excavated the cave. They found lots of material from the Upper Paleolithic to Romano-Britsh material. Although it has a big entrance, it doesn't really go very far. There are various little loops to do and Pool Passage has some nice formations.
+An impressively large entrance, 9m high by 12m wide, with an equally impressive scree slope that the Victorians created when they excavated the cave. They found lots of material from the Upper Paleolithic to Romano-British material. Although it has a big entrance, it doesn't really go very far. There are various little loops to do and Pool Passage has some nice formations.
 
 **Wet Cave**
 

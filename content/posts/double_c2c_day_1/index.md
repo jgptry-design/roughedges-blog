@@ -33,7 +33,7 @@ At least it started dry. After averaging about 18kmh for the first 2 hours due t
   <img src="day_1-20190901_140132.jpg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>Admittedly Jim didn't bring the kitchen sink bit he did bring everything else.</i></figcaption>
+  <figcaption><i>Admittedly Jim didn't bring the kitchen sink but he did bring everything else.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">

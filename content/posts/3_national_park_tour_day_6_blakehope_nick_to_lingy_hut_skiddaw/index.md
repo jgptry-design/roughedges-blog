@@ -39,7 +39,7 @@ date: 2020-07-09
 
 My rear hub had been playing up all week, even though it was brand new. It made lots of horrible noises and occasionally it didn't engage immediately but it worked well enough to keep going. By Carlisle it had got a bit worse but I still stocked up on food for the last two days. 
 
-By the time I got to Fellside, at the north side of the Skiddaw hills, I was a bit tired and there was a fair bit of pushing on the route I'd chosen. I did see three mountain biker on a much easier footpath that goes over Low Pike and High Pike, missing out Calebreck and the push up Carrock Beck bridleway. Wish I'd know about that before hand, looked much easier. There's some great riding round here that I've never explored, I must come back. I met more mtbs here than on the rest of the trip - five, and saw another three.
+By the time I got to Fellside, at the north side of the Skiddaw hills, I was a bit tired and there was a fair bit of pushing on the route I'd chosen. I did see three mountain biker on a much easier footpath that goes over Low Pike and High Pike, missing out Calebreck and the push up Carrock Beck bridleway. Wish I'd know about that beforehand, looked much easier. There's some great riding round here that I've never explored, I must come back. I met more mtbs here than on the rest of the trip - five, and saw another three.
 
 Lingy Hut was empty. It's quite warm inside, I assume they insulated it. I could sit outside, sheltered from the wind looking at the view down Grainsgill Beck towards Mosedale, it was fantastic.
 

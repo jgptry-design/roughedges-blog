@@ -9,7 +9,7 @@ draft: false
 date: 2018-12-11
 author: Tompkins Jonathan
 ---
-A quick solo trip, It's been a while since I've been down the dry route and because I want it on my LCL approved cave list it required a revisit.
+A quick solo trip. It's been a while since I've been down the dry route and because I want it on my LCL approved cave list it required a revisit.
 
 <figure style="text-align: center;">
   <img src="sell_gill_holes_dry_route-screenshot_20181208_162959_weatherpro.jpg" 
@@ -59,7 +59,7 @@ Prior to this the weather was very wet with rain on Saturday and overnight into 
   <img src="sell_gill_holes_dry_route-20181209_092712.jpg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>At at 9.45am the Ribble in Horton looked much more benign.</i></figcaption>
+  <figcaption><i>At 9.45am the Ribble in Horton looked much more benign.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">

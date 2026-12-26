@@ -12,7 +12,7 @@ tags:
 
 **WARNING - My description of this mine downplays the seriousness of the trip, as I'm an experienced vertical caver. Don't attempt it unless you're competent with SRT and experienced in mines.**
 
-TL; DR
+TL;DR
 Croesor Mine to Rhosydd Mine, a fantastic trip. Relatively easy but with some awesomely large chambers, half of them flooded, and lots of "interesting" bridges, a zipline and abseils, including one into a boat. All the insitu gear is mostly in good condition at the moment and route finding with a description is easy. And John Martin and I stayed dry. Highly recommended.
 
 Our main target for this trip. There are useful descriptions at:

@@ -21,11 +21,11 @@ author: Tompkins Jonathan
 
 **Askham to Richmond via the Tan Hill Inn**
 
-**99.6km 1815vm 5hr19m*
+**99.6km 1815vm 5hr19m**
 
 A much easier day, it even started dry. Breakfast wasn't up to the usual standard as the café in Shap had closed down so we had to make do with eating outside the co-op.
 
-There were only a couple of stiff short climbs in the morning. Crosby Ravenscroft, Maulds Meaburn and Great Asby were all beautiful villages, sort of Midsummers Murders territory but in the north.  Well worth a future visit.
+There were only a couple of stiff short climbs in the morning. Crosby Ravenscroft, Maulds Meaburn and Great Asby were all beautiful villages, sort of Midsomer Murders territory but in the north.  Well worth a future visit.
 
 <figure style="text-align: center;">
   <img src="day_3-20190903_140008.jpg" 

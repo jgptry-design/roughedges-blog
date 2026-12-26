@@ -21,13 +21,13 @@ This discussion happened last Thursday and with a good forecast we decided to go
 
 <figure style="text-align: center;"> <img src="view_from_shepards_crag_in_borrowdale_1.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>Looks too nice for October</i></figcaption> </figure>
 
-Upon arriving at the crag Sue was immediately disappointed that the café wasn't open. Sue likes coffee and she likes drinking coffee in cafés. I think she likes this more than anything else but she won't admit it. She certainly likes coffee; along with wine it's the only thing most people have seen her drinking, in fact she doesn't even like water. Sue was so concerned about the café not being open that she suggested we visit one down the road that she had seen on the way. "No! Lets get the climbing out of the way!" I never miss an opportunity to get my point across that I'm helping her and sacrificing myself. 
+Upon arriving at the crag Sue was immediately disappointed that the café wasn't open. Sue likes coffee and she likes drinking coffee in cafés. I think she likes this more than anything else but she won't admit it. She certainly likes coffee; along with wine it's the only thing most people have seen her drinking, in fact she doesn't even like water. Sue was so concerned about the café not being open that she suggested we visit one down the road that she had seen on the way. "No! Let's get the climbing out of the way!" I never miss an opportunity to get my point across that I'm helping her and sacrificing myself. 
 
-Brownie points earned : 1, although if Sue saw through my plan it's minus 5
+Brownie points earned: 1, although if Sue saw through my plan it's minus 5
 
-The walk in to Shepherd's is approximately 3 minutes, we found our route after about an hour of wandering along the bottom of the crag. Molly enjoyed herself. 
+The walk in to Shepherd's is approximately 3 minutes. We found our route after about an hour of wandering along the bottom of the crag. Molly enjoyed herself. 
 
-We were looking for Little Chamonix, a classic VD multipitch. To be fair to Sue she hadn't been here for a long time but that wasn't the problem, her guidebook reading skills were. Of course I could have helped out but by moping along behind her, leaning on things to emphasise the weight of the rucksack (I have to carry everything) and generally looking down trodden I hoped to earn more points.
+We were looking for Little Chamonix, a classic VD multipitch. To be fair to Sue she hadn't been here for a long time but that wasn't the problem, her guidebook reading skills were. Of course I could have helped out but by moping along behind her, leaning on things to emphasise the weight of the rucksack (I have to carry everything) and generally looking downtrodden I hoped to earn more points.
 
 Brownie points earned: 1 for the rucksack carrying, 2 for enduring the arduous trek. 
 
@@ -35,7 +35,7 @@ We eventually found the route, having already walked past it once. The start was
 
 <figure style="text-align: center;"> <img src="view_from_shepards_crag_in_borrowdale_3.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>Sound of me moaning not included</i></figcaption> </figure>
 
-Sue sets off up the climb and I belay, occasionally throwing sticks for Molly. Eventually it's time for me to follow and I find the climb reasonable although I don't particularly enjoy it. When I reach the belay all thoughts of brownie points disappear and a mild panic sets in. I'm a bit pedantic about placing gear on climbs and belays in particular. Sue is belayed to a small oak tree by a sling which is bombproof. She's is also tied into one of it's roots which looks decidedly rotten. I test it, it moves, I panic. Sue's third piece of gear is one of her favourites, the smallest Friend on her rack rammed into a slightly flared shallow crack. By now my generally good mood has gone dramatically downhill and what follows was a period of me moaning, rearranging the belay, faffing around and making a bit of a tit of myself. 
+Sue sets off up the climb and I belay, occasionally throwing sticks for Molly. Eventually it's time for me to follow and I find the climb reasonable although I don't particularly enjoy it. When I reach the belay all thoughts of brownie points disappear and a mild panic sets in. I'm a bit pedantic about placing gear on climbs and belays in particular. Sue is belayed to a small oak tree by a sling which is bombproof. She's also tied into one of its roots which looks decidedly rotten. I test it, it moves, I panic. Sue's third piece of gear is one of her favourites, the smallest Friend on her rack rammed into a slightly flared shallow crack. By now my generally good mood has gone dramatically downhill and what followed was a period of me moaning, rearranging the belay, faffing around and making a bit of a tit of myself. 
 
 Brownie points earned: minus 5 for lots of moaning and faffing by me.
 
@@ -47,14 +47,14 @@ We then go back to Little Chamonix and it's dried out sufficiently to give it a 
 
 Brownie points earned: minus 2 for moaning too much at the belay
 
-Sue wanted to do another route but she always does too much, hurts herself and then gets upset when I say I told her so. Plus it was late and would soon be cold and I didn't want to be stuck up a route, in the dark with a frozen girlfriend. Girlfriends are difficult to carry off a crag when frozen, although easier to slide down a hill. Sue was reluctant to leave the crag at first but then I mentioned that the café would be open and we were off. A black coffee for a Sue (instant, not what Sue wanted) and a coffee and cheesecake for me (lemon, nice but base too soft) and Molly found another stick.
+Sue wanted to do another route but she always does too much, hurts herself and then gets upset when I say I told her so. Plus it was late and would soon be cold and I didn't want to be stuck up a route, in the dark with a frozen girlfriend. Girlfriends are difficult to carry off a crag when frozen, although easier to slide down a hill. Sue was reluctant to leave the crag at first but then I mentioned that the café would be open and we were off. A black coffee for Sue (instant, not what Sue wanted) and a coffee and cheesecake for me (lemon, nice but base too soft) and Molly found another stick.
 
 Total brownie points earned: 9
 
 Total brownie points lost: 7
 
-As a brownie point earning exercise it wasn't really a success. Two points for a days effort isn't economical. However, I did actually enjoy one of the routes and Sue bought me a pub meal that evening. The best result was finding a new beer at the pub, The Gamecock in Austwick. 
+As a brownie point earning exercise it wasn't really a success. Two points for a day's effort isn't economical. However, I did actually enjoy one of the routes and Sue bought me a pub meal that evening. The best result was finding a new beer at the pub, The Gamecock in Austwick. 
 
 <figure style="text-align: center;"> <img src="crafty_devil.jpeg" style="max-width: 30%; height: auto;"> <figcaption><i></i></figcaption> </figure>
 
-Crafty Devil by Thwaites is absolutely fantastic. The description immediately puts you off - a 4.3% bitter with cinnamon and cloves! It fact it tastes great and the spices knock the edge off the bitter and to me it's more like a stout. It was so good I had another one the next day.
+Crafty Devil by Thwaites is absolutely fantastic. The description immediately puts you off - a 4.3% bitter with cinnamon and cloves! In fact it tastes great and the spices knock the edge off the bitter and to me it's more like a stout. It was so good I had another one the next day.

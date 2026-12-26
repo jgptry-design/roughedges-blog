@@ -8,7 +8,7 @@ tags:
 draft: false
 description: The tedious, over complicated process of choosing a backup light for caving
 ---
-My Petzl Tikka finally gave up the ghost, being hung around [Mollys'](http://jonathantompkins.blogspot.co.uk/2012/06/spaniel-lake-and-stick.html) neck and constantly splashed in caves was too much for it. I needed a new backup caving light, something small, light, waterproof and rugged. It needs to be powerful enough to carrying on caving with rather than being only just powerful enough of get out of a cave. I also need some lights for my groups, both for night hikes and caving, and the fewer the batteries required the better.
+My Petzl Tikka finally gave up the ghost, being hung around [Mollys'](http://jonathantompkins.blogspot.co.uk/2012/06/spaniel-lake-and-stick.html) neck and constantly splashed in caves was too much for it. I needed a new backup caving light, something small, light, waterproof and rugged. It needs to be powerful enough to carry on caving with rather than being only just powerful enough to get out of a cave. I also need some lights for my groups, both for night hikes and caving, and the fewer the batteries required the better.
 
 [Inglesport](http://www.inglesport.com/) has some [Fenix](http://www.inglesport.com/catalogsearch/result/?order=name&dir=desc&q=fenix) lights in that at first glance looked cheaper and more powerful than the Tikka so I thought I'd give them a go. They've both been down various caves and also helped me find the perfectly black [Bessie](http://jonathantompkins.blogspot.co.uk/2012/08/bessie.html) at night.
 
@@ -30,7 +30,7 @@ It looks more like a proper head light and has a headline grabbing 200 lumens fo
 
 According to Fenix, power outputs are:
 
-200 lumens - 1 hour 40 minute - in reality the output drops off after 5 minutes so it doesn't explode
+200 lumens - 1 hour 40 minutes - in reality the output drops off after 5 minutes so it doesn't explode
 
 100 lumens - 4 hour 30 minute runtime - significantly better duration than the HL21
 
@@ -40,7 +40,7 @@ According to Fenix, power outputs are:
 
 SOS morse signal mode - hmm, great
 
-Red light mode - hmm, does anyone ever use this setting. Any cavers in Amsterdam?
+Red light mode - hmm, does anyone ever use this setting? Any cavers in Amsterdam?
 
 I also like this torch although I actually prefer the beam of the HL21. I also prefer the fact that the HL21 is actually immersion proof and less noticeable when hung around your neck.
 

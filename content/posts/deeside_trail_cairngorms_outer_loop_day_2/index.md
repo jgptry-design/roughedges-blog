@@ -12,13 +12,13 @@ author: Tompkins Jonathan
 ---
 I was a bit cold last night, my lightweight spring to autumn bag doesn't seem to include Scotland. I was also a bit cold in the morning, putting on wet gloves didn't help. I warmed them up by putting them in my lycra shorts. It felt nice at first but they were soon cold again after 30 seconds of downhill.
 
-Some great riding today. A bit of singletrack and plenty of forest road before Ballater. I popped into a bike shop here to buy a new cassette, thinking that the slipping in the first two gears was due to worn sprockets. Turns out it just needed every so slightly adjusting. 
+Some great riding today. A bit of singletrack and plenty of forest road before Ballater. I popped into a bike shop here to buy a new cassette, thinking that the slipping in the first two gears was due to worn sprockets. Turns out it just needed ever so slightly adjusting. 
 
-Ballater is next to the river Dee. My route went down an adjacent valley, the River Muick, and then climbed up the Lochnagar track over the Cairngorms and back down into the Dee valley at Braemar. This was the highlight of the trip so far. The tops of the hills where covered in cloud, there was still some patches of snow higher up and the were little granite outcrops and boulders everywhere. I'd ridden into a headwind down the valley but this turned into a tailwind on the climb out of the Muick valley. It started with a push on rocky singletrack which had me worried as there was a lot of up to do. It soon turned into a rideable path through woodland and then turned into doubletrack as the trees ended. This doubletrack then turned into a steep bolder fest; more pushing. As the track became more rideable and then leveled out I was flying. Then it went downhill and I was doing at least 40km/hr. 
+Ballater is next to the river Dee. My route went down an adjacent valley, the River Muick, and then climbed up the Lochnagar track over the Cairngorms and back down into the Dee valley at Braemar. This was the highlight of the trip so far. The tops of the hills where covered in cloud, there was still some patches of snow higher up and there were little granite outcrops and boulders everywhere. I'd ridden into a headwind down the valley but this turned into a tailwind on the climb out of the Muick valley. It started with a push on rocky singletrack which had me worried as there was a lot of up to do. It soon turned into a rideable path through woodland and then turned into doubletrack as the trees ended. This doubletrack then turned into a steep boulder fest; more pushing. As the track became more rideable and then levelled out I was flying. Then it went downhill and I was doing at least 40km/hr. 
 
-After a brief stop in a shelter as it started to rain the track turned into a techy singletrack across the hillside and then downhill into Braemar. Great riding and awesome scenary. 
+After a brief stop in a shelter as it started to rain the track turned into a techy singletrack across the hillside and then downhill into Braemar. Great riding and awesome scenery. 
 
-Fish and chips in Braemar followed by a odd wild camp just off a road overlooking the river Dee.
+Fish and chips in Braemar followed by an odd wild camp just off a road overlooking the river Dee.
 
 89km 6hrs30 1555vm 
 

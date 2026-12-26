@@ -2,7 +2,7 @@
 title: Bikepacking in Wharfedale & Bishopdale
 draft: false
 date: 2011-11-11
-description: A last minute bikepacking trip in Wharfdale and Bishopdale in the Yorkshire Dales
+description: A last minute bikepacking trip in Wharfedale and Bishopdale in the Yorkshire Dales
 tags:
   - England
   - Yorkshire-Dales
@@ -15,7 +15,7 @@ In late August [Stuart](http://yorkshirebiking.com/) and I decided to go on a 
 
 We never made it.
 
-The day we set off was fantastic weather but unfortunately we had to set off late. We rode about 18km to Kettlewell where we sat outside a cafe, underneath a big umbrella, watching the heavens open. We then proceeded to try and get each other to admit that they didn't want to carry on riding and bivvying in the rain. We pussy footed around for what seemed like ages, each of us trying not to admit how pathetic we were until we mutually decided to call it a day and ride home, swearing never to tell a sole what had happened.
+The day we set off was fantastic weather but unfortunately we had to set off late. We rode about 18km to Kettlewell where we sat outside a cafe, underneath a big umbrella, watching the heavens open. We then proceeded to try and get each other to admit that they didn't want to carry on riding and bivvying in the rain. We pussy footed around for what seemed like ages, each of us trying not to admit how pathetic we were until we mutually decided to call it a day and ride home, swearing never to tell a soul what had happened.
 
 Ruined that now.
 
@@ -28,7 +28,7 @@ I think Stuart rode to Nidderdale the next day in an epic round trip on his trus
   <figcaption><i>Santa Cruz Blur loaded up with a very basic setup</i></figcaption>
 </figure>
 
-My rough aim was to ride as far as I comfortably could, bivvy and ride back in a big loop. Earlier in the year, whilst working at Buckden House OEC I'd gone for a run to the southern end of the summit of Buckden Pike and gazed longingly at a trail that disappeared into the distance. I'd never ridden it and immediately that made it more appealing. It helped that in the distance I could see an obvious trail that wasn't on the map which looked like it could be joined to a lost bit of bridleway; it had to be ridden. There was also a bridleway above Bishopdale, from Thoralby over Stake Moss to Cray that I had never done; 11kms without crossing a road and also the ridge between Wharfedale and Littondale. So with the chance to ride four trails that were new to me and bivvy out whilst really sweaty and dirty, I set off full of enthusiasm. Except for the sweaty and dirty bit, I wasn't really keen on that. I was also full of doubt because I wasn't sure how fit I was. Plus I wasn't sure I had enough food and I'd neglected to tell Sue exactly where I was going, making the prospect of having an accident in the middle off the moors a little bit more exciting.
+My rough aim was to ride as far as I comfortably could, bivvy and ride back in a big loop. Earlier in the year, whilst working at Buckden House OEC I'd gone for a run to the southern end of the summit of Buckden Pike and gazed longingly at a trail that disappeared into the distance. I'd never ridden it and immediately that made it more appealing. It helped that in the distance I could see an obvious trail that wasn't on the map which looked like it could be joined to a lost bit of bridleway; it had to be ridden. There was also a bridleway above Bishopdale, from Thoralby over Stake Moss to Cray that I had never done; 11kms without crossing a road and also the ridge between Wharfedale and Littondale. So with the chance to ride four trails that were new to me and bivvy out whilst really sweaty and dirty, I set off full of enthusiasm. Except for the sweaty and dirty bit, I wasn't really keen on that. I was also full of doubt because I wasn't sure how fit I was. Plus I wasn't sure I had enough food and I'd neglected to tell Sue exactly where I was going, making the prospect of having an accident in the middle of the moors a little bit more exciting.
 <figure style="text-align: center;">
   <img src="horse_head_moor_near-birks-tarn-02.jpg" 
        alt="ALT TEXT" 
@@ -43,16 +43,16 @@ The end of my new track finished before the start of a bridleway. The Wasset Fel
 
 When I ride trails like this that are obviously unpopular I always imagine I'm the first to ride them. It's complete rubbish of course, some bloke in a Tweed suit riding a penny farthing 100 years ago will have beaten me to it.
 
-It was starting to get late and I decided to have a pub meal in Thoralby. I love bivvying and cooking but not as much as a pub meal and a pint. Especially when my camp meal was to consist of noodles and soup, a rather hastily arranged meal. Unfortunately the pub didn't open for another few hours and I didn't want to wait. So I set of to Cray and the White Lion, over more trails that were in perfect condition that I hadn't ridden before. I even managed to avoid a massive thunder cloud which I thought would swallow me up.
+It was starting to get late and I decided to have a pub meal in Thoralby. I love bivvying and cooking but not as much as a pub meal and a pint. Especially when my camp meal was to consist of noodles and soup, a rather hastily arranged meal. Unfortunately the pub didn't open for another few hours and I didn't want to wait. So I set off to Cray and the White Lion, over more trails that were in perfect condition that I hadn't ridden before. I even managed to avoid a massive thunder cloud which I thought would swallow me up.
 
 The White Lion seems to be open all the time, at least it is every time I pass it and I arrived there at last light. I chose a table equidistant from the other patrons, not because I didn't like them but because I didn't smell very nice. Sausages and mash, a pint and a dessert, a warm friendly pub. Ahh, the well earned joys of wild camping!
 
-It soon came time to leave and find somewhere to camp and I had a perfect nights sleep behind a wall in a field under my tarp. I have to admit to being a bit worried about slugs crawling over me but there was no trace in the morning. Phew.
+It soon came time to leave and find somewhere to camp and I had a perfect night's sleep behind a wall in a field under my tarp. I have to admit to being a bit worried about slugs crawling over me but there was no trace in the morning. Phew.
 <figure style="text-align: center;">
   <img src="horse_head_moor_near-birks-tarn-04.jpg" 
        alt="ALT TEXT" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>Horse Head Moor near Briks Tarn</i></figcaption>
+  <figcaption><i>Horse Head Moor near Birks Tarn</i></figcaption>
 </figure>
 
 I set off early and rode and pushed up Horse Head Moor. What followed was more good luck. The weather was perfect and the singletrack through the grass should have been slow and tiresome. Instead it was just right and there was only one short section of peat hags to battle. Near Birks Tarn I stopped to bask in the sun, enjoy the view and eat the last of my food. I also have to admit to feeling quite smug about enjoying such a fantastic mid week ride when most people were at work. Sorry.

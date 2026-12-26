@@ -1,6 +1,6 @@
 ---
 title: Via Ferrata in the Dolomites
-description: A trip to  Cortina in the Dolomites to do via ferratas
+description: A trip to Cortina in the Dolomites to do via ferratas
 draft: false
 date: 2026-06-15
 author: Tompkins Jonathan
@@ -12,9 +12,9 @@ tags:
 ---
 I'd tried to go to the Dolomites last year and after an invite to go and do via ferrata this year I cancelled work and jumped at the chance.
 
-We were flying to Verona and there were flight controller strikes and Italy wide EasyJet staff strikes but Italian law states that flights should fly and land early morning. That didn't stop EasyJet cancelling my flight the evening before it was due, with no reason given and no mention of how much the refund was, or any help on the best alternative to fly to. Bar Stewards. I lost my Manchester airport car park booking because I'd booked the cheapest option (no cancelling or moving), late thinking that EasyJet would have not cancel that late. Could have been worse, John Abslon had his flight cancelled after he went through security.
+We were flying to Verona and there were flight controller strikes and Italy wide EasyJet staff strikes but Italian law states that flights should fly and land early morning. That didn't stop EasyJet cancelling my flight the evening before it was due, with no reason given and no mention of how much the refund was, or any help on the best alternative to fly to. Bar Stewards. I lost my Manchester airport car park booking because I'd booked the cheapest option (no cancelling or moving), late thinking that EasyJet would not have cancelled that late. Could have been worse, John Abslon had his flight cancelled after he went through security.
 
-In the end I got a Ryan Air flight to Venice with Simon Treddnick and arrived there Sunday instead of Saturday, and a bus to Cortina. A long day but it worked. Simon Gannon and Ian Stubbs had arrived on the original day and they picked is up from the bus station.
+In the end I got a Ryan Air flight to Venice with Simon Treddnick and arrived there Sunday instead of Saturday, and a bus to Cortina. A long day but it worked. Simon Gannon and Ian Stubbs had arrived on the original day and they picked us up from the bus station.
 
 <figure style="text-align: center;">
   <img src="20260614_windowview.jpg" 
@@ -30,9 +30,9 @@ In the end I got a Ryan Air flight to Venice with Simon Treddnick and arrived th
 
 We'd turned up two weeks too early, the lifts were closed and there was still snow on the highest routes. The local [guides](www.guidescortina.com) suggested 5 suitable routes so we chose a friendly intro and set off.
 
-I was used to French via ferratas that had stemples to climb and cables to clip into. Here it seemed that you could have stemples or cables but not both. Consequently it felt closer to climbing that via ferrata at times. Italy is notorious for a lack of building regulations and collapsing bridges. This route only had two badly fraying sections!
+I was used to French via ferratas that had stemples to climb and cables to clip into. Here it seemed that you could have stemples or cables but not both. Consequently it felt closer to climbing than via ferrata at times. Italy is notorious for a lack of building regulations and collapsing bridges. This route only had two badly fraying sections!
 
-On the summit there were some WW1 trenches and gun emplacements. I'd recently listened to a podcast about the fighting in this area and it sounded horrible. Hundreds of thousands dead, freezing to death in winter, finding cover in barren limestone with little soil cover. Apparently the Italians only entered the war to gain land whereas everyone elsewas fighting for some sort of principle.
+On the summit there were some WW1 trenches and gun emplacements. I'd recently listened to a podcast about the fighting in this area and it sounded horrible. Hundreds of thousands dead, freezing to death in winter, finding cover in barren limestone with little soil cover. Apparently the Italians only entered the war to gain land whereas everyone else was fighting for some sort of principle.
 
 Overall an enjoyable route; nothing extreme, a bit of a tedious walk-in, finished off with a bit of history and a pleasant walk off.
 
@@ -165,7 +165,7 @@ ___
 
 Not too hot, a lot in the shade, easy short approach and lots of good via ferrata and views and a cracking scree descent to finish. Much better than yesterday, including the tiramisu cheesecake in the bar.
 
-Ian has some strict ethics about via ferrata: only one hand on the cable and definitely no standing on bolts. Everyone else just did whatever was easiest and quickest, as any normal person would. He was out voted 4 to 1.
+Ian has some strict ethics about via ferrata: only one hand on the cable and definitely no standing on bolts. Everyone else just did whatever was easiest and quickest, as any normal person would. He was outvoted 4 to 1.
 
 <figure style="text-align: center;">
   <img src="20260616_1_strobel_desc.jpg" 
@@ -362,7 +362,7 @@ ___
 **Via Ferrata Punta Anna**
 5.7km, grade 5c, 4.5hrs, total ascent 700m
 
-This was the big one in the area and really popular. We couldn't do it all (7hrs, 1200m ascent) because the lifts weren't open for the descent and there was still snow and ice on the upper sections but what we did was great. The views were the best yet, right up in typical Dolomites terrain. The via ferrata itself was quite burley in places, lots of laybacking up blank rock whilst pulling like crazy on the cables. 
+This was the big one in the area and really popular. We couldn't do it all (7hrs, 1200m ascent) because the lifts weren't open for the descent and there was still snow and ice on the upper sections but what we did was great. The views were the best yet, right up in typical Dolomites terrain. The via ferrata itself was quite burly in places, lots of laybacking up blank rock whilst pulling like crazy on the cables. 
 
 The terrain was incredible, acres of rock everywhere, most of it covered in debris. Even the scree descent was awesome, much easier than yesterday's for some reason. 
 
@@ -489,7 +489,7 @@ A technically easy but historically fascinating trip through the WW1 tunnels bui
 
 An easy walk up, except for the altitude, and then soon onto the 1a graded via Ferrata. It's basically a path with a bit of exposure, kit isn't really required. This leads to the Martini Ledge where the Italians dug numerous tunnels so that they could blow the top of the mountain off. By this time the Austrians had realised what was going to happen and left. You can still see the scar at the top of the cliff and the debris at the bottom, as well as the bit of mountain that the Austrians blew up.
 
-The meat of the route are the tunnels (700m of ascent?) that ascend all the way to the summit. They are impressively big, tall enough to not need to stoop and wide enough for two people. There are windows every so often, some for machine guns, some for artillery, all for chucking the mining debris out, as well as side passages for ammunition, housing and whatever else they needed. Not sure where the loos where. They fought on these hills for two years, through freezing winters, and lost 100's of thousands of people on both sides. Madness.
+The meat of the route are the tunnels (700m of ascent?) that ascend all the way to the summit. They are impressively big, tall enough to not need to stoop and wide enough for two people. There are windows every so often, some for machine guns, some for artillery, all for chucking the mining debris out, as well as side passages for ammunition, housing and whatever else they needed. Not sure where the loos were. They fought on these hills for two years, through freezing winters, and lost 100's of thousands of people on both sides. Madness.
 
 It's a great trip, really worth doing. We were originally going to get the cable car down but after drinks in the bar we decided to follow a via ferrata down, basically another steep path with the occasional wire. At the bottom you can see the bits of the mountain that they blew up.
 
@@ -545,7 +545,7 @@ It's a great trip, really worth doing. We were originally going to get the cable
   <img src="20260618_13_machine_gun.jpg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>Every so often here was a room made up as it would originally have been.</i></figcaption>
+  <figcaption><i>Every so often there was a room made up as it would originally have been.</i></figcaption>
 </figure>
 
 
@@ -648,7 +648,7 @@ It's a great trip, really worth doing. We were originally going to get the cable
   <img src="20260618_41_blown_up.jpg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>That's what they blew up, just below the highest peak..</i></figcaption>
+  <figcaption><i>That's what they blew up, just below the highest peak.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">

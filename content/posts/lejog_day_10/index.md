@@ -73,7 +73,7 @@ Arran was gorgeous although we didn't see any otters or seals, or seals fighting
 </figure>
 
 
-I felt ok up to this point but I had a nap on the ferry. When we got off I just couldn't ride fast enough to keep up with Jim. I free wheeled as much as possible and if the gap to Jim got too large I made a bit of an effort. 35km later we stopped in Ardrishaig for some food and a coffee. I put my head on the table and closed my eyes five 5 minutes until the food arrived. It did the trick and when we set off I felt normal again. There were some great views along this stretch to Ardrishaig although I mostly stared at the tarmac in front of me.
+I felt ok up to this point but I had a nap on the ferry. When we got off I just couldn't ride fast enough to keep up with Jim. I freewheeled as much as possible and if the gap to Jim got too large I made a bit of an effort. 35km later we stopped in Ardrishaig for some food and a coffee. I put my head on the table and closed my eyes for five minutes until the food arrived. It did the trick and when we set off I felt normal again. There were some great views along this stretch to Ardrishaig although I mostly stared at the tarmac in front of me.
 
 <figure style="text-align: center;">
   <img src="much-needed.jpg" 
@@ -89,7 +89,7 @@ I felt ok up to this point but I had a nap on the ferry. When we got off I just 
   <figcaption><i>Somewhere</i></figcaption>
 </figure>
 
-After that it was back to normal. The dreaded logging trucks didn't materialize and most of the drivers were quite sensible when overtaking. We only got caught in two showers and the headwind wasn't quite as bad as it was forecast. 
+After that it was back to normal. The dreaded logging trucks didn't materialise and most of the drivers were quite sensible when overtaking. We only got caught in two showers and the headwind wasn't quite as bad as it was forecast. 
 
 A quick shower at the hostel and then the largest fish and chips I've ever seen at one of the gadzillion chippies on Oban.
 

@@ -236,11 +236,11 @@ Had to book another hotel because wild camping wasn't going to happen in this va
 
 I'm convinced there was a cat playing with a ball on the roof of my room all last night.
 
-Turns out I could have just about wild camped last night although I would have had to hide from locals in olive groves. It's not easy camping round here; it's rocky and steep, not too mention illegal.
+Turns out I could have just about wild camped last night although I would have had to hide from locals in olive groves. It's not easy camping round here; it's rocky and steep, not to mention illegal.
 
-The day started with a lot of road and a 560m climb over 11km, plus another 100m over 2km off-road. My brakes were getting really noisy so I checked them. The rear brakes were bad so I changed them but couldn't get the disk back in, turns out the pistons were a bit cockled. After using every flat tool I had to prize then apart, and breaking my mini pliers doing the same thing, I eventually got one new pad and one old pad in.
+The day started with a lot of road and a 560m climb over 11km, plus another 100m over 2km off-road. My brakes were getting really noisy so I checked them. The rear brakes were bad so I changed them but couldn't get the disk back in, turns out the pistons were a bit cockled. After using every flat tool I had to prize them apart, and breaking my mini pliers doing the same thing, I eventually got one new pad and one old pad in.
 
-There was lots of road of varying quality today, often road uphill and off-road downhill, the perfect combination. I eventually found a perfect camp spot; an abandoned concrete platform with three walls. Sheltered, not visible from the nearby tiny road and they're was no-one else around, I think.
+There was lots of road of varying quality today, often road uphill and off-road downhill, the perfect combination. I eventually found a perfect camp spot; an abandoned concrete platform with three walls. Sheltered, not visible from the nearby tiny road and there was no-one else around, I think.
 
 <figure style="text-align: center;">
   <img src="20251114_113126.jpg" 
@@ -297,7 +297,7 @@ There was lots of road of varying quality today, often road uphill and off-road 
 
 ## Day five - l'Atzubia to Font Freda on Alt de La Font Freda
 **15th November 2025**
-67km, 1400m ascent, 1130 descent.
+67km, 1400m ascent, 1130m descent.
 
 <figure style="text-align: center;">
   <img src="20251115_073838.jpg" 
@@ -397,7 +397,7 @@ After the next village there's a tough climb up a concrete road followed by a we
   <img src="20251115_173849.jpg" 
        alt="ALT TEXT" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>Now that I look at it it doesn't look like a good campsite, but it was.</i></figcaption>
+  <figcaption><i>Now that I look at it, it doesn't look like a good campsite, but it was.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
@@ -418,7 +418,7 @@ A quick blast downhill in all my clothes, breakfast and coffee in the village an
 
 There are lots of nice medieval villages with castles perched on rocky outcrops in this valley - Baneres de Mariola, Biar and Sax, well worth a visit.
 
-I'd spied a potential wildcamp on the map but it turned out to be too busy. Luckily Sax had an El Plano, a picnic spot with free camping, hot showers and loos. Unfortunately you can't flush loo paper down the loos and the basket was full, not too mention that someone had vomited on the loo seat. That was a problem to be solved tomorrow.
+I'd spied a potential wildcamp on the map but it turned out to be too busy. Luckily Sax had an El Plano, a picnic spot with free camping, hot showers and loos. Unfortunately you can't flush loo paper down the loos and the basket was full, not to mention that someone had vomited on the loo seat. That was a problem to be solved tomorrow.
 
 <figure style="text-align: center;">
   <img src="20251116_103642.jpg" 
@@ -540,4 +540,4 @@ At the top of the last pass above Alicante, I sat for ages looking at the view a
 </figure>
 
 
-It's an good route, worth doing with some spectacular views and situations and interesting medieval villages. If you want a full on mountain biking or gravel route then don't do it, it's a mixture of MTB, gravel and road. And if you don't like pushing then don't do it. Bikepacking.com days it's 50% off-road and 99% rideable. That might be accurate but that 1% feels really significant. It might be 1% on an unloaded bike ridden by a 20 year old. It's worth it though.
+It's a good route, worth doing with some spectacular views and situations and interesting medieval villages. If you want a full on mountain biking or gravel route then don't do it, it's a mixture of MTB, gravel and road. And if you don't like pushing then don't do it. Bikepacking.com says it's 50% off-road and 99% rideable. That might be accurate but that 1% feels really significant. It might be 1% on an unloaded bike ridden by a 20 year old. It's worth it though.

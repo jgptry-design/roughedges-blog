@@ -32,6 +32,6 @@ This was said after he soundly beat me on an icy downhill.
 Stuart gently persuading his Ragley Ti into compliance.
 
 **"Don't wish your ride away"**
-When asked how far to the top it was.
+When asked how far it was to the top.
 
 More to follow from Yoda as he reveals divine utterances.

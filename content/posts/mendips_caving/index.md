@@ -10,7 +10,7 @@ author: Tompkins Jonathan
 ---
 Me, Olly Rees, Dan, Alec and Dave
 
-After some last minute potential problems when Mick was diagnosed with suspected appendicitis which meant we wouldn't have a suitable sized vehicle for 4 of us, we arrived after a long drive to the Wessex caving club hut full of noisy, drunk Southampton University caving club students. Thank god for ear plugs - 3M from Boots, the best. On the plus side at least half of the students where female and they didn't have beards.
+After some last minute potential problems when Mick was diagnosed with suspected appendicitis which meant we wouldn't have a suitable sized vehicle for 4 of us, we arrived after a long drive to the Wessex caving club hut full of noisy, drunk Southampton University caving club students. Thank god for ear plugs - 3M from Boots, the best. On the plus side at least half of the students were female and they didn't have beards.
 
 I learnt a few things on this trip.
 
@@ -30,12 +30,12 @@ We saw groups with no kit bags or safety equipment but with team members who wer
 
 Usually I seem to cave with racing whippets but this time I caved with Alec in Swildons, who, as they say, is a BIG UNIT. Not fat, just BIG. The smug feeling you get when you slip through a constriction and get to watch your partner struggle is a beautiful thing.
 
-Frozen Deep in Reservoir Hole, the second biggest chamber by volume in Britain after Gaping Gill, is certainly impressive. Not as impressive as Gaping Gill as a space, but still impressive. The formations are very good and the digging that was required to get through the Hard Times crawl is testament to the diggers perseverance. The most impressive thing in Reservoir Hole though is Willie Stantons digging exploits and engineering. They are fantastic. He believed in not using wood or scaffolding; his dig had to last a lifetime, not rot away in 30 years. He has been described as a gentleman caver and consequently everything is beautifully built with dry stone walling. Every time you need a hand hold or foot hold there is one and everything is built solidly. It takes a lot of effort but it looks great and will be there for a long time.
+Frozen Deep in Reservoir Hole, the second biggest chamber by volume in Britain after Gaping Gill, is certainly impressive. Not as impressive as Gaping Gill as a space, but still impressive. The formations are very good and the digging that was required to get through the Hard Times crawl is testament to the diggers' perseverance. The most impressive thing in Reservoir Hole though is Willie Stanton's digging exploits and engineering. They are fantastic. He believed in not using wood or scaffolding; his dig had to last a lifetime, not rot away in 30 years. He has been described as a gentleman caver and consequently everything is beautifully built with dry stone walling. Every time you need a hand hold or foot hold there is one and everything is built solidly. It takes a lot of effort but it looks great and will be there for a long time.
 
 Thanks to Nigel Ball and Mick Ellerton, both of whom unfortunately couldn't make the trip, for organising everything. 
 
 Thanks to Dan and Alex for driving. 
 
-Thanks to Dan, Olly and Dave for thrashing the students in what ever competition they dreamt up on Saturday night.
+Thanks to Dan, Olly and Dave for thrashing the students in whatever competition they dreamt up on Saturday night.
 
 But especially thanks to Alec for making me feel like a racing whippet.

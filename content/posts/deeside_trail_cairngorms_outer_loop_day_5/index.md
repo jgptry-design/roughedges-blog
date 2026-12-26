@@ -18,7 +18,7 @@ The off-road up Glen Gairn starts off as all the others have done, well graded, 
 
 Nearly ran over an adder. It was sunning itself on the track, at first I thought it was a heather twig until it scurried off (wriggled off? Slithered? Or is that slower?). Makes a change from the ubiquitous deer, buzzards and sole red squirrel that I've seen. 
 
-Glen Gairn is quite an open valley with low hills either side. There's small areas of new tree being planted close to the river here in an effort to add nutrients such at leaves and wood to the river, plus providing shade which keeps the water cooler, which then increases biodiversity and improves conditions for salmon.
+Glen Gairn is quite an open valley with low hills either side. There are small areas of new trees being planted close to the river here in an effort to add nutrients such as leaves and wood to the river, plus providing shade which keeps the water cooler, which then increases biodiversity and improves conditions for salmon.
 
 I left the river Gairn at Loch Builg and followed some great singletrack above the Loch. This drains towards Tomintoul and soon joins the much larger River Avon (pronounced An, apparently). The hills are bigger on this side, it's much more dramatic, and there's some larger scale forest regeneration going on, it's much prettier than the other side.
 
@@ -59,7 +59,7 @@ Soon after Inchrory Lodge in Glen Avon the track turned to road and the appeal o
   <img src="dalestie_in_glen_avon.jpg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
-  <figcaption><i>Abondoned Dalestie building in Glen Avon</i></figcaption>
+  <figcaption><i>Abandoned Dalestie building in Glen Avon</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">

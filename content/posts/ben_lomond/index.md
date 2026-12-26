@@ -1,6 +1,6 @@
 ---
 title: Ben Lomond
-date: 2012-07-01
+date: 2012-05-22
 author: Tompkins Jonathan
 tags:
   - Scotland
@@ -42,7 +42,7 @@ Drip, drip, drip. Plod, plod, plod. Slurp.
 
 Good, a short ridable section gets me past some walkers. There's no way I'll let them catch up again!
 
-Plod, plod, plod. Drip, drip, drip. Release the sweat Niagra again.
+Plod, plod, plod. Drip, drip, drip. Release the sweat Niagara again.
 
 Umph. Plod, plod, plod.
 
@@ -60,7 +60,7 @@ I can see a large group of walkers up ahead, I'd love to catch them up. Argh! Mo
 
 Anderson! He's on his way down already!
 
-Riding again, I might just catch then before the final steep bit. It's a group of Swedish ladies and they are all watching me ride up to them. Strange. They don't take up my offer of carrying my bike for me.
+Riding again, I might just catch them before the final steep bit. It's a group of Swedish ladies and they are all watching me ride up to them. Strange. They don't take up my offer of carrying my bike for me.
 
 These rain bars are a pain. They'll be awkward on the way down.
 
@@ -84,7 +84,7 @@ Fantastic views. It's a bit hazy but I can see a long way. Loch Lomond looks bea
 
 Took 1hr 45mins to get up, only rode or pushed for 54mins. Actual distance is 6.5km, bike computer says 5km which means I carried it for 1.5km! Think I pushed it quite a bit as well.
 
-The Swedish ladies have arrived. They're taking my photo! It's not everyday I get a hug and photo from middle aged Swedish women!
+The Swedish ladies have arrived. They're taking my photo! It's not every day I get a hug and photo from middle aged Swedish women!
 
 Time to ride back. Pump up tyres, I don't want a puncture on all those rocks. Don't know how I'll get down the first steep bit.
 
@@ -92,15 +92,15 @@ Umph, argh, arse over back wheel, umph, pull up front wheel, unweight back, umph
 
 Walker! Off the track and on the grass. Umph, god it's bumpy. Where's the track? Don't look at the hole, I'll just ride into it. Oomph, argh.
 
-Found the track and it's levelled out. I've some how missed all of the first steep bit and ended up at the bottom of it. Result.
+Found the track and it's levelled out. I've somehow missed all of the first steep bit and ended up at the bottom of it. Result.
 
-On the shoulder now, much easier riding then before. Unweighting the wheels for the rain gutters, rear 2.4 Ardent absorbing most of the shock.
+On the shoulder now, much easier riding than before. Unweighting the wheels for the rain gutters, rear 2.4 Ardent absorbing most of the shock.
 
 Multiple line choices through the rocks, chicken run down the side on the grass. Argh, messed that bit up.
 
 Steeper now.
 
-Argh! Oops. Bloody hell!!!ARRGH! UUMPH!!! AARRRGHH!
+Argh! Oops. Bloody hell!!! ARRGH! UUMPH!!! AARRRGHH!
 
 In the woods at last, easy riding and soon in the car park. 
 

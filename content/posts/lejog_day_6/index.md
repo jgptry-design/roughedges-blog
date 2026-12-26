@@ -30,7 +30,7 @@ Jim keeps up a fairly audible gaseous running commentary on the state of his bow
 
 He's also started regaling me with information about his trips to the loo and how it was affected by last night's food. Today he bought a Toffee Crisp and told me that my next tod (thanks Bob Mortimer) should look like it. Helen, please, have a word with him.
 
-I took the opportunity to wash all my cycling kit last night and dry it out in the drying room. Jim decided it wouldn't work so he's risking an itchy undercarriage with yesterday's chamois. I'm in clean chamois although it is slightly damp, something I only found out when I stood up from the wooden bench at breakfast and noticed a shiny bum shaped area. I stealthy cleaned it off by sliding off the bench instead of just standing up.
+I took the opportunity to wash all my cycling kit last night and dry it out in the drying room. Jim decided it wouldn't work so he's risking an itchy undercarriage with yesterday's chamois. I'm in clean chamois although it is slightly damp, something I only found out when I stood up from the wooden bench at breakfast and noticed a shiny bum shaped area. I stealthily cleaned it off by sliding off the bench instead of just standing up.
 
 <figure style="text-align: center;">
   <img src="hedges.jpg" 
@@ -58,7 +58,7 @@ Another good forecast today with a slight tailwind, only spoilt by the fact that
 </figure>
 
 
-Riding in Warrington and Wigan was relatively safe, even on the A road, probably due to it being Sunday evening. It was fast at well. They serve breakfast at 6.30 in the Premier Inn so we've got half a plan to leave soon after to avoid as much traffic as possible.
+Riding in Warrington and Wigan was relatively safe, even on the A road, probably due to it being Sunday evening. It was fast as well. They serve breakfast at 6.30 in the Premier Inn so we've got half a plan to leave soon after to avoid as much traffic as possible.
 
 <figure style="text-align: center;">
   <img src="prison.jpg" 

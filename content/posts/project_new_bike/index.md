@@ -10,11 +10,11 @@ tags:
 ---
 
 ---
- I need a new mountain bike. Mine is five years old and works perfectly, except for the annoyingly frequent pivot bearing changes. Someone will point out that I don't need a new bike, I want just want one and they are two different things. The truth is, I do need a new bike but not for my sake, it's for the benefit of Sue's happiness.
+ I need a new mountain bike. Mine is five years old and works perfectly, except for the annoyingly frequent pivot bearing changes. Someone will point out that I don't need a new bike, I just want one and they are two different things. The truth is, I do need a new bike but not for my sake, it's for the benefit of Sue's happiness.
 
 Everybody wants their partner to be happy and making their partner happy makes themselves happy. When I get a new bike I will enjoy my mountain biking more and therefore be happier and by default, Sue will be happier. So I'm spending the money and getting a new bike for Sue's benefit, not mine. In fact Sue should pay for it but I may struggle to persuade her.
 
-So, what to get? I already have a xc full suspension so I want something different. "Ah ha, a singlespeed" I hear deviants shout. No, don't be silly. Plate tectonics or God didn't make hills hard just for me to make them harder. I want the simplicity and lack of maintenance of singlespeed but with as many gears as possible. Please take a bow, [Rohloff hub gears](http://www.rohloff.de/en/products/index.html).
+So, what to get? I already have an xc full suspension so I want something different. "Ah ha, a singlespeed" I hear deviants shout. No, don't be silly. Plate tectonics or God didn't make hills hard just for me to make them harder. I want the simplicity and lack of maintenance of singlespeed but with as many gears as possible. Please take a bow, [Rohloff hub gears](http://www.rohloff.de/en/products/index.html).
 
 I like long day rides over whatever terrain is there and I don't like fixing my bike. I need a hardtail with suspension forks. Specifically I need a 29er because they roll faster, grip better and are the future. [Stuart](http://yorkshirebiking.com/) is now convinced about 29ers and because I believe everything he says, I'm getting one.
 

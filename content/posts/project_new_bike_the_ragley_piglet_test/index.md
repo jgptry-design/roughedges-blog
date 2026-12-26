@@ -25,7 +25,7 @@ Having lusted after a [Ragley for a while](http://jonathantompkins.blogspot.co
 </figure>
 
 
-It's come already built up and whilst it's only the frame I'm interested in there are a few note worthy components. The tyres are Maxxis High Rollers 2.1. I like Maxxis tyres, I ride a Crossmark in summer and an Ardent on the front all year round. The High Roller is a popular tyre but I can't work out why; it slides on the front, has no grip in mud on the back and isn't fast. What are they for? I fell off 3 times at slow speed due to this tyre on a recent wet ride in the Dales. Plus they are too narrow to be issued on a hardcore hardtail.
+It's come already built up and whilst it's only the frame I'm interested in there are a few noteworthy components. The tyres are Maxxis High Rollers 2.1. I like Maxxis tyres, I ride a Crossmark in summer and an Ardent on the front all year round. The High Roller is a popular tyre but I can't work out why; it slides on the front, has no grip in mud on the back and isn't fast. What are they for? I fell off 3 times at slow speed due to this tyre on a recent wet ride in the Dales. Plus they are too narrow to be issued on a hardcore hardtail.
 
 The brakes are [Avid Elixir 5](http://www.sram.com/avid/products/elixir-5-hydraulic-disc-brake#/path/term-id/68). They are more powerful than my Hope Mono Minis and one finger braking is easy. They have far less feel though and I think it might be due to the horrible plastic levers.
 
@@ -81,9 +81,9 @@ Climbing Stockdale Lane didn't result in me magically cleaning every section but
 </figure>
 
 
-Compared to my Blur it's got a very slightly longer top tube, a slacker head angle by 3 degrees, a slight steeper seat angle by 0.5 degree and slightly longer chainstays. I've really enjoyed riding it and not felt that I needed my Blur at all. One of the biggest pluses about getting back on a hardtail is how nice it is to standup when riding uphill. I don't really do it on my Blur because it then bobs about. All I can think off now is how much energy I must be wasting pedalling a heavy full sus up hill. 
+Compared to my Blur it's got a very slightly longer top tube, a slacker head angle by 3 degrees, a slight steeper seat angle by 0.5 degree and slightly longer chainstays. I've really enjoyed riding it and not felt that I needed my Blur at all. One of the biggest pluses about getting back on a hardtail is how nice it is to stand up when riding uphill. I don't really do it on my Blur because it then bobs about. All I can think of now is how much energy I must be wasting pedalling a heavy full sus up hill. 
 
-We are off to Reeth this weekend so after I bit more riding to remind myself how to ride hardtails properly I think it'll be no slower than my Blur.
+We are off to Reeth this weekend so after a bit more riding to remind myself how to ride hardtails properly I think it'll be no slower than my Blur.
 
 Pity it's not a 29er with dropouts that would take a hub gear though. Ragley are bringing out a 29er at some point but in the mean time there's [this](http://www.on-one.co.uk/i/q/FROOLUR29/on_one_lurcher_carbon_hardtail_29er_frame) to drool over, a carbon fibre 29er hardtail frame with swap outs for £500 from On One. Hmm.
 

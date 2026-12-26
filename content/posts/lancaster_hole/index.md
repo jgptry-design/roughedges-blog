@@ -4,7 +4,7 @@ tags:
   - England
   - caving
 title: Lancaster Hole
-description: A caving trip down the very popular Lancaster Hole, part of the very extension Easegill system in the Yorkshire Dales
+description: A caving trip down the very popular Lancaster Hole, part of the very extensive Easegill system in the Yorkshire Dales
 draft: false
 date: 2011-12-15
 author: Tompkins Jonathan
@@ -32,7 +32,7 @@ We drove up to Bull Pot, parked up and got changed. Bloody hell it was cold!
 
 Olly rigged and soon we were at the bottom, considerably warmer. Because we wouldn't be doing any more pitches we abandoned our SRT kit and set off to explore. We soon arrived at the impressive Bridge Hall and then dropped through the scaffolded boulders into Kath's Way and Bill Taylor's Passage for a bit of stooping and crawling. From Montagu cavern we headed up Montagu West with me surprised by all the mud and fine formations. The T junction at the end of this passage was a fine phreatic passage
 
-We were now off our survey and going off Olly's memory. I hoped it was better than mine. At one section, possibly Cross Passage, Olly mentioned that on his last trip this was a significant stream. Today there was nothing. It seemed like the water levels in Easegill were lower than in other parts of the Dales. We had a quick look at the sump that leads to Bull Pot of the Witches. We then went down the fantastic Wilf Taylors passage, a narrow, clean water washed rift with plenty of sharp rock. At Double Decker Pot we saw our first flood froth, way above our heads. This was significant as we then descended the fixed handline down the pot; the flood froth was now a long way up. At the bottom there was a beautifully coloured shale layer where I managed to persuade the two whipper snappers to stop for lunch.
+We were now off our survey and going off Olly's memory. I hoped it was better than mine. At one section, possibly Cross Passage, Olly mentioned that on his last trip this was a significant stream. Today there was nothing. It seemed like the water levels in Easegill were lower than in other parts of the Dales. We had a quick look at the sump that leads to Bull Pot of the Witches. We then went down the fantastic Wilf Taylor's passage, a narrow, clean water washed rift with plenty of sharp rock. At Double Decker Pot we saw our first flood froth, way above our heads. This was significant as we then descended the fixed handline down the pot; the flood froth was now a long way up. At the bottom there was a beautifully coloured shale layer where I managed to persuade the two whipper snappers to stop for lunch.
 
 <figure style="text-align: center;"> <img src="colonnades_02.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>Colonnades</i></figcaption> </figure>
 
@@ -54,4 +54,4 @@ Closed.
 
 Inglesport cafe was open though so a coffee and two scones went down well. 
 
-I've been vaguely interested in doing some digging, but not enough to actually do any. To be honest I wanted to move a few rocks and find some virgin passage and large pitches. The reality of digging is lying in mud shoveling it behind you or poking a crowbar above your head into a boulder choke and hoping a rock falls down, but not onto your head. Dave Ramsey, who is the High Chief Digger, was in Inglesport and I foolishly mentioned that I was interested in digging. He immediately seized upon my naivety and mentioned that I could come along on Sunday! He was polite enough to say I could say no. I await his text.
+I've been vaguely interested in doing some digging, but not enough to actually do any. To be honest I wanted to move a few rocks and find some virgin passage and large pitches. The reality of digging is lying in mud shovelling it behind you or poking a crowbar above your head into a boulder choke and hoping a rock falls down, but not onto your head. Dave Ramsey, who is the High Chief Digger, was in Inglesport and I foolishly mentioned that I was interested in digging. He immediately seized upon my naivety and mentioned that I could come along on Sunday! He was polite enough to say I could say no. I await his text.

@@ -15,7 +15,7 @@ The first pitch starts from a smallish chamber and after rigging the y-hang you 
 
 The second pitch is short and easy. A crawl through a bedding plane leads to the impressive third pitch. It's a fine shaft and there's no indication as you crawl up to it how good it'll be.
 
-The fourth true pitch (there are some free climbable cascades between three and four which can be rigged as a handline) is SE Pot and it's very impressive. Take you time on the way down to spot the natural deviations and on the way back up prepare for the swing into the far wall as you take the higher one out.
+The fourth true pitch (there are some free climbable cascades between three and four which can be rigged as a handline) is SE Pot and it's very impressive. Take your time on the way down to spot the natural deviations and on the way back up prepare for the swing into the far wall as you take the higher one out.
 
 My previous two trips down Bar Pot had been followed by a trip to main chamber and back. This is probably typical of a lot of cavers but you miss a lot of great places if this is all you do. We headed off down SE Passage and after exploring some of the side passages we ended up in Sand Cavern. This place alone is worth the visit, it's a big L shaped cavern with some impressive mud and sand deposits. A scramble up the mud bank at the end, thankfully dry mud, allows access to a squeeze between the roof and the mud bank to access what is presumably the rest of Sand Cavern. We had a short detour north west (right) here and found a small passage with some roof collapse that came out high up the side wall of the northern part of Sand Cavern.
 

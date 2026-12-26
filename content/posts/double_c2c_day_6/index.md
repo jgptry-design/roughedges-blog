@@ -14,11 +14,11 @@ author: Tompkins Jonathan
 ﻿
 ﻿**101km 5hr26m 1495vm**
 
-Jim final admitted that he needed to pack less kit and this gave me the excuse to launch into a patronising speech about kit choices. My one bag was a bit smaller than one of his panniers, and he had two panniers and a top bar bag. I suspect that the cause of his overpacking was due to Helen packing his bags - tell me it's true Helen!?
+Jim finally admitted that he needed to pack less kit and this gave me the excuse to launch into a patronising speech about kit choices. My one bag was a bit smaller than one of his panniers, and he had two panniers and a top bar bag. I suspect that the cause of his overpacking was due to Helen packing his bags - tell me it's true Helen!?
 
-I hadn't had a great nights sleep, partly because I'd eaten so much food that I was still digesting it. Doing multiday rides gives me an excuse to eat some richer food but living on fryups, pizzas, hot dogs and fish and chips is great at first but it's bloody hard work on the body! I was actually looking forward to not eating breakfast and going back to two meals a day.
+I hadn't had a great night's sleep, partly because I'd eaten so much food that I was still digesting it. Doing multiday rides gives me an excuse to eat some richer food but living on fryups, pizzas, hot dogs and fish and chips is great at first but it's bloody hard work on the body! I was actually looking forward to not eating breakfast and going back to two meals a day.
 
-What also spoilt my nights sleep was the heat in the room and it wasn't from the radiator. It was my shoes. They'd been damp almost every day and never quite dried out and they'd become a fertile breeding ground for bacteria. They stank to high heaven and I'm sure that all the bio activity was causing some significant bio thermogenesis. The reduced oxygen levels in the room due to the stench didn't help either. I can't even blame Jim's normal high methane production because he seemed to be saving that for the hills, presumably to help him try and keep up.
+What also spoilt my night's sleep was the heat in the room and it wasn't from the radiator. It was my shoes. They'd been damp almost every day and never quite dried out and they'd become a fertile breeding ground for bacteria. They stank to high heaven and I'm sure that all the bio activity was causing some significant bio thermogenesis. The reduced oxygen levels in the room due to the stench didn't help either. I can't even blame Jim's normal high methane production because he seemed to be saving that for the hills, presumably to help him try and keep up.
 
 It was an easy start from York, flat and traffic free. We stopped in Boroughbridge for a coffee and were surprised to find that the café owner didn't know that the world champs road race was coming through, despite the sign opposite. I was too full from breakfast to eat here but as soon as we left I felt hungry. Odd.
 

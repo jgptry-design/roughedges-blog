@@ -89,7 +89,7 @@ At the pass, after last minute survival instructions from Helen, we put on all o
 </figure>
 
 
-It was easy, fast riding after that, through Gretna Green and onto Dumfries as the sun came out. Our accommodation was at Marthrown of Mabie, an off grid bunkhouse, campsite, tee-pee and stone round house. It did involve a bit of off road to get there but a couple of mountain bikers on the red route pointed is in the right direction. It's a great spot, well worth visiting.
+It was easy, fast riding after that, through Gretna Green and onto Dumfries as the sun came out. Our accommodation was at Marthrown of Mabie, an off grid bunkhouse, campsite, tee-pee and stone round house. It did involve a bit of off road to get there but a couple of mountain bikers on the red route pointed us in the right direction. It's a great spot, well worth visiting.
 
 <figure style="text-align: center;">
   <img src="road-mtb.jpg" 

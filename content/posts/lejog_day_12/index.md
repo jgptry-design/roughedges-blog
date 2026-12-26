@@ -3,7 +3,7 @@ tags:
   - Scotland
   - bikepacking
   - road-cycling
-title: LEJOG day, 12 Loch Ness to Invershin
+title: LEJOG day 12 Loch Ness to Invershin
 description: Land's End to John O'Groats day 12 Loch Ness to Invershin
 draft: false
 date: 2018-09-08
@@ -15,7 +15,7 @@ It's a short day today, made shorter by the addition of 14km yesterday, somethin
 
 It was a gloriously sunny start and after we picked up one of Jim's panniers that his bike ejected into the middle of the road we got to the first hill, a steep one. With virtually zero warm up we struggled up it, I would have pushed if I thought Jim wouldn't have known.
 
-The downhill was long and fast enough to free wheel up a little climb in the middle, even Jim and his shipping container like aerodynamics managed it I think. I was free wheeling as much as possible although even short stints of this were giving me bakery legs.
+The downhill was long and fast enough to freewheel up a little climb in the middle, even Jim and his shipping container like aerodynamics managed it I think. I was freewheeling as much as possible although even short stints of this were giving me bakery legs.
 
 An easy pootle along the valley and over one small steep climb brought us to the final hill. The B9176 over Easter Ross wasn't steep but it went up for about 10km, over the undulating top for another 10km then down a slow descent for 5km, all on a crappy, slow road surface. It was, quite literally, a pain in the arse.
 

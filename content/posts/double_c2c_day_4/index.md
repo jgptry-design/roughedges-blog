@@ -16,7 +16,7 @@ draft: false
 
 The bunkhouse was definitely quirky but not quiet. Nobody ever seems to leave bad reviews on Airbnb.
 
-Breakfast of Champions today, sat on the steps of the monument in Richmond main square eating a Greggs sausage baguette. Richmond is one of those picture perfect old market towns. It's got a castle, cobbled streets, old buildings, narrow alleys and more church's than you could hang a witch from. And everyone had a north east accent which seems odd until you look at the map.
+Breakfast of Champions today, sat on the steps of the monument in Richmond main square eating a Greggs sausage baguette. Richmond is one of those picture perfect old market towns. It's got a castle, cobbled streets, old buildings, narrow alleys and more churches than you could hang a witch from. And everyone had a north east accent which seems odd until you look at the map.
 
 <figure style="text-align: center;">
   <img src="day_4-20190904_082846.jpg" 
@@ -28,16 +28,9 @@ Breakfast of Champions today, sat on the steps of the monument in Richmond main 
 
 Today looked relatively easy; not too hilly and good weather which was perfect considering the lack of sleep. What was also good news is that with my chamois cream application so far I hadn't made the same mistake as on LEJOG where I applied too much and felt like I'd soiled myself.
 
-The start was a dream, sunny and gently downhill for 5km. We had a 30km easy warmup before some short little climbs on the A19 (awful) and then the climb out of Osmotherly, just over the corner of the North Yorkshire Moors.
+The start was a dream, sunny and gently downhill for 5km. We had a 30km easy warmup before some short little climbs on the A19 (awful) and then the climb out of Osmotherley, just over the corner of the North Yorkshire Moors.
 
-It was still sunny and with a light tailwind, if only all riding was like this. To put it in perspective, this was the first day where we hadn't felt the need to put our rear lights on during the day. The countryside here is gorgeous. It had been a bit dull coming out of Richmond although there were a lot more trees than back home.  Here there were hills, cliffs, purple heather and views not obscured by hedges. Things got lumpy on the way to Commondale with one 25% climb being a bit of a shock. We missed out one hill between Commondale and Castleton by following a bridleway and the Sustrans 165. It was soon lunch time and we found a great looking cafe in a converted chapel in Castleton. Closed. Luckily there was a pub - "Food served all day". Except Wednesdays. Just down the road was Danby and it's excellent bakery. I thought I knew all the names for bread - baps, barms, bread, muffin - but here they sold bombs. Bombs.
-
-<figure style="text-align: center;">
-  <img src="day_4-20190904_120517.jpg" 
-       alt="failed to load image" 
-       style="max-width: 100%; height: auto;">
-  <figcaption><i></i></figcaption>
-</figure>
+It was still sunny and with a light tailwind, if only all riding was like this. To put it in perspective, this was the first day where we hadn't felt the need to put our rear lights on during the day. The countryside here is gorgeous. It had been a bit dull coming out of Richmond although there were a lot more trees than back home.  Here there were hills, cliffs, purple heather and views not obscured by hedges. Things got lumpy on the way to Commondale with one 25% climb being a bit of a shock. We missed out one hill between Commondale and Castleton by following a bridleway and the Sustrans 165. It was soon lunch time and we found a great looking cafe in a converted chapel in Castleton. Closed. Luckily there was a pub - "Food served all day". Except Wednesdays. Just down the road was Danby and its excellent bakery. I thought I knew all the names for bread - baps, barms, bread, muffin - but here they sold bombs. Bombs.
 
 <figure style="text-align: center;">
   <img src="day_4-20190904_120517.jpg" 
@@ -76,7 +69,7 @@ It was still sunny and with a light tailwind, if only all riding was like this. 
 </figure>
 
 
-We only had 38km left, our average speed was half as fast again as yesterday morning.  As neither is us were bothered about going to Whitby we cut off a corner by picking up the Sustrans 165 again in Aislaby. It was a section of bridleway again but this time it was a downhill and almost too steep and loose for road tyres.  The 165 eventually became an abandoned railway line and we cruised along a cinder track to Boggle Hole YHA, just past Robin Hood's Bay.
+We only had 38km left, our average speed was half as fast again as yesterday morning.  As neither of us were bothered about going to Whitby we cut off a corner by picking up the Sustrans 165 again in Aislaby. It was a section of bridleway again but this time it was a downhill and almost too steep and loose for road tyres.  The 165 eventually became an abandoned railway line and we cruised along a cinder track to Boggle Hole YHA, just past Robin Hood's Bay.
 
 <figure style="text-align: center;">
   <img src="day_4-20190904_145149.jpg" 
