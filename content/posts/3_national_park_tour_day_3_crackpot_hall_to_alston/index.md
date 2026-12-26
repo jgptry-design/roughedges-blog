@@ -14,8 +14,6 @@ draft: false
 date: 2020-07-06
 ---
 ## Day 3 - Crackpot Hall to Alston
-**6th July 2020**
-
 **79.3km**
 **6hr 40min ride**
 **11.9kph av**

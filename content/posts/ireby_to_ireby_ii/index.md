@@ -9,9 +9,6 @@ draft: false
 date: 2013-07-22
 author: Tompkins Jonathan
 ---
-﻿# Ireby to Ireby II
-﻿**21st July 2013**
-
 Me, Henry Exxon and Rosie (The Sheffield Caving Mafia)
 
  Ireby to Ireby II, via Cripple Creek and returning via Skylight passage, is a long hard trip. Dave Ramsey said I'd fit, just, so I deliberately didn't read up on the trip and just turned up on the day.

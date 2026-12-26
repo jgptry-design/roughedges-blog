@@ -10,9 +10,6 @@ tags:
 ---
 
 ---
-# Via Ferrata in the Dolomites
-**15th June 2026**
-
 I'd tried to go to the Dolomites last year and after an invite to go and do via ferrata this year I cancelled work and jumped at the chance.
 
 We were flying to Verona and there were flight controller strikes and Italy wide EasyJet staff strikes but Italian law states that flights should fly and land early morning. That didn't stop EasyJet cancelling my flight the evening before it was due, with no reason given and no mention of how much the refund was, or any help on the best alternative to fly to. Bar Stewards. I lost my Manchester airport car park booking because I'd booked the cheapest option (no cancelling or moving), late thinking that EasyJet would have not cancel that late. Could have been worse, John Abslon had his flight cancelled after he went through security.

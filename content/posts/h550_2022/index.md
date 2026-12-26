@@ -10,8 +10,6 @@ tags:
   - wildcamping
   - mtb
 ---
-**2nd May 2022**
-
 I came across the [Highland 550](https://bikepacking.com/routes/highland-trail-550/) fairly recently and really fancied it, it was just my type of bikepacking trip; remote and it goes to loads of great places in Scotland. I definitely wasn't interested in the [race](https://highlandtrail550.weebly.com).
 
 The plan was to start in early May which hopefully would have good weather and no midges. 

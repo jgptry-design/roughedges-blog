@@ -12,7 +12,6 @@ author: Tompkins Jonathan
 
 ## Penzance to Land's End to Penzance
 
-**28th August 2018**
 **36km, 1hr 52mins, 19.5av**
 
 Of course I had to nearly forget something but luckily I remembered my mud guards in the morning.

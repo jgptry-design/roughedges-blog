@@ -11,8 +11,6 @@ tags:
   - mtb
 ---
 
-**August 2011**
-
 In late August [Stuart](http://yorkshirebiking.com/) and I decided to go on a two day bikepacking trip from Malhamdale to Nidderdale where we would bivvy overnight. The next day we would watch a downhill race and then ride back.
 
 We never made it.

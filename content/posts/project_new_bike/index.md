@@ -10,8 +10,6 @@ tags:
 ---
 
 ---
-# Project new bike
-
  I need a new mountain bike. Mine is five years old and works perfectly, except for the annoyingly frequent pivot bearing changes. Someone will point out that I don't need a new bike, I want just want one and they are two different things. The truth is, I do need a new bike but not for my sake, it's for the benefit of Sue's happiness.
 
 Everybody wants their partner to be happy and making their partner happy makes themselves happy. When I get a new bike I will enjoy my mountain biking more and therefore be happier and by default, Sue will be happier. So I'm spending the money and getting a new bike for Sue's benefit, not mine. In fact Sue should pay for it but I may struggle to persuade her.

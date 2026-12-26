@@ -9,8 +9,6 @@ draft: false
 date: 2018-12-06
 author: Tompkins Jonathan
 ---
-** 6th December 2018**
-
 
 It's wet so a trip down some part of Bar Pot seemed a good idea with John Martin, plus John had never been to Main Chamber. I'd never done Small Mammal Pot before so this seemed a good choice. I packed the bags as per the [CNCC rigging Topo](https://cncc.org.uk/cave/bar-pot) but for some reason it doesn't mention the traverse round South East Pot. Luckily I remembered.
 

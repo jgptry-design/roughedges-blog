@@ -11,9 +11,6 @@ description: A well trodden caving trip down Bull Pot on the Yorkshire Dales
 ---
 ﻿
 
-# Bull Pot, Kingsdale
-**Saturday 14th January 2012**
-
 Grade III    Depth 79m  Length 213
 
 Jonathan Tompkins, "Water" Mark Stoneman

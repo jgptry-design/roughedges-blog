@@ -9,7 +9,6 @@ tags:
 draft: false
 description: A caving trip down Gaping Gill in the Yorkshire Dales, to the largest underground chamber in the UK
 ---
-**Thursday 5th January 2012**
 **Grade III    Depth 104m  Length 274**
 
 Jonathan Tompkins, Henry Exxon, Olly Rees

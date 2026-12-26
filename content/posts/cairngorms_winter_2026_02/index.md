@@ -10,7 +10,6 @@ tags:
   - Cairngorms
   - winter-climbing
 ---
-**28th February 2026**
 Hmm, winter climbing in Scotland. It's great, rubbish and scary. Great because it's such an adventure, rubbish because the conditions are so fickle and scary because there's generally less protection, or it needs digging out to start with, or the rock you put a sling around is only frozen in rather than physically attached to the rest of the hillside.
 
 I'd first climbed in winter with Stuart decades ago but only recall one trip and never really did anything else. After covid and lockdown for some reason I decided to go again. Simon Gannon was keen and luckily [Olly Roberts](https://www.ollyrobertsoutdoors.co.uk) and later Simon Brocklebank were doing their [Winter Mountain Climbing Instructor award](https://www.mountain-training.org/qualifications/climbing/winter-mountaineering-and-climbing-instructor/) so we got free coaching and experience from people who knew what they were doing.

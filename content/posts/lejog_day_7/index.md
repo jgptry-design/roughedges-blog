@@ -9,7 +9,6 @@ draft: false
 date: 2018-09-03
 author: Tompkins Jonathan
 ---
-**3rd September 2018**
 **6.08hrs 126km 20.5av 1.1vkm**
 
 Both Jim and I absolutely loved this day.

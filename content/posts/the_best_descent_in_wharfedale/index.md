@@ -11,9 +11,6 @@ description: A ride with Stuart Rider to find the best descent on a mountain bik
 ---
 
 ---
-# The best descent in Wharfedale
-﻿**31st October 2011**
-﻿
 In June I took a friend of mine, Stuart Rider, on a ride in Wharfedale. Stuart is a bike mechanic and a superb mountain biker. He's always fitter and faster than me and often breezes through technical sections on his fully rigid 29er that I struggle with on a full suspension. 
 
 The plan was to show him some sneaky trails he hadn't ridden before, in particular two descents near Kettlewell and Buckden. We had superb conditions all day, didn't meet anyone and only had one mechanical, a flat tyre after I bunny hopped onto the only spike of rock on that section of trail.

@@ -9,7 +9,6 @@ tags:
   - England
 description: A tough caving trip down Boggarts Roaring Holes in the Yorkshire Dales.
 ---
-**23rd December 2020**
 **John Martin and Mick Ellerton**
 
 **Grade 4 or 5**

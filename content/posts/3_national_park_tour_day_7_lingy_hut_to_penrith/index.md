@@ -16,8 +16,6 @@ date: 2020-07-10
 
 ## Day 7 - Lingy Hut to Penrith
 
-**10th July 2020**
-
 **1hr 50mins ride time**
 **28.1km**
 **15.3kph av**

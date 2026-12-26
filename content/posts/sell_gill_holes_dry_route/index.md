@@ -9,8 +9,6 @@ draft: false
 date: 2018-12-11
 author: Tompkins Jonathan
 ---
-**Sunday 9th December**
-
 A quick solo trip, It's been a while since I've been down the dry route and because I want it on my LCL approved cave list it required a revisit.
 
 <figure style="text-align: center;">

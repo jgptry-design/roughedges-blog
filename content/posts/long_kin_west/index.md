@@ -9,9 +9,6 @@ draft: false
 date: 2011-12-22
 author: Tompkins Jonathan
 ---
-﻿# Long Kin West
-**Friday 22nd December 2011**
-
 **Grade IV    Depth 168m**
 Jonathan Tompkins, Henry Exxon, Olly Rees
 4 hours

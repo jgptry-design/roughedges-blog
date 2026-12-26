@@ -9,7 +9,6 @@ draft: false
 date: 2018-08-30
 author: Tompkins Jonathan
 ---
-**30th August 2018**
 **7.05hrs, 136km, 2.3vkm, 19.1av**
 
 The Hobbit House glamping pod was great, cool and quiet. Jim was asleep and snoring before I even got in bed. We've got a good forecast for today, dry with light tailwinds over Dartmoor.

@@ -11,9 +11,6 @@ tags:
 description: CIC training caving trips
 ---
 ﻿
-# County Pot
-**6th January 2013**
-
 Me and Mick Ellerton being trained by Nigel Ball
 
 A navigation and cave geology day. Turns out I have a lot to learn.

@@ -9,8 +9,6 @@ tags:
 draft: false
 description: A caving trip down the impressive Cow Pot on the Yorkshire Dales
 ---
-**26th February 2013**
-
 Me and Olly Rees
 
 Armed with a permit I was looking forward to striding confidently through the throngs of pirate cavers, waving the permit and adopting a superior, condescending tone as I admonished them for their selfish behaviour and lack of respect for THE RULES.

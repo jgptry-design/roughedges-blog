@@ -8,8 +8,6 @@ draft: false
 date: 2013-10-22
 author: Tompkins Jonathan
 ---
- **4th to 6th October**
-
 Me, Olly Rees, Dan, Alec and Dave
 
 After some last minute potential problems when Mick was diagnosed with suspected appendicitis which meant we wouldn't have a suitable sized vehicle for 4 of us, we arrived after a long drive to the Wessex caving club hut full of noisy, drunk Southampton University caving club students. Thank god for ear plugs - 3M from Boots, the best. On the plus side at least half of the students where female and they didn't have beards.

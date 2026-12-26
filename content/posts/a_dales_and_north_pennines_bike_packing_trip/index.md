@@ -12,8 +12,6 @@ tags:
 draft: false
 description: A bikepacking trip through the Yorkshire Dales and North Pennines
 ---
-**May 2021**
-
 This was meant to be the Highland 550, which was meant to be last year. Last year was stopped by Covid, this year was a combination of feeling ill, and maybe overtraining, and an outbreak of damp in my lockup which I needed to fix. So instead I quickly put together a route up to the North Pennines, aiming to criss cross Melmerby Fell, Cross Fell and Great Dun Fell on tracks I'd not ridden before, with some tracks along the way which I'd also not done before.
 
 <figure style="text-align: center;">

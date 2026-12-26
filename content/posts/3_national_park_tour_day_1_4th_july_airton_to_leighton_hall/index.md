@@ -14,8 +14,6 @@ date: 2020-07-04
 author: Tompkins Jonathan
 ---
 ## Day 1 - Airton to Leighton
-**4th July 2020**
-
 I'd planned this trip as a replacement for doing the Highland 550 which I had to cancel due to the Covid-19 outbreak. Originally it was to be a 4 park tour and included the North York Moors but for some reason which I've forgot I changed it. I would wild camp all the way, unless a bothy was open and empty. I also had a new bike for the trip, a Sonder Broken Road with a Pinion gearbox. I'd bought it as a winter bikepacking bike that was more reliable than my full suspension bike. I has significantly fewer moving parts than my Yeti. All my previous rides on it had been great, except for a snapped chain which was very strange as it was a brand new chain.
 
 <figure style="text-align: center;"> <img src="sonder_broken_road_loaded_up_2.jpg" style="max-width: 100%; height: auto;"> <figcaption><i>Sonder Broken Road Pinion loaded up</i></figcaption> </figure>

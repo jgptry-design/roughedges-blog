@@ -10,8 +10,6 @@ draft: false
 date: 2019-05-12
 author: Tompkins Jonathan
 ---
-**Tuesday 30th April 2019**
-
 Another dry sunny day ahead and about 90km to Banchory. The first 20km flew by, once I'd done the short climb from camp to the pass and then gone past the Loch on the singletrack it was downhill on good doubletrack and then road along the valley bottom. The hills were not as big now although I was climbing up more hills today than other days.
 
 One particular doubletrack, the final climb up Roar Hill that leads to the route round Morven, was horrible, large rocks barely compacted into a track. The downhill on the other side to Bridgefoot looked great but wasn't, it was just a bit too techy for a loaded bike.

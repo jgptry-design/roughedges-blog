@@ -9,7 +9,6 @@ draft: false
 date: 2018-08-29
 author: Tompkins Jonathan
 ---
-**29th August 2018**
 **7.12hrs, 120km, 16.7av, 2.3vkm**
 
 The one essential travel item, the ear plug, worked well last night although they were overwhelmed by one tremendously loud fart that erupted from one of my roomies. I hate to think what damage would have been done to my hearing if I hadn't been wearing them.

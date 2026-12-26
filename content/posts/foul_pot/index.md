@@ -9,8 +9,6 @@ tags:
   - England
   - caving
 ---
- **Tuesday 10th February 2026**
-
 Jonathan Tompkins & John Martin
 
 TL; DR - F. O. U. L. Pot, good, hard trip, I don't feel the need to go back.

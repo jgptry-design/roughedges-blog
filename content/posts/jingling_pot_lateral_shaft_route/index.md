@@ -9,7 +9,6 @@ tags:
   - Yorkshire-Dales
   - England
 ---
-**Thursday 19th January 2012**
 **Grade III    Depth 67m  Length 61m**
 
 Jonathan Tompkins

@@ -11,8 +11,6 @@ tags:
 
 ---
 
-# Hagg Gill Pot  - Sunday 5th November 2011
-
 Grade III     Length 1500m     Depth 63m
 
 Jonathan Tompkins, Henry Exon

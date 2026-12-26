@@ -15,8 +15,6 @@ date: 2020-07-05
 ---
 ## Day 2 - Leighton Hall to Crackpot Hall, Swaledale
 
-**5th July 2020**
-
 **71.61km**
 **6hr 51min riding**
 **10.5kph average**

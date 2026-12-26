@@ -10,13 +10,9 @@ tags:
 ---
 
 ---
-# Lost John's Cave
-
 ## or "Blimey, that felt hard"
 
 ### or "Don't go vertical caving when you're a bit ill"
-
-**Lost John's cave  - Thursday 17 November 2011**
 
 Grade 3/4    Length 4800m     Depth 140m
 

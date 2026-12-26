@@ -10,9 +10,6 @@ tags:
 description: An easy caving trip down Crackpot Cave in the Yorkshire Dales
 ---
 ﻿
-# Crackpot Cave, Swaledale
-**Friday 02 December 2011**
-
 Grade 2    Length 550m     
 
 Jonathan Tompkins, Mike Hirst

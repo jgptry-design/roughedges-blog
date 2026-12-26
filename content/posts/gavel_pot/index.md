@@ -9,9 +9,6 @@ date: 2013-03-14
 author: Tompkins Jonathan
 title: Gavel Pot
 ---
-﻿# Gavel Pot
-﻿**12th March 2013**
-
 Me and Olly Rees
 
 I wasn't expecting much from Gavel Pot. The description said it was an underrated trip but it didn't exactly sound great. It turned out to be one of the most enjoyable trips I've been on, helped by not taking a survey and by following our noses and some enticing passage.

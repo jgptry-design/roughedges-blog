@@ -9,7 +9,6 @@ tags:
   - Yorkshire-Dales
   - England
 ---
- **17th December 2018** 
 ﻿Me & John Martin
 
 Grade 4, 98m deep, 1097m long

@@ -14,8 +14,6 @@ draft: false
 date: 2020-07-07
 ---
 ## Day 4 Alston to Spithope Bothy, Northumberland
-**7th July 2020**
-
 **87.39km**
 **13.9kph av**
 **6hr 17min riding**

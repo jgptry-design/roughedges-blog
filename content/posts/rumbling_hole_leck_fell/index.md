@@ -10,8 +10,6 @@ date: 2012-11-29
 author: Tompkins Jonathan
 ---
 
-**29th November  2012**
-
 Me and Olly Rees
 
 If you fancy a SRT trip with fine situations and some interesting rigging then Rumbling Hole is perfect. There's nothing difficult but it makes you think and isn't straight forward. You don't need the guide book, just pack the appropriate ropes and follow your nose.

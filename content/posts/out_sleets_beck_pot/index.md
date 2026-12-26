@@ -10,9 +10,6 @@ description: A caving trip down Out Sleets Beck Pot in the Yorkshire Dales
 ---
 
 ---
-# Out Sleets Beck Pot, Pen-y-ghent Gill
-**Sunday 30th October 2011**
-
 Grade III     Length 975m     Depth 67m
 
 Jonathan Tompkins, Henry Exon, "Water" Mark Stoneman

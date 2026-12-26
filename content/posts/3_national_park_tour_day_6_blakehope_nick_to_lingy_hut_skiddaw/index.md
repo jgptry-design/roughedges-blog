@@ -15,8 +15,6 @@ date: 2020-07-09
 ---
 ## Day 6 - Blakehope Nick to Lingy Hut, Skiddaw
 
-**9th July 2020**
-
 **114.9km**
 **8hrs 7 mins**
 **14.2kph av**

@@ -9,8 +9,6 @@ tags:
   - England
   - Yorkshire-Dales
 ---
-**Wednesday 12th December with John Martin**
-
 128m deep, 244m long but requires 275m of rope. There's a lot of traversing. Supposedly doable in wet weather except for the last pitch but that didn't matter today. It was a dry forecast and had been dry the day before. However, there was a large cloud sat on Ingeborough.
 
 We parked in Crummack Dale and the walk up took about an hour. The first pitch starts with a short traverse to a Y hang, of which one of the bolts is really high, much higher than the traverse, and awkward to use. We decided to not drop into the stream way because although the forecast was good that cloud had me slightly worried. I read the CNCC rigging as requiring a 25 and 50m rope for this pitch. In fact you need a 25m to the stream way or a 50m to do the traverse, not both.

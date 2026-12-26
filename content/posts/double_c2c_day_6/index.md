@@ -10,7 +10,6 @@ draft: false
 date: 2019-09-06
 author: Tompkins Jonathan
 ---
-﻿# Double Coast to Coast
 ﻿## Day 6 York to Airton
 ﻿
 ﻿**101km 5hr26m 1495vm**

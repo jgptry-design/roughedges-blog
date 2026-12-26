@@ -10,8 +10,6 @@ draft: false
 date: 2024-09-05
 author: Tompkins Jonathan
 ---
-**September 2024**
-
 A Welsh version of the Highland 550 devised by Mike Raine - [https://www.walesbikepacking.co.uk/post/the-welsh-550-cylchdaith-cymru](https://www.walesbikepacking.co.uk/post/the-welsh-550-cylchdaith-cymru)
 
 Overall I really enjoyed it, despite the headwind for the first week and despite numerous items breaking. The route does need some tweaking though and I didn't do the full route in the end as I missed out the Gower Penninsula.

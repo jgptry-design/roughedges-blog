@@ -10,8 +10,6 @@ draft: false
 date: 2018-09-04
 author: Tompkins Jonathan
 ---
-**4th September 2018**
-
 
 Helen and Sue would be at Windermere and on the ride in we decided we'd have a game of spouse bingo and what they would tell us at the cottage. 
 

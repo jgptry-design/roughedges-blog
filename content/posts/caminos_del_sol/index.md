@@ -11,8 +11,6 @@ tags:
   - mtb
   - wildcamping
 ---
-November 2025
-
 Sue and I had a walking holiday based round Calpe and then I had a bikepacking trip on the Camino del Sol in November 2025.
 
 I'd adapted it from the Camino Del Sol route on [bikepacking.com](https://bikepacking.com/routes/caminos-del-sol/). I'd ride north from Alicante airport to access the loop, head east to Gandia and then back towards Alicante but further inland.

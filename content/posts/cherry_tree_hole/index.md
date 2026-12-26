@@ -10,8 +10,6 @@ tags:
 description: An easy caving trip down Cherry Tree Hole in the Yorkshire Dales
 ---
 
-**Monday 12 December 2011**
-
 Grade 4    Length 1200m  Depth 41m  
 
 Jonathan Tompkins, Henry Exon

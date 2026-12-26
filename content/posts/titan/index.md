@@ -11,9 +11,6 @@ tags:
 ---
 
 ---
-# Titan
-**27/12/12**
-
 **Me, Olly Rees, Henry Exon - chief driver, thanks!**
 
 Firstly, thanks to Nigel Ball for arranging access.

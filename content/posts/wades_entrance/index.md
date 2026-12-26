@@ -9,8 +9,6 @@ draft: false
 date: 2013-01-15
 author: Tompkins Jonathan
 ---
-**15th January 2013**
-
 What a great way into the Gaping Gill system. The top of the first pitch is snug but after that it's fine, there's no awkward rigging but lots of interesting pitches, passages and impressive caverns. You don't even need to visit main chamber to be impressed.
 
 The first pitch starts from a smallish chamber and after rigging the y-hang you have to drop through a slot in the floor into a narrow rift. It soon gets bigger though and a simple re-belay from a ledge sees you on the floor. The passage beyond is high enough to entice you to walk but low enough to make you think you should crawl.

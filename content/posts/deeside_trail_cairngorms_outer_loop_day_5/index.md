@@ -10,8 +10,6 @@ draft: false
 date: 2019-05-01
 author: Tompkins Jonathan
 ---
-﻿**Monday 29th May**
-
 The [Bike Station at Ballater](bikestationballater.co.uk) saved me again. Rear wheel fixed although it needs new bearings. 
 
 Turns out it's easier off road to Tomintoul than on the road so the plan is to ride off road to Tomintoul, turn around and come back. It's not quite my idea of a continuous journey but I'd hate to miss a bit out plus it was sunny, shorts and t-shirt weather.

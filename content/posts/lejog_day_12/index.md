@@ -9,8 +9,6 @@ draft: false
 date: 2018-09-08
 author: Tompkins Jonathan
 ---
-**8th September 2018**
-
 There was a British girl talking to a German lad last night. He was a test driver for various car manufacturers and he was droning on about car tests, driving, the autobahn, different cars, other drivers blah de blah de blah. To be fair she appeared interested but they went to separate rooms at the end of the evening so his chat up lines can't have worked. There were four of us in an adjacent part of the room listening to all this, shaking our heads.
 
 It's a short day today, made shorter by the addition of 14km yesterday, something that Jim keeps mentioning for some reason. Our legs are tired today, partly due to all the cycling and the long day yesterday, and partly due to the flatulent snorers in our tiny room keeping us awake.

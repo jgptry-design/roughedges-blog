@@ -11,7 +11,6 @@ tags:
 ---
 
 ---
-# Bikes and Beer, One For The Ditch
 **Saturday ride.**
 
 I like beer (Stouts, porters and milds, not so keen on bitter) and I like mountain biking and I occasionally mix the two. I'm not great on a mountain bike; I still can't pull a decent wheely, and I can't drink a lot of beer; 3 pints is about my limit. A recent ride with a local mountain biking club showed me how much better I am at the former than the latter.

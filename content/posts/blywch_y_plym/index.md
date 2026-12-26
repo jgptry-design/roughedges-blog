@@ -10,8 +10,6 @@ tags:
   - mines
 ---
 
-**16th December 2026**
-
 **WARNING - My description of this mine downplays the seriousness of the trip, as I'm an experienced vertical caver. Don't attempt it unless you're competent with SRT and experienced in mines.**
 
 John Martin wanted to do some caves out of the Dales as he works towards his [CIC](https://www.caveinstructor.org.uk/cave_instructor_certificate) so we headed to North Wales to do three mines. Originally there were six of us but one got ill, one head butted a scaffold pole and two got last minute work, so that left two of us. On the plus side that was less snoring to listen to although in the end I slept in my van to avoids John's snoring. 

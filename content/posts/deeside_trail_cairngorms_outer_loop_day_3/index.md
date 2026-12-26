@@ -18,8 +18,6 @@ author: Tompkins Jonathan
   <figcaption><i>A misty start over the River Dee</i></figcaption>
 </figure>
 
-**Saturday 27th April**
-
 I recommend you skip this paragraph and go straight to the next one. I hadn't had a poo yesterday which is very unusual for me but my god did I make up for it this morning.
 
 A biggish day today, not particularly in distance but there's two mountain passes and rain forecast all day. Good news was that it wasn't raining much when I woke up at 5.30.

@@ -9,8 +9,6 @@ draft: false
 date: 2018-09-02
 author: Tompkins Jonathan
 ---
-**2nd September 2018**
-
 Cockyard. 
 
 The best place name from yesterday and probably a clear winner for the whole trip.

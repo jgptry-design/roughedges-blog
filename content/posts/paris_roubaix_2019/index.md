@@ -8,8 +8,6 @@ tags:
   - road-cycling
   - France
 ---
-**14th April 2019**
-
 I'm writing this after the event, nearly seven years after the event when I've realised that I neglected to post about a lot of my trips. Considering that my memory is dreadful and I set this blog up to counteract that problem it's all a bit ironic.
 
 Dan Clark invited me along, I think there were four of us in total, one of whom was David Hormigo. They'd all been before so I didn't have to think about a thing. We went for a week, had some easy riding beforehand and then went to the Planche De Belle Filles which had been made famous by the Tour de France.

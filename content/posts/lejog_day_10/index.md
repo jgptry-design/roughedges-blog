@@ -9,7 +9,6 @@ draft: false
 date: 2018-09-06
 author: Tompkins Jonathan
 ---
-**6th September 2018**
 **6.08hrs 123.9km 1.4vkm 20.2av**
 
 <figure style="text-align: center;">

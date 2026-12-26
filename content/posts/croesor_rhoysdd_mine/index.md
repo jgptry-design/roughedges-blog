@@ -10,8 +10,6 @@ tags:
   - mines
 ---
 
-**17th December 2026**
-
 **WARNING - My description of this mine downplays the seriousness of the trip, as I'm an experienced vertical caver. Don't attempt it unless you're competent with SRT and experienced in mines.**
 
 TL; DR

@@ -10,8 +10,6 @@ draft: false
 date: 2019-04-27
 author: Tompkins Jonathan
 ---
-**Friday 26th April 2019**
-
 I was a bit cold last night, my lightweight spring to autumn bag doesn't seem to include Scotland. I was also a bit cold in the morning, putting on wet gloves didn't help. I warmed them up by putting them in my lycra shorts. It felt nice at first but they were soon cold again after 30 seconds of downhill.
 
 Some great riding today. A bit of singletrack and plenty of forest road before Ballater. I popped into a bike shop here to buy a new cassette, thinking that the slipping in the first two gears was due to worn sprockets. Turns out it just needed every so slightly adjusting. 

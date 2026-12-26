@@ -15,8 +15,6 @@ date: 2020-07-08
 ---
 ## Day 5 - Spithope Bothy to Blakehope Nick
 
-**8th July 2020**
-
 **6hr 33 min ride time**
 **69.3km**
 **10.6kph av**

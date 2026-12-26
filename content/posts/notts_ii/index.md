@@ -9,8 +9,6 @@ draft: false
 date: 2012-03-28
 author: Tompkins Jonathan
 ---
-**Wednesday 28th March 2012**
-
 Jonathan Tompkins, Dan Clarke, Mike Hirst
 
 Dan had visited Notts II before and wanted to return to take photos. We tagged along to look at the formations, rather than a full exploration of the system. I was a bit reluctant because it was a glorious sunny, warm day and I'd just got my new bike!

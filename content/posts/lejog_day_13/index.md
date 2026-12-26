@@ -9,8 +9,6 @@ draft: false
 date: 2018-09-09
 author: Tompkins Jonathan
 ---
-**9th September 2018**
-
 We had a fantastic afternoon of snoozing and doing as little as possible yesterday. Four Sheffield cyclists turned up later on, they were doing JOGLE in 10 days, mostly on A roads. They had campervan backup so they didn't have to carry anything but I didn't envy them cycling on A roads. Later on we saw two cyclists arrive in the dark and leave in the morning before everyone else. We meet them the next day on the road, they were doing LEJOG in seven days and wild camping so hadn't wanted to stay in the hostel. One obviously had all the kit and knew what he was doing and his mate had been persuaded to do it, on an old steel framed bike with old school cantilever brakes and a year off the bike. Looked like they were really enjoying it.
 
 After listening to an episode of Athletico Mince (if you like Bob Mortimer, look it up) we went to sleep at 21.30 till about 7.30, it's worth getting a twin room occasionally!
