@@ -9,8 +9,6 @@ draft: false
 date: 2018-09-02
 author: Tompkins Jonathan
 ---
-# LEJOG day 6 Bridges, Shropshire to Wigan
-
 **2nd September 2018**
 
 Cockyard. 

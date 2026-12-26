@@ -9,7 +9,6 @@ draft: false
 date: 2018-12-06
 author: Tompkins Jonathan
 ---
-# Small Mammal Pot
 ** 6th December 2018**
 
 

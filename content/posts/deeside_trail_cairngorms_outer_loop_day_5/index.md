@@ -10,8 +10,6 @@ draft: false
 date: 2019-05-01
 author: Tompkins Jonathan
 ---
-# Day 5 - Ballater to Tomintoul to Loch Builg
-
 ﻿**Monday 29th May**
 
 The [Bike Station at Ballater](bikestationballater.co.uk) saved me again. Rear wheel fixed although it needs new bearings. 

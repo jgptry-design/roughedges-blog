@@ -9,7 +9,6 @@ tags:
   - England
 description: A tough caving trip down Boggarts Roaring Holes in the Yorkshire Dales.
 ---
-# Boggarts Roaring Holes (2001 extensions)
 **23rd December 2020**
 **John Martin and Mick Ellerton**
 

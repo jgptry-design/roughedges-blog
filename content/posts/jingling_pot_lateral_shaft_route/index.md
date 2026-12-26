@@ -9,8 +9,6 @@ tags:
   - Yorkshire-Dales
   - England
 ---
-# Jingling Pot, lateral shafts route
-
 **Thursday 19th January 2012**
 **Grade III    Depth 67m  Length 61m**
 

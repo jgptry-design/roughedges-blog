@@ -10,8 +10,6 @@ tags:
   - bikepacking
   - wildcamping
 ---
-# Highland 550 2023
-
 I was really keen to complete the [Highland 550](https://bikepacking.com/routes/highland-trail-550/), [last year](../h550_2022/index.md) (https://blog.roughedges.co.uk/posts/h550_2022/) my left knee played up and I had to abandon a few days in and before that I overtrained and didn't have much motivation so I did a shorter ride instead. I was getting a bit fed up of the H550, I wanted to do it and move onto other things. This year I took loads of time off prior to the start and felt keen and ready to go. I still had plenty of doubts if I could do it though, it was generally hyped up as a hard challenge.
 
 I decided to ditch the cooker this year. Porridge for breakfast is usually good but the evening meal is generally rubbish and I never seem to make decent coffee. Most days I'd pass a cafe and could get a hot meal and I don't mind eating cold food for the majority of the time. It worked out just fine; less to carry, less faff in the morning and evening, less meal planning in the supermarkets.

@@ -9,8 +9,6 @@ tags:
   - England
 description: Wizard's Chasm, an obscure and novel cave in the Yorkshire Dales
 ---
-# Wizard's Chasm - Thursday 25th October 2012
-
 **Jonathan Tompkins, Henry Exxon**
 
 Great name for a cave, not a great cave, but definitely worth a visit.

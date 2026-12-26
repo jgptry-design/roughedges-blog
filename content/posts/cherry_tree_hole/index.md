@@ -10,7 +10,6 @@ tags:
 description: An easy caving trip down Cherry Tree Hole in the Yorkshire Dales
 ---
 
-# Cherry Tree Hole, Darnbrook
 **Monday 12 December 2011**
 
 Grade 4    Length 1200m  Depth 41m  

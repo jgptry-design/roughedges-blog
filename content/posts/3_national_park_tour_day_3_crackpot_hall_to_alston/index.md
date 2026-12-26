@@ -13,7 +13,6 @@ tags:
 draft: false
 date: 2020-07-06
 ---
-# 3 x National Park Tour
 ## Day 3 - Crackpot Hall to Alston
 **6th July 2020**
 

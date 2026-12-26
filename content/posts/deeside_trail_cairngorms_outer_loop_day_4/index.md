@@ -10,8 +10,6 @@ draft: false
 date: 2019-04-28
 author: Tompkins Jonathan
 ---
-# Day 4 - Aviemore to Tomintoul & Ballater
-
 ﻿**Sunday 28th April**
 
 Warm, dry, clean and I could sit down to go to the loo. A good start. The forecast was good and I had an easy start to the day, gentle back roads and forest tracks. I had no intention of riding far today.

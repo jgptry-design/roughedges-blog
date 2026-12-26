@@ -10,7 +10,6 @@ draft: false
 date: 2019-09-03
 author: Tompkins Jonathan
 ---
-# Double Coast to Coast
 ## Day 3 - Askham to Richmond
 
 <figure style="text-align: center;">

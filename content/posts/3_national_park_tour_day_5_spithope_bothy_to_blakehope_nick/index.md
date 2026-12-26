@@ -13,7 +13,6 @@ tags:
 draft: false
 date: 2020-07-08
 ---
-# 3 National Park Tour
 ## Day 5 - Spithope Bothy to Blakehope Nick
 
 **8th July 2020**

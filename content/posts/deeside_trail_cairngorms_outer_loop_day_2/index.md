@@ -10,7 +10,6 @@ draft: false
 date: 2019-04-27
 author: Tompkins Jonathan
 ---
-# Day 2 - Lamawhillis Hill to Braemar
 **Friday 26th April 2019**
 
 I was a bit cold last night, my lightweight spring to autumn bag doesn't seem to include Scotland. I was also a bit cold in the morning, putting on wet gloves didn't help. I warmed them up by putting them in my lycra shorts. It felt nice at first but they were soon cold again after 30 seconds of downhill.

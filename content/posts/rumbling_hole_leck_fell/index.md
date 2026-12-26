@@ -10,7 +10,6 @@ date: 2012-11-29
 author: Tompkins Jonathan
 ---
 
-# Rumbling Hole
 **29th November  2012**
 
 Me and Olly Rees

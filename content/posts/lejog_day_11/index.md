@@ -9,8 +9,6 @@ draft: false
 date: 2018-09-07
 author: Tompkins Jonathan
 ---
-# LEJOG day 11 Oban to Loch Ness
-
 **7th September 2018**
 **7.30hrs 157.6km 21av 1.2vkm**
 

@@ -10,7 +10,6 @@ tags:
 description: A bikepacking road trip on 2 Coast to Coast routes across Lancashire, Yorkshire and Cumbria.
 draft: false
 ---
-# Double Coast to Coast
 ## Day 4 Richmond to Boggle Hole
 
 **112km 5h35m 1559vm**

@@ -13,7 +13,6 @@ tags:
 draft: false
 date: 2020-07-07
 ---
-# 3 National Park Tour
 ## Day 4 Alston to Spithope Bothy, Northumberland
 **7th July 2020**
 

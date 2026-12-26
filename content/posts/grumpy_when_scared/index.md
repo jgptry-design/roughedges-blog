@@ -10,7 +10,6 @@ date: 2012-03-26
 lastmod:
 author: Tompkins Jonathan
 ---
-# Grumpy when scared.
 **26th March 2012**
 
 Glorious warm, sunny weather, Sue's desperate to climb and I need to check some crags in the Lakes for group use for work. It wasn't a good start on Friday as it was foggy but by the time we got to Langdale it was sunny and stayed that way for both days. I think this may be our summer in spring, again!

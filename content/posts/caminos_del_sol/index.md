@@ -11,7 +11,6 @@ tags:
   - mtb
   - wildcamping
 ---
-# **A week long pootle around the Costa Blanca on the Caminos del Sol** 
 November 2025
 
 Sue and I had a walking holiday based round Calpe and then I had a bikepacking trip on the Camino del Sol in November 2025.

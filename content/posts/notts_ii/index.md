@@ -9,8 +9,6 @@ draft: false
 date: 2012-03-28
 author: Tompkins Jonathan
 ---
-# Notts II
-
 **Wednesday 28th March 2012**
 
 Jonathan Tompkins, Dan Clarke, Mike Hirst

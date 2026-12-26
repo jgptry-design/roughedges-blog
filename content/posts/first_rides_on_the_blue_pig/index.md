@@ -10,7 +10,6 @@ draft: false
 date: 2012-04-02
 author: Tompkins Jonathan
 ---
-# Testing the Ragley Blue Pig X
 **﻿29th March 2012 **
 
 <figure style="text-align: center;">

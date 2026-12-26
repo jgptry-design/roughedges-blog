@@ -8,8 +8,6 @@ draft: false
 date: 2013-10-22
 author: Tompkins Jonathan
 ---
-# Mendips caving
-
  **4th to 6th October**
 
 Me, Olly Rees, Dan, Alec and Dave

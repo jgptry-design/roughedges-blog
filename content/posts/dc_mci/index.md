@@ -1,6 +1,6 @@
 ---
 title: Dave Clark's MCI training
-description: A couple off days with Dave Clark as he gets ready for his MCI assessment
+description: A couple of days scrambling in North Wales with Dave Clark as he gets ready for his MCI assessment
 draft: false
 date: 2026-03-25
 author: Tompkins Jonathan
@@ -8,8 +8,8 @@ tags:
   - climbing
   - rescue-practice
   - Wales
+  - North-Wales
 ---
-# Rescue practice and scrambling in North Wales
 **25th March 2026**
 
 So [Dave Clark](https://www.instagram.com/lakedistrictdave/) has booked his [MCI](https://www.mountain-training.org/qualifications/climbing/mountaineering-and-climbing-instructor/) assessment and being the organised soul he is he's got loads of mates to be bodies as he practises. I planned to join him for three days in March but a broken van and bad weather changed that to two days. The weather, as always, wasn't super helpful so the first day we went to the [Beacon Climbing Centre](https://www.beaconclimbing.com) and practised various rescues and ropework techniques:

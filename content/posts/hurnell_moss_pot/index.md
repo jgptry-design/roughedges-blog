@@ -9,7 +9,6 @@ draft: false
 date: 2012-12-06
 author: Tompkins Jonathan
 ---
-# Hurnell Moss Pot
 **6th December 2012, Me and Olly Rees**
 
 After yesterdays disaster in Large Pot I wanted an easy vertical trip. The forecast was for snow and sleet in the afternoon and our original choice of Aquamole had the possibility of us been stuck in Kingsdale, unable to drive back up the hill. We settled on Hurnell Moss Pot, mostly because it was vertical and partly because a bloke in [Inglesport cafe](http://www.inglesport.com) assured us that it wouldn't be wet.

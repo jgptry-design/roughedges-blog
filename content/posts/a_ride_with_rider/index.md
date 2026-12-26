@@ -10,7 +10,6 @@ tags:
 description: A fantastic mountain bike ride in West Yorkshire with Stuart Rider
 ---
 
-# A ride with Rider
 ## Or "How to be sandbagged"
 ### Or "How to ride too far and over too many hills"
 

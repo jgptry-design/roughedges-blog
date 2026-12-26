@@ -9,8 +9,6 @@ draft: false
 date: 2018-09-05
 author: Tompkins Jonathan
 ---
-# LEJOG day 9 Mabie to Ardrossan
-
 **5th September 2018** 
 **146km 7hrs 1.225vkm 20av**
 

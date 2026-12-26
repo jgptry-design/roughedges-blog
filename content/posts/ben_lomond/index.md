@@ -8,8 +8,6 @@ tags:
 draft: false
 description: A mountain biking trip up and down Ben Lomond in Scotland
 ---
-# Ben Lomond
-
 Beautiful day, sunny and hot in May. The trail starts off through a small visitors centre and then climbs through native woodland.
 
 Bit steep this to start with, I haven't warmed up yet. Don't want to push too hard, it's nearly a 1000m climb. Good, it's levelled out.

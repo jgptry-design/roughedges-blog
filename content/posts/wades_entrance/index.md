@@ -9,7 +9,6 @@ draft: false
 date: 2013-01-15
 author: Tompkins Jonathan
 ---
-# Wade's Entrance, Sand Cavern and Stream Passage in Gaping Gill
 **15th January 2013**
 
 What a great way into the Gaping Gill system. The top of the first pitch is snug but after that it's fine, there's no awkward rigging but lots of interesting pitches, passages and impressive caverns. You don't even need to visit main chamber to be impressed.

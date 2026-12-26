@@ -9,7 +9,6 @@ draft: false
 date: 2011-12-15
 author: Tompkins Jonathan
 ---
-# Lancaster Hole, Easegill
 ## Wednesday 14 December 2011
 
 **Grade ?    Length ?m  Depth ?m **

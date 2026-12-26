@@ -9,8 +9,6 @@ date: 2011-12-28
 author: Tompkins Jonathan
 title: I know there's a cave here somewhere
 ---
-# I know there's a cave here somewhere
-
  **28th December 2011**
 ﻿**Grizedale Hole**
 ﻿

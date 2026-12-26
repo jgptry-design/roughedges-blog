@@ -9,8 +9,6 @@ draft: false
 date: 2018-08-30
 author: Tompkins Jonathan
 ---
-# LEJOG day 2 Penzance to Wheal Tor, Liskeard.
-
 **30th August 2018**
 **7.05hrs, 136km, 2.3vkm, 19.1av**
 

@@ -9,8 +9,6 @@ draft: false
 date: 2018-09-01
 author: Tompkins Jonathan
 ---
-# LEJOG day 4 Taunton to Ross-on-Wye YHA
-
 **1st September 2018**
 **149km, 7.43hrs, 1.2vkm, 19.2av**
 

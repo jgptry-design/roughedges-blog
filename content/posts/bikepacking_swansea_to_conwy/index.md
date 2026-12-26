@@ -11,8 +11,6 @@ draft: false
 description: A self planned bikepacking trip through Wales, south to north
 ---
 
-# Bikepacking Swansea to Conwy
-
 Having planned to do this trip in summer 2015 but failing due to not booking sufficient time in my diary and then booking bits and bobs in I was determined to do it in 2016. The number of adventures I was having was getting distressingly low so the whole thing took on a heightened importance. 
 
 A friend asked what my plans were for summer and when I told them about this trip they sarcastically asked if I was having a midlife crisis. I wasn't - I'm not! but this was important to me. As I got older I was definitely slowing down, putting other things first whether it was Sue, the dogs, work or whatever. Since I stopped doing the OMM I didn't have a big target every year to train for, consequently I'd skip the odd run or ride here and there and before I knew it I wasn't maintaining my fitness. I needed something like this at least once a year to motivate me to do more stuff. As it turned out I wasn't really fit enough for what I wanted to do but I went anyway, you're usually capable of doing more than you think you can do.

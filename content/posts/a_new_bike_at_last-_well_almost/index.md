@@ -8,8 +8,6 @@ tags:
 draft: false
 description: Waiting for delivery of my new bike
 ---
-# A new bike at last. Well, almost.
-
 There's some good weather coming up this week, perfect for riding, but I now so dislike my Blur I'd rather go for a run! Having worked out when the tax man will actually want his money I raided my savings and ordered my new bike through [Stuart](http://yorkshirebiking.com/) at [Riders Cycle Centre](http://riderscyclecentre.com/) - a [16" Ragley Blue Pig X](http://www.hotlines-uk.com/Models.aspx?ModelID=55496) in green with a [Nukeproof Warhead 50mm stem](http://www.hotlines-uk.com/Models.aspx?ModelID=55480) and [Nukeproof Warhead headset](http://www.hotlines-uk.com/Models.aspx?ModelID=55504). I will probably get a [Ragley Carbon Wiser bar](http://www.hotlines-uk.com/Models.aspx?ModelID=58688) after I've tested Stuart's selection of bars so I can decide what rise works best for me. The rest of the kit will be transferred from my Blur after which it will then be discarded into the far corner of my garage or possibly hung in Stuart's workshop in the Corner of Shame.
 
 Eventually I'll get a Shimano Alfine 11 speed hub, which will probably coincide with a new bottom bracket and cranks. I'm still on a square taper!

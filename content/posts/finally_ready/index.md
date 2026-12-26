@@ -8,8 +8,6 @@ tags:
   - mtb
   - kit
 ---
-# Finally ready
-
 <figure style="text-align: center;">
   <img src="blue_pig_x_04.jpg" 
        alt="failed to load image" 

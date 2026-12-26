@@ -13,7 +13,6 @@ draft: false
 date: 2020-07-04
 author: Tompkins Jonathan
 ---
-# 3 x National Park Tour
 ## Day 1 - Airton to Leighton
 **4th July 2020**
 

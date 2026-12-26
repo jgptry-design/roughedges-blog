@@ -14,8 +14,6 @@ tags:
   - England
 ---
 
-# Bikepacking to Scotland - not quite, Northumberland was far enough
-
 <figure style="text-align: center;">
   <img src="between_alwinton_redesdale_forest_5.jpg" 
        alt="ALT TEXT" 

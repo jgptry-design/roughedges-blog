@@ -9,8 +9,6 @@ tags:
   - Yorkshire-Dales
   - England
 ---
-# Little Hull Pot
- 
  **17th December 2018** 
 ﻿Me & John Martin
 

@@ -10,8 +10,6 @@ draft: false
 date: 2019-04-27
 author: Tompkins Jonathan
 ---
-# Day 3 - Braemar to Aviemore﻿
-
 
 <figure style="text-align: center;">
   <img src="misty_dee_valley_past_braemar.jpg" 

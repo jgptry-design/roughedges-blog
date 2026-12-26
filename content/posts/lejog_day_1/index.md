@@ -10,7 +10,6 @@ date: 2018-08-28
 author: Tompkins Jonathan
 ---
 
-# LEJOG day 1
 ## Penzance to Land's End to Penzance
 
 **28th August 2018**

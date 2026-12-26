@@ -10,7 +10,6 @@ tags:
 draft: false
 description: A bikepacking road trip on 2 Coast to Coast routes across Lancashire, Yorkshire and Cumbria.
 ---
-# Double Coast to Coast
 ## Day 5 Boggle Hole to York via Bridlington
 
 

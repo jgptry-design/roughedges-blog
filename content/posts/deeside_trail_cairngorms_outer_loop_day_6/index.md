@@ -10,8 +10,6 @@ draft: false
 date: 2019-05-12
 author: Tompkins Jonathan
 ---
-# Day 6 - Loch Builg to Banchory
-
 **Tuesday 30th April 2019**
 
 Another dry sunny day ahead and about 90km to Banchory. The first 20km flew by, once I'd done the short climb from camp to the pass and then gone past the Loch on the singletrack it was downhill on good doubletrack and then road along the valley bottom. The hills were not as big now although I was climbing up more hills today than other days.

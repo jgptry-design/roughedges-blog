@@ -13,7 +13,6 @@ date: 2012-07-01
 author: Tompkins Jonathan
 ---
 
-# The Pennine Bridleway, north to south.
 **1st July 2012**
 
 For those of you who only end up reading the first paragraph of blogs, here's a summary. The Pennine Bridleway is about 290km of nearly all offroad riding which I did in three days. It's mostly great but gets a bit tedious through Lancashire and is utterly boring in the White Peak, except for Chee Dale. Washing your bum in a puddle is an odd experience and applying vaseline to your saddle sores really helps. Three days without washing makes you smell. A lot.

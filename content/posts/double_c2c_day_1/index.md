@@ -16,8 +16,6 @@ description: A bikepacking road trip on 2 Coast to Coast routes across Lancashir
 draft: false
 ---
 
-# Double Coast to Coast
-
 Another ride with Jim but this time shorter and with less travelling to get to. We were going to do a double coast to coast and it went through multiple iterations before arriving at the final plan, which was actually my first plan. If I was 100% fair and unbiased towards Jim I'd say it was all his fault. 
 
 The plan was to do the Way of the Roses and a coast to coast further north. We'd start in Airton and followed the WotR to Morecambe and then make our way to Ulverston. From there we head north round the Lake District coast before heading east through Keswick, Askham and Richmond to Whitby. Then south along the east coast to Bridlington where we would follow the WotR west back to Airton. Seven hundred and something kilometres, six days. Originally we aimed for 125km days but due to accommodation issues we had a 95km and 160km day, plus a 94km day on the last day, primarily so that I had time to get ready for work the next day. Jim agreed to the 160km day but I'm not convinced he listened to me that closely when I mentioned it.

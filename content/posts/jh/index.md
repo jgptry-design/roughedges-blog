@@ -9,7 +9,6 @@ tags:
   - Peak-District
   - England
 ---
-# James Hall Mine, Peak District
 **30th September 2025 with John Martin**
 
 This was the second time I'd been here and my memories were of less than ideal bolts, lots of dodgy deads and a general feeling of "can we go now".

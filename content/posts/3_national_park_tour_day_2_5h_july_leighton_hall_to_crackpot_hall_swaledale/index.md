@@ -13,7 +13,6 @@ tags:
 draft: false
 date: 2020-07-05
 ---
-# 3 National Park Tour
 ## Day 2 - Leighton Hall to Crackpot Hall, Swaledale
 
 **5th July 2020**

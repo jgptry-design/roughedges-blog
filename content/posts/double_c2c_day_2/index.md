@@ -11,8 +11,6 @@ tags:
 description: A bikepacking road trip on 2 Coast to Coast routes across Lancashire, Yorkshire and Cumbria.
 draft: false
 ---
-# Double Coast to Coast - Peak Absorbancy
-
 <figure style="text-align: center;">
   <img src="day_2-20190902_091724.jpg" 
        alt="failed to load image" 

@@ -14,7 +14,6 @@ draft: false
 date: 2020-07-10
 ---
 
-# 3 National Park Tour
 ## Day 7 - Lingy Hut to Penrith
 
 **10th July 2020**

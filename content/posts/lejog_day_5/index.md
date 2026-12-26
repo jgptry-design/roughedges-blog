@@ -9,8 +9,6 @@ draft: false
 date: 2018-09-01
 author: Tompkins Jonathan
 ---
-# LEJOG day 5 Wye YHA to Bridges, Shropshire
-
 **1st September 2018**
 **5.31hrs 112.6km 20.3av 1.3vkm**
 

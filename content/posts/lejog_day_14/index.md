@@ -9,8 +9,6 @@ draft: false
 date: 2018-09-10
 author: Tompkins Jonathan
 ---
-# LEJOG day 14 Tongue to John O'Groats
-
 **10th September 2018**
 
 A young couple turned up at the hostel yesterday evening who were doing JOGLE in six weeks. They hadn't done much cycling so were taking it easy and visiting lots of places. It'd be nice to have that much time.

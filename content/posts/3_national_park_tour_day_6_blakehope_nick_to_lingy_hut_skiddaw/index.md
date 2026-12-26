@@ -13,7 +13,6 @@ tags:
 draft: false
 date: 2020-07-09
 ---
-# 3 National Park Tour
 ## Day 6 - Blakehope Nick to Lingy Hut, Skiddaw
 
 **9th July 2020**

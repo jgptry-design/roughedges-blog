@@ -8,8 +8,6 @@ draft: false
 date: 2018-12-20
 author: Tompkins Jonathan
 ---
-# Caving rescue practice
-
 Graham Coates is going through his CIC assessment and was going to the Yorkshire Dales Guides barn to do some rescue practice so I met him and learnt something.
 
 Rescues practiced - 

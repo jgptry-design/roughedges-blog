@@ -8,8 +8,6 @@ tags:
   - bikepacking
 description: Goals for 2012
 ---
-# Things to drive in 2012
-
 Years ago I did the mountain bike Coast to Coast solo from St Bees to Scarborough, stopping in B&Bs and youth hostels along the way. I vaguely remember the Lakes bit being superb but hard and the eastern bit being a little bit boring.
 
 A few years ago I planned a ride from Pooley Bridge in the Lakes to Malhamdale in the Dales over two days. There were 6 of us; Ian, Dan, Cath and Doug stayed in B&Bs and Stuart and I bivvied. We had perfect weather both days. Day one consisted of High Street, Longsleddale, Borrowdale (the one near the Howgills) and over the Calf into Sedbergh. This was about 70kms in 11 hours. The descent into Sedbergh was one of the best I've ever done; no gates to stop at and no walkers because it was late. I was knackered and I remember having a takeaway supper in a graveyard. Day two was much easier. We went over the flanks of Whernside to Ribblehead, offroad to Horton and then over to Malham.

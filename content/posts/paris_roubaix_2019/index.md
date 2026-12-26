@@ -8,7 +8,6 @@ tags:
   - road-cycling
   - France
 ---
-# Riding the Paris Roubaix Sportive and watching the race
 **14th April 2019**
 
 I'm writing this after the event, nearly seven years after the event when I've realised that I neglected to post about a lot of my trips. Considering that my memory is dreadful and I set this blog up to counteract that problem it's all a bit ironic.

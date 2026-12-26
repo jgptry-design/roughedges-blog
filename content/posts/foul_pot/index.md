@@ -9,7 +9,6 @@ tags:
   - England
   - caving
 ---
-# F.O.U.L. POT
  **Tuesday 10th February 2026**
 
 Jonathan Tompkins & John Martin

@@ -9,8 +9,6 @@ draft: false
 date: 2018-09-03
 author: Tompkins Jonathan
 ---
-# LEJOG day 7 Wigan to Windermere
-
 **3rd September 2018**
 **6.08hrs 126km 20.5av 1.1vkm**
 

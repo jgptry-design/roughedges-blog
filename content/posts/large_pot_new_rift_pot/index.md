@@ -9,7 +9,6 @@ draft: false
 date: 2013-01-04
 author: Tompkins Jonathan
 ---
-# Large Pot and New Rift Pot
 **5th December 2012**
 
 Caving attempt #1 Large Pot. Not large at all, in fact it's smaller than my chest on the second squeeze. Bailed out.

@@ -7,8 +7,6 @@ author: Tompkins Jonathan
 tags:
   - cycling
 ---
-# Is it a gravel bike?
-
 
 <figure style="text-align: center;">
   <img src="20180420_170128.jpg" 

@@ -10,7 +10,6 @@ tags:
   - wildcamping
   - mtb
 ---
-# A failed attempt on the Highland 550
 **2nd May 2022**
 
 I came across the [Highland 550](https://bikepacking.com/routes/highland-trail-550/) fairly recently and really fancied it, it was just my type of bikepacking trip; remote and it goes to loads of great places in Scotland. I definitely wasn't interested in the [race](https://highlandtrail550.weebly.com).

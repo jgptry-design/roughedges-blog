@@ -10,8 +10,6 @@ draft: false
 date: 2018-09-04
 author: Tompkins Jonathan
 ---
-# LEJOG day 8 Windermere to Marthrown of Mabie, Dumfries
-
 **4th September 2018**
 
 
