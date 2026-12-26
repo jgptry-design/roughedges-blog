@@ -83,11 +83,6 @@
   weight = 20
 
 [[main]]
-  name = "Explore"
-  pageRef = "explore"
-  weight = 25
-
-[[main]]
   name = "Contact"
   pageRef = "contact"
   weight = 30

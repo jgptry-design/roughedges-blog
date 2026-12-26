@@ -1,0 +1,176 @@
+{{- /* Tag Explorer: build-time embedded posts + multi-tag AND filter, grouped by year. */ -}}
+{{- $posts := where site.RegularPages "Type" "posts" -}}
+{{- $data := slice -}}
+{{- range $posts -}}
+  {{- $tags := slice -}}
+  {{- with .Params.tags -}}
+    {{- $tags = . -}}
+  {{- end -}}
+  {{- $data = $data | append (dict "title" .Title "url" .RelPermalink "date" (.Date.Format "2006-01-02") "tags" $tags) -}}
+{{- end -}}
+
+{{- /* Tag -> bucket mapping. Unlisted tags fall into "Other". Keep tag names lowercase here. */ -}}
+{{- $places := slice "england" "yorkshire-dales" "lake-district" "north-pennines" "peak-district" "lancashire" "northumberland" "nidderdale" "scotland" "cairngorms" "wales" "north-wales" "spain" "costa-blanca" "france" "italy" "denmark" "ireland" "norway" "sweden" "morocco" -}}
+{{- $activities := slice "bikepacking" "mtb" "road-cycling" "cycling" "caving" "climbing" "winter-climbing" "viaferrata" "mines" "backpacking" "wildcamping" "rescue-practice" -}}
+
+<div id="tag-explorer"
+     data-places="{{ delimit $places "," }}"
+     data-activities="{{ delimit $activities "," }}"></div>
+
+<script>
+(function () {
+  var POSTS = {{ $data | jsonify | safeJS }};
+  var root = document.getElementById('tag-explorer');
+  var places = (root.dataset.places || '').split(',');
+  var activities = (root.dataset.activities || '').split(',');
+
+  function bucket(tag) {
+    var t = tag.toLowerCase();
+    if (places.indexOf(t) !== -1) return 'Places';
+    if (activities.indexOf(t) !== -1) return 'Activities';
+    return 'Other';
+  }
+
+  // Collect tags with counts
+  var counts = {};
+  POSTS.forEach(function (p) {
+    (p.tags || []).forEach(function (t) {
+      counts[t] = (counts[t] || 0) + 1;
+    });
+  });
+
+  var selected = []; // tag names, AND logic
+
+  var css = document.createElement('style');
+  css.textContent = [
+    '#tag-explorer .te-bucket{margin:0 0 1.25rem 0}',
+    '#tag-explorer .te-bucket h3{font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;opacity:.7;margin:0 0 .4rem 0}',
+    '#tag-explorer .te-tags{display:flex;flex-wrap:wrap;gap:.4rem}',
+    '#tag-explorer .te-tag{cursor:pointer;border:1px solid rgba(125,125,125,.4);border-radius:.5rem;padding:.15rem .55rem;font-size:.85rem;opacity:.85;user-select:none}',
+    '#tag-explorer .te-tag:hover{opacity:1}',
+    '#tag-explorer .te-tag.te-disabled{cursor:default;opacity:.25;pointer-events:none}',
+    '#tag-explorer .te-tag.active{background:var(--primary,#4b5563);border-color:var(--primary,#4b5563);color:var(--primary-contrast,#fff);opacity:1}',
+    '#tag-explorer .te-selected{margin:0 0 .75rem 0;font-size:.9rem}',
+    '#tag-explorer .te-clear{cursor:pointer;text-decoration:underline;margin-left:.5rem}',
+    '#tag-explorer .te-count{font-size:.85rem;opacity:.7;margin:0 0 1rem 0}',
+    '#tag-explorer .te-year{margin:1.5rem 0 .5rem 0;font-size:1.1rem}',
+    '#tag-explorer .te-post{margin:.25rem 0 .25rem 0}',
+    '#tag-explorer .te-post .te-date{opacity:.6;font-size:.85rem;margin-right:.4rem}',
+    '#tag-explorer .te-empty{opacity:.7;font-style:italic;margin-top:1rem}'
+  ].join('');
+  document.head.appendChild(css);
+
+  function matches(p) {
+    for (var i = 0; i < selected.length; i++) {
+      if ((p.tags || []).indexOf(selected[i]) === -1) return false;
+    }
+    return true;
+  }
+
+  function renderBuckets() {
+    // Posts matching the current selection (all posts when nothing selected)
+    var current = POSTS.filter(matches);
+    var byBucket = { Places: {}, Activities: {}, Other: {} };
+    Object.keys(counts).forEach(function (t) {
+      if (t.toLowerCase() === 'late-writeup') return; // noise tag, hide
+      var b = bucket(t);
+      if (selected.indexOf(t) !== -1) {
+        byBucket[b][t] = current.length; // selected tag: show current result count
+      } else {
+        // unselected tag: how many matches would remain if this tag were added too
+        var n = 0;
+        current.forEach(function (p) {
+          if ((p.tags || []).indexOf(t) !== -1) n++;
+        });
+        byBucket[b][t] = n;
+      }
+    });
+    ['Places', 'Activities', 'Other'].forEach(function (b) {
+      var tags = Object.keys(byBucket[b]).sort(function (a, c) {
+        return a.toLowerCase() < c.toLowerCase() ? -1 : 1;
+      });
+      if (!tags.length) return;
+      var wrap = document.createElement('div');
+      wrap.className = 'te-bucket';
+      var h = document.createElement('h3');
+      h.textContent = b;
+      var box = document.createElement('div');
+      box.className = 'te-tags';
+      tags.forEach(function (t) {
+        var el = document.createElement('span');
+        var active = selected.indexOf(t) !== -1;
+        var dead = !active && byBucket[b][t] === 0 && selected.length > 0;
+        el.className = 'te-tag' + (active ? ' active' : '') + (dead ? ' te-disabled' : '');
+        el.textContent = t + ' (' + byBucket[b][t] + ')';
+        el.onclick = function () {
+          var i = selected.indexOf(t);
+          if (i === -1) selected.push(t); else selected.splice(i, 1);
+          render();
+        };
+        box.appendChild(el);
+      });
+      wrap.appendChild(h);
+      wrap.appendChild(box);
+      root.appendChild(wrap);
+    });
+  }
+
+  function renderPosts() {
+    var list = POSTS.filter(matches);
+    var countEl = document.createElement('p');
+    countEl.className = 'te-count';
+    countEl.textContent = list.length + (list.length === 1 ? ' post' : ' posts') + ' matching';
+    root.appendChild(countEl);
+    if (!list.length) {
+      var e = document.createElement('p');
+      e.className = 'te-empty';
+      e.textContent = 'No posts match that combination of tags.';
+      root.appendChild(e);
+      return;
+    }
+    var byYear = {};
+    list.forEach(function (p) {
+      var y = (p.date || '').substring(0, 4) || 'Undated';
+      (byYear[y] = byYear[y] || []).push(p);
+    });
+    Object.keys(byYear).sort().reverse().forEach(function (y) {
+      var h = document.createElement('h3');
+      h.className = 'te-year';
+      h.textContent = y;
+      root.appendChild(h);
+      byYear[y].forEach(function (p) {
+        var row = document.createElement('p');
+        row.className = 'te-post';
+        var d = document.createElement('span');
+        d.className = 'te-date';
+        d.textContent = p.date;
+        var a = document.createElement('a');
+        a.href = p.url;
+        a.textContent = p.title;
+        row.appendChild(d);
+        row.appendChild(a);
+        root.appendChild(row);
+      });
+    });
+  }
+
+  function render() {
+    root.innerHTML = '';
+    if (selected.length) {
+      var s = document.createElement('p');
+      s.className = 'te-selected';
+      var clear = document.createElement('span');
+      clear.className = 'te-clear';
+      clear.textContent = 'clear';
+      clear.onclick = function () { selected = []; render(); };
+      s.appendChild(document.createTextNode('Filtering: ' + selected.join(' + ')));
+      s.appendChild(clear);
+      root.appendChild(s);
+    }
+    renderBuckets();
+    renderPosts();
+  }
+
+  render();
+})();
+</script>

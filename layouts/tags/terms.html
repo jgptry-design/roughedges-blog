@@ -1,0 +1,18 @@
+{{ define "main" }}
+  <header class="mt-5">
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+    <div class="mt-1 mb-2 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
+      {{ partial "article-meta/taxonomy.html" (dict "context" . "scope" "single") }}
+    </div>
+  </header>
+
+  <section class="flex flex-col max-w-full mt-0 prose dark:prose-invert lg:flex-row">
+    <div class="min-w-0 min-h-0 max-w-prose">
+      <p>Pick a place, pick an activity (or any other tags) — the list below shows only the posts that match <strong>all</strong> selected tags.</p>
+    </div>
+  </section>
+
+  <section class="max-w-full">
+    {{ partial "tag-explorer.html" . }}
+  </section>
+{{ end }}
