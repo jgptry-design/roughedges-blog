@@ -7,7 +7,7 @@ author: Tompkins Jonathan
 tags:
   - climbing
   - rescue-practice
-  - where/Wales
+  - Wales
 ---
 # Rescue practice and scrambling in North Wales
 **25th March 2026**
