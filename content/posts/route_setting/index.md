@@ -5,8 +5,10 @@ draft: false
 date: 2026-12-21
 author: Tompkins Jonathan
 tags:
-  - work
-  - climbing
+  - "#topic/work"
+  - "#what/blog"
+  - "#topic/route-setting"
+  - "#topic/climbing"
 ---
 
 I've thought about doing some route setting for a long time but I've never done anything about it. I'm never going to be a full time setter but after chatting to [Olly Roberts](https://www.ollyrobertsoutdoors.co.uk/) , who said there would be an opportunity to do some setting at [Ingleton Community Wall](https://www.ingletoncommunitywall.co.uk/), I decided to do something about it, chiefly book onto a [route setting course](https://www.abcwalls.co.uk/route-setting-development/). 
