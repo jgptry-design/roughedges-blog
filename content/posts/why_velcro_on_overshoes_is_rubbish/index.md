@@ -1,7 +1,7 @@
 ---
 tags:
-  - kit
-  - mtb
+- "#topic/kit"
+- "#topic/cycling/mtb"
 title: Why velcro on overshoes is rubbish.
 description: Velcro & mountain biking don't mix
 draft: false

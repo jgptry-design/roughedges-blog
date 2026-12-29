@@ -1,8 +1,8 @@
 ---
 tags:
-  - caving
-  - Yorkshire-Dales
-  - England
+- "#topic/underground/caving"
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
 title: Ireby to Ireby II via more crawling & squeezing than anyone deserves.
 description: Ireby to Ireby II via more crawling & squeezing than anyone deserves, in the Yorkshire Dales
 draft: false

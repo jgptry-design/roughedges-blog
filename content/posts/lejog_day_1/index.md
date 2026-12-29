@@ -1,8 +1,8 @@
 ---
 tags:
-  - England
-  - bikepacking
-  - road-cycling
+- "#where/England"
+- "#topic/cycling/bikepacking"
+- "#topic/cycling/road_cycling"
 title: LEJOG, day 1
 description: Land's End to John O'Groats day 1 Penzance to Land's End to Penzance
 draft: false

@@ -4,9 +4,9 @@ draft: false
 date: 2011-11-21
 description: How to modify mountain bike tyres and probably make them worse.
 tags:
-- cycling
-- kit
-- mtb
+- "#topic/cycling"
+- "#topic/kit"
+- "#topic/cycling/mtb"
 ---
 Bicycle tyre manufacturing is big business now, especially mountain bike tyres where a new tyre seems to be produced every week. These aren't small firms making these tyres, they are international tyre companies with vast resources and expertise making all sorts of tyres. They have teams of experienced, knowledgeable people designing compounds and tread patterns, tested by highly skilled riders in all sorts of terrains and conditions. There is a lot of skill and effort gone into the production of these tyres. So, for an amateur to come along and decide the tread isn't quite right and modify it with a knife in their garage would be ludicrous. This is what I thought for a long time, until I found myself in my garage, with a knife and a tyre that I thought needed a bit more grip in the corners. 
 

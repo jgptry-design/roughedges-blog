@@ -5,13 +5,13 @@ author: Tompkins Jonathan
 draft: false
 description: A hastily planned bikepacking trip to Scotland
 tags:
-  - Yorkshire-Dales
-  - North-Pennines
-  - Northumberland
-  - bikepacking
-  - wildcamping
-  - mtb
-  - England
+- "#where/England/Yorkshire_Dales"
+- "#where/England/North_Pennines"
+- "#where/England/Northumberland"
+- "#topic/cycling/bikepacking"
+- "#topic/wildcamping"
+- "#topic/cycling/mtb"
+- "#where/England"
 ---
 
 <figure style="text-align: center;">

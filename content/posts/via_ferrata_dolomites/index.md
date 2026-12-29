@@ -5,8 +5,8 @@ draft: false
 date: 2026-06-15
 author: Tompkins Jonathan
 tags:
-  - Italy
-  - ViaFerrata
+- "#where/Italy"
+- "#topic/viaferrata"
 ---
 
 ---

@@ -3,10 +3,10 @@ title: Deeside Trail & Cairngorms Outer Loop, day 1
 date: 2019-04-26
 author: Tompkins Jonathan
 tags:
-  - Scotland
-  - bikepacking
-  - wildcamping
-  - mtb
+- "#where/Scotland"
+- "#topic/cycling/bikepacking"
+- "#topic/wildcamping"
+- "#topic/cycling/mtb"
 draft: false
 description: A mountain bike bikepacking trip on a self made Deeside Cairngorms Outer loop route
 ---

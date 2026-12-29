@@ -1,8 +1,8 @@
 ---
 tags:
-  - caving
-  - Yorkshire-Dales
-  - England
+- "#topic/underground/caving"
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
 title: Sell Gill Holes dry route.
 description: A quick solo caving trip down Sell Gill Holes dry route in the Yorkshire Dales
 draft: false

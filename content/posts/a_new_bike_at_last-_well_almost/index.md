@@ -3,8 +3,8 @@ title: A new bike at last. Well, almost.
 date: 2012-03-27
 author: Tompkins Jonathan
 tags:
-  - mtb
-  - kit
+- "#topic/cycling/mtb"
+- "#topic/kit"
 draft: false
 description: Waiting for delivery of my new bike
 ---

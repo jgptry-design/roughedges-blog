@@ -3,7 +3,7 @@ title: A confession.
 date: 2012-03-08
 author: Tompkins Jonathan
 tags:
-  - mtb
+- "#topic/cycling/mtb"
 draft: false
 description: A confession of an affair
 ---

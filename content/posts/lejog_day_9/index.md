@@ -1,8 +1,8 @@
 ---
 tags:
-  - road-cycling
-  - bikepacking
-  - Scotland
+- "#topic/cycling/road_cycling"
+- "#topic/cycling/bikepacking"
+- "#where/Scotland"
 title: LEJOG, day 9
 description: Land's End to John O'Groats day 9, Mabie to Ardrossan
 draft: false

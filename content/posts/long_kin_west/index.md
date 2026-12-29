@@ -1,8 +1,8 @@
 ---
 tags:
-  - caving
-  - Yorkshire-Dales
-  - England
+- "#topic/underground/caving"
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
 title: Long Kin West
 description: A caving trip down Long Kin West in the Yorkshire Dales
 draft: false

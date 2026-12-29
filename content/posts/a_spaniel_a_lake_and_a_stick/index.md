@@ -3,7 +3,7 @@ title: A Spaniel, a lake and a stick
 date: 2012-06-17
 author: Tompkins Jonathan
 tags:
-  - Molly
+- "#who/Molly"
 draft: false
 description: My dog likes sticks, water and jumping
 ---

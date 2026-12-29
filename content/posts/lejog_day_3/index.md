@@ -1,8 +1,8 @@
 ---
 tags:
-  - road-cycling
-  - bikepacking
-  - England
+- "#topic/cycling/road_cycling"
+- "#topic/cycling/bikepacking"
+- "#where/England"
 title: LEJOG, day 3
 description: Land's End to John O'Groats, day 3 Wheal Tor to Taunton, over Dartmoor
 draft: false

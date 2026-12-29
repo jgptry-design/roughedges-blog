@@ -4,9 +4,9 @@ date: 2011-12-04
 author: Tompkins Jonathan
 draft: false
 tags:
-  - caving
-  - Yorkshire-Dales
-  - England
+- "#topic/underground/caving"
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
 description: An easy caving trip down Crackpot Cave in the Yorkshire Dales
 ---
 ﻿

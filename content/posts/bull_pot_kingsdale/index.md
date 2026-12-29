@@ -3,9 +3,9 @@ title: Bull Pot, Kingsdale
 date: 2012-01-14
 author: Tompkins Jonathan
 tags:
-  - caving
-  - Yorkshire-Dales
-  - England
+- "#topic/underground/caving"
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
 draft: false
 description: A well trodden caving trip down Bull Pot in the Yorkshire Dales
 ---

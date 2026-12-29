@@ -1,8 +1,8 @@
 ---
 tags:
-  - bikepacking
-  - road-cycling
-  - Scotland
+- "#topic/cycling/bikepacking"
+- "#topic/cycling/road_cycling"
+- "#where/Scotland"
 title: LEJOG, day 13
 description: Land's End to John O'Groats day 13 Invershin to Tongue
 draft: false

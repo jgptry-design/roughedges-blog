@@ -1,8 +1,8 @@
 ---
 tags:
-  - bikepacking
-  - Scotland
-  - road-cycling
+- "#topic/cycling/bikepacking"
+- "#where/Scotland"
+- "#topic/cycling/road_cycling"
 title: LEJOG, day 14
 description: Land's End to John O'Groats day 14 Tongue to John O'Groats
 draft: false

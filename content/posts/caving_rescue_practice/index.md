@@ -1,7 +1,7 @@
 ---
 tags:
-  - caving
-  - rescue-practice
+- "#topic/underground/caving"
+- "#topic/rescue_practice"
 title: Caving rescue practice
 description: Caving srt rescue practice with Graham Coates
 draft: false

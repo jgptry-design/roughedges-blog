@@ -3,9 +3,9 @@ title: Bar Pot to Gaping Ghyll main chamber
 date: 2012-01-05
 author: Tompkins Jonathan
 tags:
-  - caving
-  - Yorkshire-Dales
-  - England
+- "#topic/underground/caving"
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
 draft: false
 description: A caving trip down Gaping Gill in the Yorkshire Dales, to the largest underground chamber in the UK
 ---

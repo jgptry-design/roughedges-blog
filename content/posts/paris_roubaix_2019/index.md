@@ -5,8 +5,8 @@ draft: false
 date: 2019-04-14
 author: Tompkins Jonathan
 tags:
-  - road-cycling
-  - France
+- "#topic/cycling/road_cycling"
+- "#where/France"
 ---
 I'm writing this after the event, nearly seven years after the event when I've realised that I neglected to post about a lot of my trips. Considering that my memory is dreadful and I set this blog up to counteract that problem it's all a bit ironic.
 

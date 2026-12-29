@@ -1,7 +1,7 @@
 ---
 tags:
-  - mtb
-  - kit
+- "#topic/cycling/mtb"
+- "#topic/kit"
 title: The Ragley Blue Pig X is dead
 description: A cracked frame spells the end of my Ragley Blue Pig X
 draft: false

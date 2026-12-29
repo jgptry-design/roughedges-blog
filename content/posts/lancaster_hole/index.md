@@ -1,8 +1,8 @@
 ---
 tags:
-  - Yorkshire-Dales
-  - England
-  - caving
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
+- "#topic/underground/caving"
 title: Lancaster Hole
 description: A caving trip down the very popular Lancaster Hole, part of the very extensive Easegill system in the Yorkshire Dales
 draft: false

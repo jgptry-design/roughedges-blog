@@ -1,9 +1,9 @@
 ---
 tags:
-  - road-cycling
-  - bikepacking
-  - England
-  - Scotland
+- "#topic/cycling/road_cycling"
+- "#topic/cycling/bikepacking"
+- "#where/England"
+- "#where/Scotland"
 title: LEJOG, day 8
 description: LEJOG day 8 Windermere to Marthrown of Mabie, Dumfries
 draft: false

@@ -4,10 +4,10 @@ date: 2013-01-06
 author: Tompkins Jonathan
 draft: false
 tags:
-  - caving
-  - Yorkshire-Dales
-  - England
-  - CIC
+- "#topic/underground/caving"
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
+- "#topic/work/CIC"
 description: CIC training caving trips
 ---
 ﻿

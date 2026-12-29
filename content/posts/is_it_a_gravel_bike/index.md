@@ -5,7 +5,7 @@ draft: false
 date: 2018-04-20
 author: Tompkins Jonathan
 tags:
-  - cycling
+- "#topic/cycling"
 ---
 
 <figure style="text-align: center;">

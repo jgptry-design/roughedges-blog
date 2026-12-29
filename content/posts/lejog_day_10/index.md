@@ -1,8 +1,8 @@
 ---
 tags:
-  - bikepacking
-  - road-cycling
-  - Scotland
+- "#topic/cycling/bikepacking"
+- "#topic/cycling/road_cycling"
+- "#where/Scotland"
 title: LEJOG, day 10
 description: Land's End to John O'Groats day 10, Ardrossan to Oban via Arran
 draft: false

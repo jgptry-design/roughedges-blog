@@ -1,8 +1,8 @@
 ---
 tags:
-  - caving
-  - Yorkshire-Dales
-  - England
+- "#topic/underground/caving"
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
 title: Large Pot & New Rift Pot
 description: A failed attempt on a cave that's just too small for me
 draft: false

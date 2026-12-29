@@ -31,6 +31,9 @@ def flatten_tag(tag):
     if tag.startswith("when/"):
         tag = tag[len("when/"):]
         return [tag.replace("_", "-")] if tag else []
+    if tag.startswith("who/"):
+        tag = tag[len("who/"):]
+        return [tag.replace("_", "-")] if tag else []
     for prefix in ("topic/", "where/"):
         if tag.startswith(prefix):
             tag = tag[len(prefix):]

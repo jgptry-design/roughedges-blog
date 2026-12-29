@@ -4,9 +4,9 @@ description: Fine tuning  my tarp setup with a mountain bike
 draft: false
 title: 'Project bikepacking: the shelter'
 tags:
-- bikepacking
-- cycling
-- kit
+- "#topic/cycling/bikepacking"
+- "#topic/cycling"
+- "#topic/kit"
 ---
 ﻿
 ---

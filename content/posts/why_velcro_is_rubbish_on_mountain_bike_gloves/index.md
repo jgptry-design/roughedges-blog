@@ -3,7 +3,7 @@ title: Why velcro is rubbish on mountain bike gloves.
 date: 2011-11-01
 draft: false
 tags:
-  - kit
+- "#topic/kit"
 description: A rant about cycling kit
 ---
 ﻿---

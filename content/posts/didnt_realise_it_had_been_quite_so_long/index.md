@@ -1,8 +1,8 @@
 ---
 tags:
-  - climbing
-  - Lancashire
-  - England
+- "#topic/climbing"
+- "#where/England/Lancashire"
+- "#where/England"
 title: Didn't realise it had been quite so long....
 description: A climbing trip to Lancashire of all places!
 draft: false

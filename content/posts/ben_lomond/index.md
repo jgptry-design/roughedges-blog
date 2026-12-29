@@ -3,8 +3,8 @@ title: Ben Lomond
 date: 2012-05-22
 author: Tompkins Jonathan
 tags:
-  - Scotland
-  - mtb
+- "#where/Scotland"
+- "#topic/cycling/mtb"
 draft: false
 description: A mountain biking trip up and down Ben Lomond in Scotland
 ---

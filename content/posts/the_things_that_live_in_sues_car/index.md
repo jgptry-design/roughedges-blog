@@ -1,6 +1,6 @@
 ---
 tags:
-  - horror
+- "#topic/horror"
 title: The things that live in Sue's car
 description: Strange lifeforms living amongst us.
 draft: false

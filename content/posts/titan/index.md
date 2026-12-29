@@ -5,9 +5,9 @@ date: 2012-12-28
 description: A caving trip down one of the biggest shafts in the UK, Titan in the
   Peak District
 tags:
-- England
-- Peak-District
-- caving
+- "#where/England"
+- "#where/England/Peak_District"
+- "#topic/underground/caving"
 ---
 
 ---

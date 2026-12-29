@@ -5,9 +5,9 @@ draft: false
 date: 2018-12-14
 author: Tompkins Jonathan
 tags:
-  - caving
-  - England
-  - Yorkshire-Dales
+- "#topic/underground/caving"
+- "#where/England"
+- "#where/England/Yorkshire_Dales"
 ---
 128m deep, 244m long but requires 275m of rope. There's a lot of traversing. Supposedly doable in wet weather except for the last pitch but that didn't matter today. It was a dry forecast and had been dry the day before. However, there was a large cloud sat on Ingeborough.
 

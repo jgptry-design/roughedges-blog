@@ -1,8 +1,8 @@
 ---
 tags:
-  - mtb
-  - Yorkshire-Dales
-  - England
+- "#topic/cycling/mtb"
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
 title: New Year's Eve ride
 description: It's soggy and wet so I go riding
 draft: false

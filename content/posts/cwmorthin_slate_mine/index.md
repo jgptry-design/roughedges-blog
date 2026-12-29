@@ -5,9 +5,9 @@ draft: false
 date: 2026-12-18
 author: Tompkins Jonathan
 tags:
-  - North-Wales
-  - Wales
-  - mines
+- "#where/Wales/North_Wales"
+- "#where/Wales"
+- "#topic/underground/mines"
 ---
 
 **Warning - My description of this mine downplays the seriousness of the trip, as I'm an experienced vertical caver. Don't attempt it unless you're competent with SRT and experienced in mines.**

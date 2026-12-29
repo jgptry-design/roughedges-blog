@@ -5,13 +5,13 @@ aliases:
 description: Bikepacking round the Yorkshire Dales, North Pennines and the Lake District
 author: Tompkins Jonathan
 tags:
-  - Yorkshire-Dales
-  - Lake-District
-  - North-Pennines
-  - mtb
-  - wildcamping
-  - bikepacking
-  - England
+- "#where/England/Yorkshire_Dales"
+- "#where/England/Lake_District"
+- "#where/England/North_Pennines"
+- "#topic/cycling/mtb"
+- "#topic/wildcamping"
+- "#topic/cycling/bikepacking"
+- "#where/England"
 draft: false
 date: 2020-07-08
 ---

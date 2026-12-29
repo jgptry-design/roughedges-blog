@@ -1,7 +1,7 @@
 ---
 tags:
-  - caving
-  - England
+- "#topic/underground/caving"
+- "#where/England"
 title: Mendips caving
 description: A visit to the Mendips to go caving
 draft: false

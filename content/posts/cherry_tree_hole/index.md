@@ -4,9 +4,9 @@ date: 2011-12-13
 author: Tompkins Jonathan
 draft: false
 tags:
-  - caving
-  - Yorkshire-Dales
-  - England
+- "#topic/underground/caving"
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
 description: An easy caving trip down Cherry Tree Hole in the Yorkshire Dales
 ---
 

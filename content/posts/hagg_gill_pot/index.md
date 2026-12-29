@@ -4,9 +4,9 @@ draft: false
 date: 2011-11-05
 description: a trip down Hagg Gill Pot in Wharfedale in the Yorkshire Dales
 tags:
-- England
-- Yorkshire-Dales
-- caving
+- "#where/England"
+- "#where/England/Yorkshire_Dales"
+- "#topic/underground/caving"
 ---
 
 ---

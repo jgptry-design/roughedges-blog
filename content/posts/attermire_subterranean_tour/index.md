@@ -4,9 +4,9 @@ date: 2011-12-31
 author: Tompkins Jonathan
 draft: false
 tags:
-  - Yorkshire-Dales
-  - caving
-  - England
+- "#where/England/Yorkshire_Dales"
+- "#topic/underground/caving"
+- "#where/England"
 description: A caving trip around Attermire in the Yorkshire Dales
 ---
 The plan was to wander round [Attermire](http://cavemaps.org/surveys/yss/full/YSS%201%20Attermire%20Area.png) and pop into some of the more interesting caves. There's quite a lot in the area, mostly very short and hardly any vertical development. The guidebook describes it as a fault scarp area and most of the caves are near the top of the scarp. It's worth a visit on a wet day or as an evening trip.

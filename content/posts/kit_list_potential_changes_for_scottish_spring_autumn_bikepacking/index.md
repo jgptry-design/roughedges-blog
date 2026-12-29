@@ -1,7 +1,7 @@
 ---
 tags:
-  - kit
-  - bikepacking
+- "#topic/kit"
+- "#topic/cycling/bikepacking"
 title: Kit list & potential changes for Scottish spring autumn bikepacking.
 description: The ever changing kit list for bikepacking
 draft: false

@@ -1,9 +1,9 @@
 ---
 tags:
-  - mtb
-  - kit
-  - Yorkshire-Dales
-  - England
+- "#topic/cycling/mtb"
+- "#topic/kit"
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
 title: First rides on the Blue Pig X
 description: Testing a Ragley Blue Pig X
 draft: false

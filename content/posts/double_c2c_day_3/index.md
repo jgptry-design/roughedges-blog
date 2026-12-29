@@ -1,9 +1,9 @@
 ---
 tags:
-  - England
-  - bikepacking
-  - road-cycling
-  - Yorkshire-Dales
+- "#where/England"
+- "#topic/cycling/bikepacking"
+- "#topic/cycling/road_cycling"
+- "#where/England/Yorkshire_Dales"
 title: Double C2C, day 3
 description: A bikepacking road trip on 2 Coast to Coast routes across Lancashire, Yorkshire and Cumbria.
 draft: false

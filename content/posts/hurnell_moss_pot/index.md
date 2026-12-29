@@ -1,8 +1,8 @@
 ---
 tags:
-  - caving
-  - Yorkshire-Dales
-  - England
+- "#topic/underground/caving"
+- "#where/England/Yorkshire_Dales"
+- "#where/England"
 title: Hurnell Moss Pot
 description: A caving trip down Hurnell Moss Pot on the Yorkshire Dales
 draft: false

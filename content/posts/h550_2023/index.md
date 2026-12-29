@@ -5,10 +5,10 @@ draft: false
 date: 2023-05-29
 author: Tompkins Jonathan
 tags:
-  - Scotland
-  - mtb
-  - bikepacking
-  - wildcamping
+- "#where/Scotland"
+- "#topic/cycling/mtb"
+- "#topic/cycling/bikepacking"
+- "#topic/wildcamping"
 ---
 I was really keen to complete the [Highland 550](https://bikepacking.com/routes/highland-trail-550/), [last year](../h550_2022/index.md) (https://blog.roughedges.co.uk/posts/h550_2022/) my left knee played up and I had to abandon a few days in and before that I overtrained and didn't have much motivation so I did a shorter ride instead. I was getting a bit fed up of the H550, I wanted to do it and move onto other things. This year I took loads of time off prior to the start and felt keen and ready to go. I still had plenty of doubts about if I could do it though, it was generally hyped up as a hard challenge.
 
