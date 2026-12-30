@@ -7,7 +7,7 @@ author: Tompkins Jonathan
 tags:
 - "#topic/work"
 - "#what/blog"
-- "#topic/route-setting"
+- "#topic/work/route-setting"
 - "#topic/climbing"
 ---
 

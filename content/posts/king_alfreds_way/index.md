@@ -8,8 +8,8 @@ tags:
   - "#topic/cycling/bikepacking"
   - "#topic/cycling/gravel-riding"
   - "#what/blog"
-  - "#where/England/South-Downs"
-  - "#where/England/North-Downs"
+  - "#where/England/South_Downs"
+  - "#where/England/North_Downs"
 ---
 This trip along the [King Alfred's Way] (https://www.cyclinguk.org/routes/long-distance/king-alfreds-way) was Simon Gannon's idea, I don't know how he found it but it was a really good route. I'd expected a more built-up trip with less off-road and a general feeling of being in a crowded, urbanised area. It was nothing like that at all; it went through beautiful countryside, avoided busy roads and followed quiet country lanes and off-road routes. 
 
