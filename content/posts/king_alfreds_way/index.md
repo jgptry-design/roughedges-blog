@@ -6,7 +6,7 @@ date: 2026-10-13
 author: Tompkins Jonathan
 tags:
   - "#topic/cycling/bikepacking"
-  - "#topic/cycling/gravel"
+  - "#topic/cycling/gravel-riding"
   - "#what/blog"
   - "#where/England/South-Downs"
   - "#where/England/North-Downs"

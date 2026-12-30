@@ -41,10 +41,14 @@ In the afternoon we got on the ropes and covered:
 - kit to carry
 - how to stay safe
 - rescues
-	- a simple descent rescue using their descender
+	- a simple descent rescue using their descender 
+		-  this is slow as you effectively abseil twice whilst operating each device in turn so it works best when they are close to the ground
 	- a snatch rescue where the casualty is free-hanging on their working line
+		- this used when the casualty is hire up
 	- a snatch rescue where the casualty is on a fixed point
+		- requires a method of lifting the casualty slightly
 	- a rescue using a ground anchor and a releasable system
+		- the easiest and quickest but not all sites have ground anchors
 
 None of these rescues were too difficult as I'd done similar rescues for caving. 
 
