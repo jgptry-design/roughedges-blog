@@ -36,7 +36,7 @@ Of course John slipped through, with his SRT kit on, like it was easy. He said a
 </figure>
 
 <figure style="text-align: center;">
-  <img src="Blowhole-3.jpeg" 
+  <img src="blowhole-3.jpeg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A human being not going through the hole</i></figcaption>
