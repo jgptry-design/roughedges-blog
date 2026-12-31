@@ -59,6 +59,11 @@ article .max-w-prose {
     border-radius: 0.5rem;
 }
 
+/* Centre image captions */
+.prose figure figcaption {
+    text-align: center;
+}
+
 /* Stack consecutive images with a little extra breathing room */
 .prose img + img,
 .prose figure + figure {
