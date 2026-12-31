@@ -16,7 +16,7 @@ tags:
 
 <figure style="text-align: center;">
   <img src="between_alwinton_redesdale_forest_5.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Between Alwinton & Redesdale Forest</i></figcaption>
 </figure>
@@ -30,7 +30,7 @@ I was wild camping all the way or using bothies in Kielder. There was no set pla
 
 <figure style="text-align: center;">
   <img src="bike_packed.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Bike packed.</i></figcaption>
 </figure>
@@ -44,7 +44,7 @@ A perfect start; dry, cool and hardly any mud. I rode further than expected and 
 
 <figure style="text-align: center;">
   <img src="mach_start_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The start of the Mary Anne Clifford Highway</i></figcaption>
 </figure>
@@ -52,7 +52,7 @@ A perfect start; dry, cool and hardly any mud. I rode further than expected and 
 
 <figure style="text-align: center;">
   <img src="mach_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Once you're on the Mary Anne Clifford Highway, it's delightful.</i></figcaption>
 </figure>
@@ -60,7 +60,7 @@ A perfect start; dry, cool and hardly any mud. I rode further than expected and 
 
 <figure style="text-align: center;">
   <img src="mary_ann_clifford_highway_thing.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The "thing" at the end of the MAC highway.</i></figcaption>
 </figure>
@@ -69,7 +69,7 @@ A perfect start; dry, cool and hardly any mud. I rode further than expected and 
 
 <figure style="text-align: center;">
   <img src="night_1_murton_bivvy-1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>My bivvy at Murton, not remote but comfortable</i></figcaption>
 </figure>
@@ -83,7 +83,7 @@ I had a reasonable night's sleep although I did keep rolling off my sleeping mat
 
 <figure style="text-align: center;">
   <img src="climb_from_murton_to_cow_green_res.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The track from Murton to High Cup Nick</i></figcaption>
 </figure>
@@ -91,7 +91,7 @@ I had a reasonable night's sleep although I did keep rolling off my sleeping mat
 
 <figure style="text-align: center;">
   <img src="above_murton_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Luckily it never got worse than this and was usually better</i></figcaption>
 </figure>
@@ -100,7 +100,7 @@ From Cow Green I headed roughly north to Nenthead and planned to get to Allendal
 
 <figure style="text-align: center;">
   <img src="bivvy_2nd_night_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Night two, in the corner of a field. The cows stared at me from the other side of the fence for quite a while.</i></figcaption>
 </figure>

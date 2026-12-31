@@ -18,7 +18,7 @@ The next day we went scrambling on Tryfan with Andy, another MCI aspirant. Betwe
 
 <figure style="text-align: center;">
   <img src="team-1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The team</i></figcaption>
 </figure>
@@ -26,21 +26,21 @@ The next day we went scrambling on Tryfan with Andy, another MCI aspirant. Betwe
 
 <figure style="text-align: center;">
   <img src="scramble-1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>On the Scramble</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="scramble-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>On the Scramble</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="scramble-3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>On the Scramble</i></figcaption>
 </figure>
@@ -54,7 +54,7 @@ The next day we went scrambling on Tryfan with Andy, another MCI aspirant. Betwe
 
 <figure style="text-align: center;">
   <img src="team-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -62,7 +62,7 @@ The next day we went scrambling on Tryfan with Andy, another MCI aspirant. Betwe
 
 <figure style="text-align: center;">
   <img src="goat.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A goat keeping out of our way.</i></figcaption>
 </figure>
@@ -70,21 +70,21 @@ The next day we went scrambling on Tryfan with Andy, another MCI aspirant. Betwe
 
 <figure style="text-align: center;">
   <img src="canon.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Attempting not to slip off the canyon</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="hmm.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Contemplating how much longer I can last without gloves.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="which_way.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Hmm, which way now</i></figcaption>
 </figure>
@@ -92,7 +92,7 @@ The next day we went scrambling on Tryfan with Andy, another MCI aspirant. Betwe
 
 <figure style="text-align: center;">
   <img src="descent-1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The descent</i></figcaption>
 </figure>
@@ -100,14 +100,14 @@ The next day we went scrambling on Tryfan with Andy, another MCI aspirant. Betwe
 
 <figure style="text-align: center;">
   <img src="descent-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The descent</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="descent-3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The descent</i></figcaption>
 </figure>

@@ -14,14 +14,14 @@ Dan Clark invited me along, I think there were four of us in total, one of whom 
 
 <figure style="text-align: center;">
   <img src="planch-de-belle-filles.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Humongously long climb not pictured</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="planche.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The top</i></figcaption>
 </figure>
@@ -33,7 +33,7 @@ The cobbles were great. On the Arenberg cobbles I remember bikes in front of me 
 
 <figure style="text-align: center;">
   <img src="medal.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Finishers medal. You also get a sticker for your bike with cobble section on it and where they are on the course. Mine is still stuck to my bike.</i></figcaption>
 </figure>
@@ -42,21 +42,21 @@ On race day we were lucky to have David, he seemed to know every detail about wh
 
 <figure style="text-align: center;">
   <img src="race-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="race-3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="race-4.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -64,14 +64,14 @@ On race day we were lucky to have David, he seemed to know every detail about wh
 
 <figure style="text-align: center;">
   <img src="race-5.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="race-6.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>

@@ -18,7 +18,7 @@ Yesterday it felt like either I had a sweaty bum or that I'd shat my pants. Luck
 
 <figure style="text-align: center;">
   <img src="tiny-house.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>No further information available, sorry.</i></figcaption>
 </figure>
@@ -30,7 +30,7 @@ Another gloriously short day today, only 74km to Tongue. I could have merged the
 
 <figure style="text-align: center;">
   <img src="straight.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -39,7 +39,7 @@ Another gloriously short day today, only 74km to Tongue. I could have merged the
 
 <figure style="text-align: center;">
   <img src="overtake.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>That suspiciously looks like we overtook someone.</i></figcaption>
 </figure>
@@ -47,7 +47,7 @@ Another gloriously short day today, only 74km to Tongue. I could have merged the
 
 <figure style="text-align: center;">
   <img src="somewhere-1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -56,7 +56,7 @@ Another gloriously short day today, only 74km to Tongue. I could have merged the
 
 <figure style="text-align: center;">
   <img src="somewhere-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -64,7 +64,7 @@ Another gloriously short day today, only 74km to Tongue. I could have merged the
 
 <figure style="text-align: center;">
   <img src="passing.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -72,7 +72,7 @@ Another gloriously short day today, only 74km to Tongue. I could have merged the
 
 <figure style="text-align: center;">
   <img src="somewhere-3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -81,7 +81,7 @@ Another gloriously short day today, only 74km to Tongue. I could have merged the
 
 <figure style="text-align: center;">
   <img src="somewhere-4.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -92,14 +92,14 @@ The Tongue hostel, now in private hands, is the best we've stayed in. It's almos
 
 <figure style="text-align: center;">
   <img src="kyle-of-tongue.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Kyle of Tongue</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="somewhere-5.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>

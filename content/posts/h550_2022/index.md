@@ -20,7 +20,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d1_above_tyndrum.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The internal metal frame in the Arkle rear bag would break on a subsequent trip requiring some inventive running repairs.</i></figcaption>
 </figure>
@@ -28,7 +28,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d1_lairig_ghallabhaich.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
    <figcaption><i>Lairig Ghallabhaich</i></figcaption>
 </figure>
@@ -36,7 +36,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d1_stal_under_bridge.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -44,7 +44,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d1_loch_ericht_from_south_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Loch Ericht from the south</i></figcaption>
 </figure>
@@ -52,7 +52,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d1_ben_alder_bothy_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Ben Alder bothy</i></figcaption>
 </figure>
@@ -60,7 +60,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d1_alder_burn_pass.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Ben Alder Pass</i></figcaption>
 </figure>
@@ -68,7 +68,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d1_bealach_dubh_above_alder_bothy.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Bealach Dubh above Ben Alder bothy</i></figcaption>
 </figure>
@@ -76,7 +76,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d1_culra_bothy_camp_near_ben_alder_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Day 1 campsite near the condemned Culra Bothy.</i></figcaption>
 </figure>
@@ -84,7 +84,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d2_loch_ma_stac_4.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Loch ma Stac on day 2</i></figcaption>
 </figure>
@@ -92,7 +92,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d3_down_glean_moi.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Looking down Glean Moi on day 3</i></figcaption>
 </figure>
@@ -100,7 +100,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d3_up_glean_moi.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Looking up Glean Moi on day 3</i></figcaption>
 </figure>
@@ -108,7 +108,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d3_badger_hide_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Day 3's campsite - Badger Hide</i></figcaption>
 </figure>
@@ -117,7 +117,7 @@ Highlights were the Ben Alder singletrack over the pass, great singletrack that 
 
 <figure style="text-align: center;">
   <img src="h550_d4_20220505_080903.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Day 4</i></figcaption>
 </figure>

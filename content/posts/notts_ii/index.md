@@ -21,7 +21,7 @@ I think we went to Curry junction and explored the two ways on. It was quite a p
 
 <figure style="text-align: center;">
   <img src="mike_in_notts_ii.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>

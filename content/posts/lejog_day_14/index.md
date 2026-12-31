@@ -22,28 +22,28 @@ A really good trip, well worth doing. Avoid the A roads, buy some good cycling c
 
 <figure style="text-align: center;">
   <img src="tailwind.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Massive tailwind not shown.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="aroad.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>That's an A road</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="one-day.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>One day</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="september.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>It's September</i></figcaption>
 </figure>
@@ -51,7 +51,7 @@ A really good trip, well worth doing. Avoid the A roads, buy some good cycling c
 
 <figure style="text-align: center;">
   <img src="great-view.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Another great view.</i></figcaption>
 </figure>
@@ -59,7 +59,7 @@ A really good trip, well worth doing. Avoid the A roads, buy some good cycling c
 
 <figure style="text-align: center;">
   <img src="the-end.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The other end.</i></figcaption>
 </figure>

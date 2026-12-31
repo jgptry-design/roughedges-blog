@@ -17,7 +17,7 @@ Hunt Pot is a large open elongated shaft with daylight visible from the bottom. 
 
 <figure style="text-align: center;">
   <img src="hunt_pot_entrance.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>I wonder where the entrance is, said no one.</i></figcaption>
 </figure>
@@ -25,7 +25,7 @@ Hunt Pot is a large open elongated shaft with daylight visible from the bottom. 
 
 <figure style="text-align: center;">
   <img src="main_shaft-1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -33,7 +33,7 @@ Hunt Pot is a large open elongated shaft with daylight visible from the bottom. 
 
 <figure style="text-align: center;">
   <img src="coral.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Fossilised coral, I think.</i></figcaption>
 </figure>

@@ -24,7 +24,7 @@ We met at 10am near the cave. The plan was to do what Henry Exon told us to do. 
 
 <figure style="text-align: center;">
   <img src="henry_packing_olly_being_a_student.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Henry packing, Olly looking busy</i></figcaption>
 </figure>

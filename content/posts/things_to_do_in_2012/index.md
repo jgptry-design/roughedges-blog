@@ -22,7 +22,7 @@ Last year I planned a Tour de Dales ride over 5 days with Stuart, Dan, Cath and 
 
 <figure style="text-align: center;">
   <img src="things_to_do_in_2012-pb_map.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Pennine Bridleway</i></figcaption>
 </figure>
@@ -33,7 +33,7 @@ I had big plans for this year but for one reason or another they came to nothing
 
 <figure style="text-align: center;">
   <img src="things_to_do_in_2012-163_320x240_ewe_overall.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>EWE</i></figcaption>
 </figure>

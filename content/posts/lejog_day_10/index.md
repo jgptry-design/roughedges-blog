@@ -14,7 +14,7 @@ author: Tompkins Jonathan
 
 <figure style="text-align: center;">
   <img src="leave-ardrossan.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Short ride to ferry terminal</i></figcaption>
 </figure>
@@ -24,14 +24,14 @@ The forecast was for showers and a north westerly wind.  We reluctantly left Agn
 
 <figure style="text-align: center;">
   <img src="arran.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Arran from the ferry</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="cleaning.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Jim at the start of "Operation Clean That Shit"</i></figcaption>
 </figure>
@@ -40,35 +40,35 @@ Arran was gorgeous although we didn't see any otters or seals, or seals fighting
 
 <figure style="text-align: center;">
   <img src="arran-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Arran</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="sunny-warm.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Sunny, warm and still awake.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="loch.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The obligatory "Scottish castle near a loch" picture.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="lochranza.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Lochranza</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="doping.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>LEJOG doping</i></figcaption>
 </figure>
@@ -78,14 +78,14 @@ I felt ok up to this point but I had a nap on the ferry. When we got off I just 
 
 <figure style="text-align: center;">
   <img src="much-needed.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Much needed</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="somewhere.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Somewhere</i></figcaption>
 </figure>
@@ -96,7 +96,7 @@ A quick shower at the hostel and then the largest fish and chips I've ever seen 
 
 <figure style="text-align: center;">
   <img src="oban.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Oban</i></figcaption>
 </figure>
@@ -104,7 +104,7 @@ A quick shower at the hostel and then the largest fish and chips I've ever seen 
 
 <figure style="text-align: center;">
   <img src="chippy.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>This is what all the best athletes eat.</i></figcaption>
 </figure>

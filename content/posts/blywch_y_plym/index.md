@@ -39,7 +39,7 @@ There's a trip report / description on the [York Caving Club Webpage](https://yo
 
 <figure style="text-align: center;">
   <img src="2nd_pitch.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Bottom of the 2nd pitch</i></figcaption>
 </figure>
@@ -47,7 +47,7 @@ There's a trip report / description on the [York Caving Club Webpage](https://yo
 
 <figure style="text-align: center;">
   <img src="false.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>And I thought it was a solid floor.</i></figcaption>
 </figure>
@@ -55,7 +55,7 @@ There's a trip report / description on the [York Caving Club Webpage](https://yo
 
 <figure style="text-align: center;">
   <img src="railway.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -63,7 +63,7 @@ There's a trip report / description on the [York Caving Club Webpage](https://yo
 
 <figure style="text-align: center;">
   <img src="trav.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -71,7 +71,7 @@ There's a trip report / description on the [York Caving Club Webpage](https://yo
 
 <figure style="text-align: center;">
   <img src="bridge-1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>That's a big drop.</i></figcaption>
 </figure>
@@ -79,7 +79,7 @@ There's a trip report / description on the [York Caving Club Webpage](https://yo
 
 <figure style="text-align: center;">
   <img src="bridge-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -88,7 +88,7 @@ There's a trip report / description on the [York Caving Club Webpage](https://yo
 
 <figure style="text-align: center;">
   <img src="canoes.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -96,7 +96,7 @@ There's a trip report / description on the [York Caving Club Webpage](https://yo
 
 <figure style="text-align: center;">
   <img src="adit.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The adit entrance.</i></figcaption>
 </figure>

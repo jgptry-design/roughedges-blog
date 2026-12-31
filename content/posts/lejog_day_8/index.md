@@ -40,27 +40,27 @@ I'd got used to flat riding and tiny hills by this stage and was concerned about
 
 <figure style="text-align: center;">
   <img src="jim-push-empty-bike.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Jim pushing his empty bike up a hill </i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="missing.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Something's missing from Jim's bike</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="16percent.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 <figure style="text-align: center;">
   <img src="mechanical-doping.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A mechanical doping cloud over Jim's head</i></figcaption>
 </figure>
@@ -70,21 +70,21 @@ At the pass, after last minute survival instructions from Helen, we put on all o
 
 <figure style="text-align: center;">
   <img src="top-speed.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>How did they know Jim's top speed?</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="renovation.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Have you ever seen renovation like that?</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="welcome-to-scotland.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Welcome to Scotland</i></figcaption>
 </figure>
@@ -94,21 +94,21 @@ It was easy, fast riding after that, through Gretna Green and onto Dumfries as t
 
 <figure style="text-align: center;">
   <img src="road-mtb.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Jim enjoying mountain biking on his road bike</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="not-the-best-way.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Possibly not the recommended way to Marthrown of Mabie</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="marthrown.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -116,27 +116,27 @@ It was easy, fast riding after that, through Gretna Green and onto Dumfries as t
 
 <figure style="text-align: center;">
   <img src="marthrown-bunkhouse.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Marthrown bunkhouse</i></figcaption>
 </figure>
 <figure style="text-align: center;">
   <img src="marthrown-bunkhouse-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Marthrown bunkhouse</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="radiator.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The obvious place to put a radiator</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="cat.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Local pest control</i></figcaption>
 </figure>

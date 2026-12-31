@@ -17,7 +17,7 @@ Once again we were armed with a permit and looking forward to waving it around. 
 
 <figure style="text-align: center;">
   <img src="massive_peg_in_entrance.jpeg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Now that's a big peg</i></figcaption>
 </figure>
@@ -26,7 +26,7 @@ Gavel Pot has a large, impressive entrance shakehole / shaft. There's a steep pa
 
 <figure style="text-align: center;">
   <img src="warning_in_entrance.jpeg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -44,14 +44,14 @@ I derigged the last two pitches and at the top of the 4th pitch Olly kindly me
 
 <figure style="text-align: center;">
   <img src="glasfurd_s_chamber_-_13.jpeg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Glasfurd's Chamber</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="glasfurd_s_chamber_-_06.jpeg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Glasfurd's Chamber</i></figcaption>
 </figure>
@@ -60,14 +60,14 @@ On the way out we explored up a side passage. A small innocuous looking passage 
 
 <figure style="text-align: center;">
   <img src="p3120104.jpeg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Glasfurd's Chamber</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="p3120240.jpeg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Breathe out</i></figcaption>
 </figure>

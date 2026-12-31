@@ -679,7 +679,7 @@ A superb route. An easy walk-in, a tough steep start and then cable all the way 
 
 <figure style="text-align: center;">
   <img src="20260619_38.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -687,49 +687,49 @@ A superb route. An easy walk-in, a tough steep start and then cable all the way 
 
 <figure style="text-align: center;">
   <img src="20260619_40.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20260619_44.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20260619_44_2_traverse.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20260619_45.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20260619_46.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20260619_47.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20260619_48.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Views from the summit.</i></figcaption>
 </figure>
@@ -737,14 +737,14 @@ A superb route. An easy walk-in, a tough steep start and then cable all the way 
 
 <figure style="text-align: center;">
   <img src="20260619_48_3_summit_view_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20260619_48_4_summit_view_3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>

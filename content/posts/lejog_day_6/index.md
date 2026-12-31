@@ -16,7 +16,7 @@ The best place name from yesterday and probably a clear winner for the whole tri
 
 <figure style="text-align: center;">
   <img src="bridgesyha.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Bridges YHA</i></figcaption>
 </figure>
@@ -35,7 +35,7 @@ I took the opportunity to wash all my cycling kit last night and dry it out in t
 
 <figure style="text-align: center;">
   <img src="hedges.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>bloody hedges!</i></figcaption>
 </figure>
@@ -45,7 +45,7 @@ Another good forecast today with a slight tailwind, only spoilt by the fact that
 
 <figure style="text-align: center;">
   <img src="tilled_field.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Tilled field porn shot, just for Sue.</i></figcaption>
 </figure>
@@ -53,7 +53,7 @@ Another good forecast today with a slight tailwind, only spoilt by the fact that
 
 <figure style="text-align: center;">
   <img src="cafe.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Living the dream, what a beautiful cafe we found.</i></figcaption>
 </figure>
@@ -63,7 +63,7 @@ Riding in Warrington and Wigan was relatively safe, even on the A road, probably
 
 <figure style="text-align: center;">
   <img src="prison.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A view of Wigan from my cell.</i></figcaption>
 </figure>

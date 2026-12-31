@@ -26,14 +26,14 @@ date: 2020-07-09
 
 <figure style="text-align: center;">
   <img src="the_lakes_from_other_side_of_carlisle.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The Lakes are over there somewhere</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="climb_up_from_fellside.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The climb up from Fellside</i></figcaption>
 </figure>
@@ -47,7 +47,7 @@ Lingy Hut was empty. It's quite warm inside, I assume they insulated it. I could
 
 <figure style="text-align: center;">
   <img src="lingy_hut_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>View from Lingy Hut</i></figcaption>
 </figure>

@@ -25,7 +25,7 @@ Great night's sleep. Found a railway waiting shelter further down the line, Lint
 
 <figure style="text-align: center;">
   <img src="lintly_halt_station_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Lintly Halt Station / bothy</i></figcaption>
 </figure>
@@ -33,7 +33,7 @@ Great night's sleep. Found a railway waiting shelter further down the line, Lint
 
 <figure style="text-align: center;">
   <img src="lintly_halt_station.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Lintly Halt Station / bothy</i></figcaption>
 </figure>
@@ -43,21 +43,21 @@ Just before Haltwhistle was the majestic Lambley Viaduct. The map shows the pan 
 
 <figure style="text-align: center;">
   <img src="lambley_viaduct_kick_in_the_teeth.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The final kick in the balls</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="lambley_viaduct_6.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Lambley Viaduct</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="lambley_viaduct_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Lambley Viaduct</i></figcaption>
 </figure>
@@ -71,7 +71,7 @@ Of course it never rained after putting on my waterproofs.
 
 <figure style="text-align: center;">
   <img src="hadrian_s_wall_3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>I'm not sure Trump would be impressed by Hadrian's efforts.</i></figcaption>
 </figure>
@@ -79,7 +79,7 @@ Of course it never rained after putting on my waterproofs.
 
 <figure style="text-align: center;">
   <img src="rain_that_never_made_it.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>That says rain, but it never did</i></figcaption>
 </figure>
@@ -89,7 +89,7 @@ It was good going in Kielder Forest. I was following the Dirty Reiver or the Rei
 
 <figure style="text-align: center;">
   <img src="somewhere_in_kielder.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Somewhere in Kielder Forest</i></figcaption>
 </figure>
@@ -104,14 +104,14 @@ Eventually it turned into a good track and I thought it would be easy riding mos
 
 <figure style="text-align: center;">
   <img src="final_unfriendly_pennine_way_bw_to_spithope.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>That's a bridleway</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="footpath_to_avoid_pennine_way_bw.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>That's a footpath used to avoid the Pennine Bridleway</i></figcaption>
 </figure>
@@ -119,7 +119,7 @@ Eventually it turned into a good track and I thought it would be easy riding mos
 
 <figure style="text-align: center;">
   <img src="bw_to_spithope_bothy.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>That's the bridleway that doesn't want you to visit Spithope bothy</i></figcaption>
 </figure>
@@ -128,7 +128,7 @@ The bothy was open and empty. It was also warm enough outside to have a bath in 
 
 <figure style="text-align: center;">
   <img src="spithope_bothy.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Spithope Bothy</i></figcaption>
 </figure>

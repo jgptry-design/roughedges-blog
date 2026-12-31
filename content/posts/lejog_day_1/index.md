@@ -26,7 +26,7 @@ Tomorrow looks a bit daunting. The profile looks like the blade of a saw with 2.
 
 <figure style="text-align: center;">
   <img src="trusty_stead.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>My sleek, lightweight steed, unlike the pilot.</i></figcaption>
 </figure>
@@ -34,7 +34,7 @@ Tomorrow looks a bit daunting. The profile looks like the blade of a saw with 2.
 
 <figure style="text-align: center;">
   <img src="fishnchips.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -42,7 +42,7 @@ Tomorrow looks a bit daunting. The profile looks like the blade of a saw with 2.
 
 <figure style="text-align: center;">
   <img src="le.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>We're smiling because we made it to Land's End, not because it's a nice place.</i></figcaption>
 </figure>

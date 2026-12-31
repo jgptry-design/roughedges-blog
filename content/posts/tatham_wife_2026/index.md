@@ -29,7 +29,7 @@ I first visited Tatham Wife Hole with Stuart in 2003, I think it was my first Da
 
 <figure style="text-align: center;">
   <img src="top_of_rift.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Top of Rift Pitch</i></figcaption>
 </figure>

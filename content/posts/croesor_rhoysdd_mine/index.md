@@ -99,14 +99,14 @@ There's then a variety of bridges to cross small flooded chambers. These obvious
 
 <figure style="text-align: center;">
   <img src="bridge.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>I'm not sure what I'm pointing at but it's probably something dodgy.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="bridge_remains.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Looking down doesn't always help.</i></figcaption>
 </figure>
@@ -114,7 +114,7 @@ There's then a variety of bridges to cross small flooded chambers. These obvious
 
 <figure style="text-align: center;">
   <img src="half_bridge-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -128,7 +128,7 @@ There's then a variety of bridges to cross small flooded chambers. These obvious
 
 <figure style="text-align: center;">
   <img src="old_railway_bridge.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>There used to be a railway here.</i></figcaption>
 </figure>

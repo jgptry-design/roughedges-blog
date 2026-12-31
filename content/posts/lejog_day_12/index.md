@@ -24,14 +24,14 @@ Getting into Invershin was great, as was a short nap in the afternoon. Another s
 
 <figure style="text-align: center;">
   <img src="loch_ness_to_invershin.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="kyle-sutherland.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Kyle of Sutherland</i></figcaption>
 </figure>

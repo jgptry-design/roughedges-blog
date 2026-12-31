@@ -16,7 +16,7 @@ The best riding of the whole trip so far. We mostly followed the Sustrans 78 rou
 
 <figure style="text-align: center;">
   <img src="near-oban.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Near Oban</i></figcaption>
 </figure>
@@ -24,7 +24,7 @@ The best riding of the whole trip so far. We mostly followed the Sustrans 78 rou
 
 <figure style="text-align: center;">
   <img src="near-oban-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -32,7 +32,7 @@ The best riding of the whole trip so far. We mostly followed the Sustrans 78 rou
 
 <figure style="text-align: center;">
   <img src="somewhere-1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -40,7 +40,7 @@ The best riding of the whole trip so far. We mostly followed the Sustrans 78 rou
 
 <figure style="text-align: center;">
   <img src="somewhere-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -49,7 +49,7 @@ The best riding of the whole trip so far. We mostly followed the Sustrans 78 rou
 
 <figure style="text-align: center;">
   <img src="somewhere-3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -58,7 +58,7 @@ The best riding of the whole trip so far. We mostly followed the Sustrans 78 rou
 
 <figure style="text-align: center;">
   <img src="somewhere-4.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -66,14 +66,14 @@ The best riding of the whole trip so far. We mostly followed the Sustrans 78 rou
 
 <figure style="text-align: center;">
   <img src="somewhere-5.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="caledonian-canal-1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Caledonian Canal</i></figcaption>
 </figure>
@@ -81,21 +81,21 @@ The best riding of the whole trip so far. We mostly followed the Sustrans 78 rou
 
 <figure style="text-align: center;">
   <img src="caledonian-canal-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Caledonian Canal</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="caledonian-canal-3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Caledonian Canal</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="loch-ness.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Loch Ness</i></figcaption>
 </figure>

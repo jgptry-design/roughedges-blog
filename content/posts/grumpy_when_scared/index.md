@@ -28,7 +28,7 @@ So far so good.   
 
 <figure style="text-align: center;">
   <img src="sue_top_of_p3_centipede_raven.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Top of P3, Centipede</i></figcaption>
 </figure>
@@ -42,7 +42,7 @@ I don't remember much about pitch 2 except that the belay did its best to avoid 
 
 <figure style="text-align: center;">
   <img src="raven_crag_03.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -56,7 +56,7 @@ All in all a great two days climbing in fantastic weather and somehow I wasn't s
 
 <figure style="text-align: center;">
   <img src="raven_crag_and_langdale.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Langdale from Raven Crag</i></figcaption>
 </figure>

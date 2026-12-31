@@ -13,7 +13,7 @@ Why have I waited so long to ride here? It's superb. Technical cruising over gri
 
 <figure style="text-align: center;">
   <img src="ilkley_moor.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Ilkley Moor</i></figcaption>
 </figure>
@@ -21,7 +21,7 @@ Why have I waited so long to ride here? It's superb. Technical cruising over gri
 
 <figure style="text-align: center;">
   <img src="ilkley_moor_northern_end_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Northern end</i></figcaption>
 </figure>

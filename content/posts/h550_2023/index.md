@@ -32,7 +32,7 @@ I didn't get to Tyndrum until about 5pm but wanted to get a few hours in over wh
 
 <figure style="text-align: center;">
   <img src="h550_d1_riding_away_from_tyndrum.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Riding away from Tyndrum</i></figcaption>
 </figure>
@@ -40,7 +40,7 @@ I didn't get to Tyndrum until about 5pm but wanted to get a few hours in over wh
 
 <figure style="text-align: center;">
   <img src="h550_d1_useful_gate.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A useful gate.</i></figcaption>
 </figure>
@@ -52,14 +52,14 @@ There were some light showers today and what seemed like a headwind all day! The
 
  <figure style="text-align: center;">
   <img src="h550_d2_glen_ericht_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Glen Ericht</i></figcaption>
 </figure>
 
  <figure style="text-align: center;">
   <img src="h550_d2_glen_ericht_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Glen Ericht</i></figcaption>
 </figure>
@@ -68,7 +68,7 @@ There were some light showers today and what seemed like a headwind all day! The
 
 <figure style="text-align: center;">
   <img src="h550_d2_bridge_near_alder_bothy_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Bridge near Ben Alder bothy</i></figcaption>
 </figure>
@@ -76,7 +76,7 @@ There were some light showers today and what seemed like a headwind all day! The
 
 <figure style="text-align: center;">
   <img src="h550_d2_ben_alder_pass_singletrack.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Ben Alder pass singletrack</i></figcaption>
 </figure>
@@ -84,7 +84,7 @@ There were some light showers today and what seemed like a headwind all day! The
 
 <figure style="text-align: center;">
   <img src="h550_d2_ben_alder_pass_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Ben Alder</i></figcaption>
 </figure>
@@ -92,7 +92,7 @@ There were some light showers today and what seemed like a headwind all day! The
 
 <figure style="text-align: center;">
   <img src="h550_d2_ben_alder.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Ben Alder pass singletrack</i></figcaption>
 </figure>
@@ -113,7 +113,7 @@ I couldn't find anywhere to camp lower down and by now I was on a road in the va
 
  <figure style="text-align: center;">
   <img src="h550_d3_correiyairach_pass_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Correiyairach Pass</i></figcaption>
 </figure>
@@ -121,7 +121,7 @@ I couldn't find anywhere to camp lower down and by now I was on a road in the va
 
  <figure style="text-align: center;">
   <img src="h550_d3_correiyairach_pass_3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Correiyairach Pass</i></figcaption>
 </figure>
@@ -129,7 +129,7 @@ I couldn't find anywhere to camp lower down and by now I was on a road in the va
  
 <figure style="text-align: center;">
   <img src="h550_d3_loch_ma_stac_bothy_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Loch ma Stac bothy</i></figcaption>
 </figure>
@@ -137,7 +137,7 @@ I couldn't find anywhere to camp lower down and by now I was on a road in the va
 
 <figure style="text-align: center;">
   <img src="h550_d3_loch_ma_stac_bothy.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Loch ma Stac bothy</i></figcaption>
 </figure>
@@ -145,7 +145,7 @@ I couldn't find anywhere to camp lower down and by now I was on a road in the va
 
 <figure style="text-align: center;">
   <img src="h550_d3_cnoc_elie_mor_4.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Cnoc Elie Mor</i></figcaption>
 </figure>
@@ -159,7 +159,7 @@ Too much riding yesterday and not enough sleep. My legs felt OK but my very leis
 
  <figure style="text-align: center;">
   <img src="h550_d4_little_garve_bridge.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Little Garve bridge</i></figcaption>
 </figure>
@@ -167,7 +167,7 @@ Too much riding yesterday and not enough sleep. My legs felt OK but my very leis
 
 <figure style="text-align: center;">
   <img src="h550_d4_black_water_valley.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Black Water Valley</i></figcaption>
 </figure>
@@ -175,7 +175,7 @@ Too much riding yesterday and not enough sleep. My legs felt OK but my very leis
 
 <figure style="text-align: center;">
   <img src="h550_d4_loch_vaich.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Loch Vaich</i></figcaption>
 </figure>
@@ -183,7 +183,7 @@ Too much riding yesterday and not enough sleep. My legs felt OK but my very leis
 
 <figure style="text-align: center;">
   <img src="h550_d4_oykel_bridge_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Oykel Bridge</i></figcaption>
 </figure>
@@ -204,7 +204,7 @@ I realised later that this was the infamous northern loop that I'd read a bit ab
 
 <figure style="text-align: center;">
   <img src="h550_d5_bearlach_nam_meirleach.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Bearlach nam Meirleach</i></figcaption>
 </figure>
@@ -212,7 +212,7 @@ I realised later that this was the infamous northern loop that I'd read a bit ab
 
 <figure style="text-align: center;">
   <img src="h550_d5_ben_hope_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Ben Hope</i></figcaption>
 </figure>
@@ -220,7 +220,7 @@ I realised later that this was the infamous northern loop that I'd read a bit ab
  
 <figure style="text-align: center;">
   <img src="h550_d5_gobernuisgach_lodge.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Gobernuisgach Lodge</i></figcaption>
 </figure>
@@ -228,7 +228,7 @@ I realised later that this was the infamous northern loop that I'd read a bit ab
  
 <figure style="text-align: center;">
   <img src="h550_d5_glen_golly.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Glen Golly</i></figcaption>
 </figure>
@@ -236,7 +236,7 @@ I realised later that this was the infamous northern loop that I'd read a bit ab
 
 <figure style="text-align: center;">
   <img src="h550_d5_easan_choinees_in_glen_golly.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Easan Choinees in Glen Golly</i></figcaption>
 </figure>
@@ -244,7 +244,7 @@ I realised later that this was the infamous northern loop that I'd read a bit ab
 
 <figure style="text-align: center;">
   <img src="h550_d5_climb_out_glen_golly.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Climb out of Glen Golly</i></figcaption>
 </figure>
@@ -253,14 +253,14 @@ I realised later that this was the infamous northern loop that I'd read a bit ab
 
 <figure style="text-align: center;">
   <img src="h550_d5_towards_creagan_meal_horn_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Looking towards Creagan Meal Horn</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="h550_d5_loch_dionard_3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Loch Dionard</i></figcaption>
 </figure>
@@ -268,14 +268,14 @@ I realised later that this was the infamous northern loop that I'd read a bit ab
  
 <figure style="text-align: center;">
   <img src="h550_d5_final_ascent_to_cmh_pass_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Final ascent round Creagan Meall Horn</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="h550_d5_arkle.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Arkle</i></figcaption>
 </figure>
@@ -283,7 +283,7 @@ I realised later that this was the infamous northern loop that I'd read a bit ab
 
 <figure style="text-align: center;">
   <img src="h550_d5_camp_near_loch_stack_arkle.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Campsite near Loch Stack and Arkle</i></figcaption>
 </figure>
@@ -294,7 +294,7 @@ I realised later that this was the infamous northern loop that I'd read a bit ab
 
 <figure style="text-align: center;">
   <img src="h550_d6_arkle_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Arkle</i></figcaption>
 </figure>
@@ -313,14 +313,14 @@ I was a bit concerned that I was getting too tired, maybe I needed a YHA stop in
  
 <figure style="text-align: center;">
   <img src="h550_d6_loch_glendhu.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Loch Glendhu</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="h550_d6_quinag_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Quinag in the Assynt</i></figcaption>
 </figure>
@@ -329,7 +329,7 @@ I was a bit concerned that I was getting too tired, maybe I needed a YHA stop in
 
  <figure style="text-align: center;">
   <img src="h550_d6_assynt.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Assynt</i></figcaption>
 </figure>
@@ -338,7 +338,7 @@ I was a bit concerned that I was getting too tired, maybe I needed a YHA stop in
 
 <figure style="text-align: center;">
   <img src="h550_d6_drumbeg_coast_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Drumbeg coast</i></figcaption>
 </figure>
@@ -346,7 +346,7 @@ I was a bit concerned that I was getting too tired, maybe I needed a YHA stop in
 
 <figure style="text-align: center;">
   <img src="h550_d6_clashnessie.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Clashnessie</i></figcaption>
 </figure>
@@ -354,14 +354,14 @@ I was a bit concerned that I was getting too tired, maybe I needed a YHA stop in
  
 <figure style="text-align: center;">
   <img src="h550_d6_suilven_5.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Suilven path before it turns to poo</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="h550_d6_suilven_bothy.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Suilven bothy</i></figcaption>
 </figure>
@@ -380,7 +380,7 @@ A fish from the chippy slightly made up for it, followed by a shower at the camp
 
  <figure style="text-align: center;">
   <img src="h550_d7_suilven_from_the_shit_path.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Suilven from the world's worst path</i></figcaption>
 </figure>
@@ -388,7 +388,7 @@ A fish from the chippy slightly made up for it, followed by a shower at the camp
  
 <figure style="text-align: center;">
   <img src="h550_d7_on_the_way_to_ullapool.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>On the way to Ullapool</i></figcaption>
 </figure>
@@ -396,7 +396,7 @@ A fish from the chippy slightly made up for it, followed by a shower at the camp
 
  <figure style="text-align: center;">
   <img src="h550_d7_20230521_144127.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -418,7 +418,7 @@ This whole day was fantastic. Some great riding coupled with two horrible pushes
 
  <figure style="text-align: center;">
   <img src="h550_d8_coffin_road_auchnumachan.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Coffin Road from Auchnumachan</i></figcaption>
 </figure>
@@ -426,7 +426,7 @@ This whole day was fantastic. Some great riding coupled with two horrible pushes
  
 <figure style="text-align: center;">
   <img src="h550_d7_fisherfield_ahead.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Fisherfield Forest ahead</i></figcaption>
 </figure>
@@ -434,7 +434,7 @@ This whole day was fantastic. Some great riding coupled with two horrible pushes
 
 <figure style="text-align: center;">
   <img src="h550_d8_crossing_dundonnel_forest_towards_sheneval_bothy_3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Crossing Dundonnel Forest towards Sheneval bothy</i></figcaption>
 </figure>
@@ -442,14 +442,14 @@ This whole day was fantastic. Some great riding coupled with two horrible pushes
 
 <figure style="text-align: center;">
   <img src="h550_d8_loch_na_sealga.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Loch na Sealga</i></figcaption>
 </figure>
  
 <figure style="text-align: center;">
   <img src="h550_d8_abhainn_strath_river_crossing.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Abhainn Strath river crossing</i></figcaption>
 </figure>
@@ -457,7 +457,7 @@ This whole day was fantastic. Some great riding coupled with two horrible pushes
 
 <figure style="text-align: center;">
   <img src="h550_d8_sgur_fiona.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Sgur Fiona</i></figcaption>
 </figure>
@@ -465,14 +465,14 @@ This whole day was fantastic. Some great riding coupled with two horrible pushes
 
 <figure style="text-align: center;">
   <img src="h550_d8_descent_to_carnmore.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Descent to Carnmore bothy</i></figcaption>
 </figure>
 
  <figure style="text-align: center;">
   <img src="h550_d8_causeway_between_dubh_loch_fionn_loch.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Causeway between Dubh Loch and Fionn Loch</i></figcaption>
 </figure>
@@ -480,7 +480,7 @@ This whole day was fantastic. Some great riding coupled with two horrible pushes
  
 <figure style="text-align: center;">
   <img src="H550 D8 singletrack to Poolewe.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Singletrack to Poolewe</i></figcaption>
 </figure>
@@ -497,14 +497,14 @@ The Dornie campsite had a fantastic homemade pizza place about a minute away, in
 
  <figure style="text-align: center;">
   <img src="h550_d9_towards_loch_coire_lair_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Towards Loch Coire Lair</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="h550_d9_mini_moab_above_glen_coulin_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Mini Moab above Glen Coulin</i></figcaption>
 </figure>
@@ -513,7 +513,7 @@ The Dornie campsite had a fantastic homemade pizza place about a minute away, in
 
 <figure style="text-align: center;">
   <img src="h550_d9_loch_long.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Loch Long</i></figcaption>
 </figure>
@@ -521,7 +521,7 @@ The Dornie campsite had a fantastic homemade pizza place about a minute away, in
 
 <figure style="text-align: center;">
   <img src="h550_d10_dornie_castle_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Dornie Castle</i></figcaption>
 </figure>
@@ -540,7 +540,7 @@ I'd been storing my waterproof trousers on my rear seat bag under the elastic st
  
 <figure style="text-align: center;">
   <img src="h550_d10_glean_lichd_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Glean Lichd</i></figcaption>
 </figure>
@@ -549,7 +549,7 @@ I'd been storing my waterproof trousers on my rear seat bag under the elastic st
 
  <figure style="text-align: center;">
   <img src="h550_d10_glen_affric.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Glen Affric</i></figcaption>
 </figure>
@@ -563,7 +563,7 @@ It was good riding and Kinlochleven looked a bit like the French Alps in today's
 
 <figure style="text-align: center;">
   <img src="h550_d11_the_great_glen_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The Great Glen</i></figcaption>
 </figure>
@@ -571,14 +571,14 @@ It was good riding and Kinlochleven looked a bit like the French Alps in today's
 
 <figure style="text-align: center;">
   <img src="h550_d11_caledonian_canal.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The Caledonian Canal</i></figcaption>
 </figure>
  
 <figure style="text-align: center;">
   <img src="h550_d11_bridge_near_fort_william_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Bridge near Fort William</i></figcaption>
 </figure>
@@ -586,7 +586,7 @@ It was good riding and Kinlochleven looked a bit like the French Alps in today's
 
   <figure style="text-align: center;">
   <img src="h550_d11_only_rideable_bit_above_kinlochleven_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The rideable bit above Kinlochleven</i></figcaption>
 </figure>
@@ -594,14 +594,14 @@ It was good riding and Kinlochleven looked a bit like the French Alps in today's
  
 <figure style="text-align: center;">
   <img src="h550_d11_general_wade_s_military_road.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>General Wade's military road</i></figcaption>
 </figure>
 
  <figure style="text-align: center;">
   <img src="h550_d11_nearly_there.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Nearly there</i></figcaption>
 </figure>

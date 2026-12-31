@@ -25,21 +25,21 @@ A good night's sleep, I even slept in till 6am. Breezy but mostly dry in the mor
 
 <figure style="text-align: center;">
   <img src="near_crackpot_hall.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Near Crackpot Hall - One of these modes of transport is faster than the other, but not by much.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="old_vehicle_crackpot_hall_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="catrake_force_keld.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Catrake Force near Keld</i></figcaption>
 </figure>
@@ -50,7 +50,7 @@ I was tempted to have some food at Tan Hill but it was still early and I wanted 
 
 <figure style="text-align: center;">
   <img src="potter_side_bw.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Potter Side, spot the bridleway</i></figcaption>
 </figure>
@@ -61,7 +61,7 @@ I changed my mind about the route at Murton. Both climbs, from Murton and Dufton
 
 <figure style="text-align: center;">
   <img src="murton_pike_3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Murton Pike</i></figcaption>
 </figure>
@@ -71,7 +71,7 @@ There are bridleways either side of Maize Beck but it's best to cross to the nor
 
 <figure style="text-align: center;">
   <img src="grain_beck_bridge.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Push your fully loaded bike up that!</i></figcaption>
 </figure>
@@ -79,7 +79,7 @@ There are bridleways either side of Maize Beck but it's best to cross to the nor
 
 <figure style="text-align: center;">
   <img src="cauldron_snout_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Cauldron Snout</i></figcaption>
 </figure>
@@ -94,7 +94,7 @@ My legs ached slightly tonight but I should be ok for a couple more days. No und
 
 <figure style="text-align: center;">
   <img src="scampi_chips_alston.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>

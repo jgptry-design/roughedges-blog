@@ -16,14 +16,14 @@ The Hobbit House glamping pod was great, cool and quiet. Jim was asleep and snor
 
 <figure style="text-align: center;">
   <img src="sunken_track.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A typical dark, sunken track in Devon. Not easy downhill with dark sunglasses on.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="mannequin.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Why is there a mannequin in a phone box?</i></figcaption>
 </figure>
@@ -32,7 +32,7 @@ We actually left early at 7.50 and then did 26km before breakfast at the Café L
 
 <figure style="text-align: center;">
   <img src="food.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>No one else will be interested in these food photos but WE ARE!</i></figcaption>
 </figure>
@@ -40,7 +40,7 @@ We actually left early at 7.50 and then did 26km before breakfast at the Café L
 
 <figure style="text-align: center;">
   <img src="wild_ponies.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Just to prove we went there, a picture of Dartmoor ponies.</i></figcaption>
 </figure>

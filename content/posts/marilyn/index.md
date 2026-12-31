@@ -12,7 +12,7 @@ Another long dry summer and John Martin and I still hadn't done the Easegill thr
 
 <figure style="text-align: center;">
   <img src="henslers-3.jpeg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Henslers</i></figcaption>
 </figure>
@@ -21,15 +21,15 @@ We soon arrived at the Blowhole.
 
 
 <figure style="text-align: center;">
-  <img src="Blowhole-1.jpeg" 
-       alt="ALT TEXT" 
+  <img src="blowhole-1.jpeg" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The Blowhole in the Far Country</i></figcaption>
 </figure>
 Of course John slipped through, with his SRT kit on, like it was easy. He said as much and I told him I didn't believe him. I tried a few times, with and without SRT kit, feet first, head first, on my back and on my stomach. I possibly could have made it if I'd really really tried but a combination of size, lack of flexibility and being a bit scared of it put me off. I was happy when John struggled to get back through.
 
 <figure style="text-align: center;">
-  <img src="Blowhole-2.jpeg" 
+  <img src="blowhole-2.jpeg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A human being to give it some scale</i></figcaption>

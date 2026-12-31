@@ -156,7 +156,7 @@ I read the map correctly and the forecast was also correct, it was long, lumpy a
 We abandoned King Alfred and did a road ride instead. The official route nips round the side of Salisbury but we detoured to have a look at Salisbury Cathedral. 
 
 <figure style="text-align: center;">
-  <img src="Salisbury_cathedral-1.jpg" 
+  <img src="salisbury_cathedral-1.jpg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Salisbury Cathedral</i></figcaption>
@@ -170,7 +170,7 @@ We abandoned King Alfred and did a road ride instead. The official route nips ro
 </figure>
 
 <figure style="text-align: center;">
-  <img src="salisbury_cathedral-3.Jpg" 
+  <img src="salisbury_cathedral-3.jpg" 
        alt="failed to load image" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>

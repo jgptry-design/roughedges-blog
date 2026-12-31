@@ -36,7 +36,7 @@ At Main Junction we met the streamway and headed downstream along South Stream P
 
 <figure style="text-align: center;">
   <img src="henry_in_cherry_tree_hole.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>

@@ -16,7 +16,7 @@ I thought it would be nice to go on a backpacking and wildcamping trip with Bess
 
 <figure style="text-align: center;">
   <img src="camp_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>First night campsite</i></figcaption>
 </figure>

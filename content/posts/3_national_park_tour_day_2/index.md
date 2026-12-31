@@ -29,7 +29,7 @@ An early start was handy because it was really windy and slow going all day. The
 
 <figure style="text-align: center;">
   <img src="climb_out_of_colsterdale.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Climb out of Colsterdale</i></figcaption>
 </figure>
@@ -42,7 +42,7 @@ It was open but no accommodation. The cafe was open but only seating outside and
 
 <figure style="text-align: center;">
   <img src="swale_trail_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Swale Trail</i></figcaption>
 </figure>
@@ -50,7 +50,7 @@ It was open but no accommodation. The cafe was open but only seating outside and
 
 <figure style="text-align: center;">
   <img src="down_swaledale_towards_gunnerside.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Down Swaledale towards Gunnerside</i></figcaption>
 </figure>
@@ -58,7 +58,7 @@ After putting up my tent and getting changed it started to rain and didn't stop.
 
 <figure style="text-align: center;">
   <img src="crackpot_hall_campsite_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Crackpot Hall camp</i></figcaption>
 </figure>
@@ -66,7 +66,7 @@ After putting up my tent and getting changed it started to rain and didn't stop.
 
 <figure style="text-align: center;">
   <img src="swinner_gill.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Swinner Gill</i></figcaption>
 </figure>
@@ -74,7 +74,7 @@ After putting up my tent and getting changed it started to rain and didn't stop.
 
 <figure style="text-align: center;">
   <img src="upper_swaledale_below_cp_hall_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Upper Swaledale below Crackpot Hall</i></figcaption>
 </figure>

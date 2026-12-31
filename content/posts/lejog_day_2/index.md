@@ -24,7 +24,7 @@ Highlights of the day were definitely the two ferry crossings, one at King Harry
 
 <figure style="text-align: center;">
   <img src="king_harrys_crossing.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>King Harry's Crossing</i></figcaption>
 </figure>
@@ -32,7 +32,7 @@ Highlights of the day were definitely the two ferry crossings, one at King Harry
 
 <figure style="text-align: center;">
   <img src="bodinnick_ferry.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Ferry crossing at Bodinnick. Down river is Fowey which looked a great place to retire to.</i></figcaption>
 </figure>
@@ -43,7 +43,7 @@ We're staying in a glamping pod tonight which will be definitely cooler than the
 
 <figure style="text-align: center;">
   <img src="man_mission.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A man on a mission</i></figcaption>
 </figure>
@@ -53,7 +53,7 @@ Jim wanted me to mention that on the drive down I took a wrong turn coming out o
 
 <figure style="text-align: center;">
   <img src="michaels_mount.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>In the background is St Michael's Mount. In the foreground is a man slowly realising that the reason the sat nav won't navigate us out of Penzance is because he's loaded tomorrow's route and not today's.</i></figcaption>
 </figure>

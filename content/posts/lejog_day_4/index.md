@@ -14,7 +14,7 @@ author: Tompkins Jonathan
 
 <figure style="text-align: center;">
   <img src="bridgewater_canal.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The Bridgewater Taunton Canal</i></figcaption>
 </figure>
@@ -24,7 +24,7 @@ The Glenside AirBnB in Taunton was great; clean, roomy, quiet, cool and with all
 
 <figure style="text-align: center;">
   <img src="worth_it.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Jim wondering if it's all worth it</i></figcaption>
 </figure>
@@ -32,14 +32,14 @@ The Glenside AirBnB in Taunton was great; clean, roomy, quiet, cool and with all
 
 <figure style="text-align: center;">
   <img src="jupiter.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Not the real Jupiter. All the planets are placed to scale along this canal. Blame  Arthur C. Clarke who was born around here.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="pillbox.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>There's lots of pill boxes along this canal. Were the Germans really going to march down here? Maybe to get the cider?</i></figcaption>
 </figure>
@@ -48,7 +48,7 @@ The Somerset Levels are, well, level, and even with Jim's mudguard rubbing the w
 
 <figure style="text-align: center;">
   <img src="st_mary_the_virgin_church_at_chedzoy.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Impressively high twee factor. St Mary the Virgin Church at Chedzoy</i></figcaption>
 </figure>
@@ -59,7 +59,7 @@ Up ahead were the Mendips, a mere blip in real terms but a colossal mountain ran
 
 <figure style="text-align: center;">
   <img src="tunnel.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -67,7 +67,7 @@ Up ahead were the Mendips, a mere blip in real terms but a colossal mountain ran
 
 <figure style="text-align: center;">
   <img src="froome.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i> A tunnel and Jim channeling Chris Froome.</i></figcaption>
 </figure>
@@ -75,7 +75,7 @@ Up ahead were the Mendips, a mere blip in real terms but a colossal mountain ran
 
 <figure style="text-align: center;">
   <img src="sculpture.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Is it A: a Churchillian V for victory sign? B: two leaping salmon? C: a giant vagina?</i></figcaption>
 </figure>
@@ -87,7 +87,7 @@ Crossing the River Avon on a cycleway on the M5 bridge was a highlight, as was c
 
 <figure style="text-align: center;">
   <img src="quick_dip.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A quick dip anyone?</i></figcaption>
 </figure>
@@ -95,14 +95,14 @@ Crossing the River Avon on a cycleway on the M5 bridge was a highlight, as was c
 
 <figure style="text-align: center;">
   <img src="m5.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The M5 bridge over the Avon.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="m4.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>M4 over the Bristol Channel</i></figcaption>
 </figure>
@@ -113,7 +113,7 @@ Chepstow looked nice but we didn't have time to loiter so we took the long climb
 
 <figure style="text-align: center;">
   <img src="chepstow.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Chepstow</i></figcaption>
 </figure>

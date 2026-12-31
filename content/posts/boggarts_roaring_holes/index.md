@@ -41,14 +41,14 @@ Thanks to Mick Ellerton for the pictures.
 
 <figure style="text-align: center;">
   <img src="squeeze_before_loose_tooth_pitch-1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Squeeze before Loose Tooth pitch</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="squeeze_before_loose_tooth_pitch-3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -56,7 +56,7 @@ Thanks to Mick Ellerton for the pictures.
 
 <figure style="text-align: center;">
   <img src="boggarts_roaring_holes-pitch.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -65,14 +65,14 @@ Thanks to Mick Ellerton for the pictures.
 
 <figure style="text-align: center;">
   <img src="boggarts_roaring_holes-2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="boggarts_roaring_holes-3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>

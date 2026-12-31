@@ -10,7 +10,7 @@ tags:
 
 <figure style="text-align: center;">
   <img src="20180420_170128.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -18,7 +18,7 @@ tags:
 
 <figure style="text-align: center;">
   <img src="20180420_170119.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -26,7 +26,7 @@ tags:
 
 <figure style="text-align: center;">
   <img src="20180420_170103.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>

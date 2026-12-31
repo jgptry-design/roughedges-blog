@@ -19,7 +19,7 @@ Jonathan Tompkins, Henry Exxon, Olly Rees
 
 <figure style="text-align: center;">
   <img src="entrance_henry_olly.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Bar Pot entrance</i></figcaption>
 </figure>
@@ -28,7 +28,7 @@ It's been wet in the Dales, it feels like it hasn't stopped raining for weeks. O
 
 <figure style="text-align: center;">
   <img src="gaping_gill.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>We didn't go that way</i></figcaption>
 </figure>

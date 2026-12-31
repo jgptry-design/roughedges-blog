@@ -31,7 +31,7 @@ We were at the far point of the cave now and to get back involved retracing our 
 
 <figure style="text-align: center;">
   <img src="wizards-mud.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Wizard's Mud</i></figcaption>
 </figure>
@@ -41,7 +41,7 @@ Back at our kit we briefly thought about climbing back up the second pitch and u
 
 <figure style="text-align: center;">
   <img src="angry_wizard.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Angry Wizard</i></figcaption>
 </figure>

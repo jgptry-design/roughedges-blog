@@ -23,7 +23,7 @@ I think Stuart rode to Nidderdale the next day in an epic round trip on his trus
 
 <figure style="text-align: center;">
   <img src="bike_loaded_up.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Santa Cruz Blur loaded up with a very basic setup</i></figcaption>
 </figure>
@@ -31,7 +31,7 @@ I think Stuart rode to Nidderdale the next day in an epic round trip on his trus
 My rough aim was to ride as far as I comfortably could, bivvy and ride back in a big loop. Earlier in the year, whilst working at Buckden House OEC I'd gone for a run to the southern end of the summit of Buckden Pike and gazed longingly at a trail that disappeared into the distance. I'd never ridden it and immediately that made it more appealing. It helped that in the distance I could see an obvious trail that wasn't on the map which looked like it could be joined to a lost bit of bridleway; it had to be ridden. There was also a bridleway above Bishopdale, from Thoralby over Stake Moss to Cray that I had never done; 11kms without crossing a road and also the ridge between Wharfedale and Littondale. So with the chance to ride four trails that were new to me and bivvy out whilst really sweaty and dirty, I set off full of enthusiasm. Except for the sweaty and dirty bit, I wasn't really keen on that. I was also full of doubt because I wasn't sure how fit I was. Plus I wasn't sure I had enough food and I'd neglected to tell Sue exactly where I was going, making the prospect of having an accident in the middle of the moors a little bit more exciting.
 <figure style="text-align: center;">
   <img src="horse_head_moor_near-birks-tarn-02.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -50,7 +50,7 @@ The White Lion seems to be open all the time, at least it is every time I pass i
 It soon came time to leave and find somewhere to camp and I had a perfect night's sleep behind a wall in a field under my tarp. I have to admit to being a bit worried about slugs crawling over me but there was no trace in the morning. Phew.
 <figure style="text-align: center;">
   <img src="horse_head_moor_near-birks-tarn-04.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Horse Head Moor near Birks Tarn</i></figcaption>
 </figure>
@@ -62,14 +62,14 @@ The ridge ended with a great little downhill into Hawkswick and one final long h
 Initially I wanted to do the ride again but I was so lucky with the good ground conditions and the weather that I think a return trip would just spoil it.
 <figure style="text-align: center;">
   <img src="horse_head_moor_near-birks-tarn-05.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Birks Tarn</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="me_looking_knackered.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Me looking knackered</i></figcaption>
 </figure>

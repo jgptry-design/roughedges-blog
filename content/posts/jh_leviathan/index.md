@@ -31,7 +31,7 @@ The following pictures are from the bottom up.
 
 <figure style="text-align: center;">
   <img src="to_peak.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The way on to Peak Cavern.</i></figcaption>
 </figure>

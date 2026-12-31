@@ -30,28 +30,28 @@ My first hour had been at an average of 5.7kph! Just past Brownhart Law I joine
 
 <figure style="text-align: center;">
   <img src="tough_going_into_scotland.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Start of the Border route</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="welcome_to_scottish_tracks.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Welcome to Scotland</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="worse_for_wear_path_windy_gyle_area.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Slightly worse for wear</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="from_lamb_hill.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>View from Lamb Hill</i></figcaption>
 </figure>
@@ -69,7 +69,7 @@ The riding was much better on Clennel Street. Some superb firm grassy riding and
 
 <figure style="text-align: center;">
   <img src="usway_burn_bridge_near_yarnspath_law.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Usway Burn bridge, near Yarnspath Law</i></figcaption>
 </figure>
@@ -83,14 +83,14 @@ My legs didn't really ache all day in the end, it was just that initial effort 
 
 <figure style="text-align: center;">
   <img src="blakehope_nick_campsite_1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Ingenious use of pegs not pictured</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="blakehope_nick_campsite_3.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -98,7 +98,7 @@ My legs didn't really ache all day in the end, it was just that initial effort 
 
 <figure style="text-align: center;">
   <img src="blakehope_nick_thing.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Blakehope Nick thing</i></figcaption>
 </figure>

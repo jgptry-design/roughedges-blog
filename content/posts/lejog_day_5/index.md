@@ -14,14 +14,14 @@ author: Tompkins Jonathan
 
 <figure style="text-align: center;">
   <img src="wyeyha.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Wye YHA</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="wyeyha_church.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>It even has its own church</i></figcaption>
 </figure>
@@ -41,7 +41,7 @@ The area north of Chepstow around the Wye valley is stunning. Further north, aro
 
 <figure style="text-align: center;">
   <img src="hedge.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The best hedge, IN THE WORLD!</i></figcaption>
 </figure>
@@ -50,7 +50,7 @@ Somebody, I won't say who but let's call him J, made a navigation error (with a 
 
 <figure style="text-align: center;">
   <img src="timber.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>There's lots of timbered houses round here, Weobley is famous for them.</i></figcaption>
 </figure>
@@ -61,7 +61,7 @@ My legs ache today although it doesn't massively impede progress. Tomorrow is a 
 
 <figure style="text-align: center;">
   <img src="bridgesyha.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Bridges YHA</i></figcaption>
 </figure>

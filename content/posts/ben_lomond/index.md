@@ -108,7 +108,7 @@ Best descent in the UK I've ever done.
 
 <figure style="text-align: center;">
   <img src="ben_lomond_summit.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Ben Lomond Summit</i></figcaption>
 </figure>

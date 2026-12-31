@@ -12,7 +12,7 @@ As with [gloves](http://jonathantompkins.blogspot.com/2011/11/why-velcro-is-rubb
 
 <figure style="text-align: center;">
   <img src="1-This_is_how_it_should_look.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>This is how it should look.</i></figcaption>
 </figure>
@@ -20,7 +20,7 @@ As with [gloves](http://jonathantompkins.blogspot.com/2011/11/why-velcro-is-rubb
 
 <figure style="text-align: center;">
   <img src="2-Then_the_velcro_comes_undone.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Then the velcro comes off</i></figcaption>
 </figure>
@@ -28,7 +28,7 @@ As with [gloves](http://jonathantompkins.blogspot.com/2011/11/why-velcro-is-rubb
 
 <figure style="text-align: center;">
   <img src="3-Then_the_front_comes_off.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Then the front comes off.</i></figcaption>
 </figure>
@@ -36,7 +36,7 @@ As with [gloves](http://jonathantompkins.blogspot.com/2011/11/why-velcro-is-rubb
 
 <figure style="text-align: center;">
   <img src="3-5_front comes off.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -44,7 +44,7 @@ As with [gloves](http://jonathantompkins.blogspot.com/2011/11/why-velcro-is-rubb
 
 <figure style="text-align: center;">
   <img src="4-And_then_its_useless.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>And then it's useless.</i></figcaption>
 </figure>
@@ -52,7 +52,7 @@ So I'm going to sew a strap to the velcro that will go over the top of the shoe 
 
 <figure style="text-align: center;">
   <img src="The_solution-strap_over_the_top.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The solution: 1 - a strap over the top.</i></figcaption>
 </figure>

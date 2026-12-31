@@ -14,7 +14,7 @@ tags:
 
 <figure style="text-align: center;">
   <img src="shelter_molly.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Molly isn't impressed</i></figcaption>
 </figure>
@@ -22,7 +22,7 @@ tags:
 
 <figure style="text-align: center;">
   <img src="shelter1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -32,7 +32,7 @@ tags:
 
 <figure style="text-align: center;">
   <img src="shelter2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The finished article. It's surprisingly roomy inside, very comfortable for two.</i></figcaption>
 </figure>
@@ -40,7 +40,7 @@ tags:
 
 <figure style="text-align: center;">
   <img src="shelter_storm.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Can be made very weather proof.</i></figcaption>
 </figure>

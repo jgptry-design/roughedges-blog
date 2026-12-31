@@ -19,7 +19,7 @@ The total would be about 400km over about 7 days with about 7000m of ascent.
 
 <figure style="text-align: center;">
   <img src="camino_del_sol_map.png" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The route</i></figcaption>
 </figure>
@@ -34,14 +34,14 @@ A nice easy 40km start to access the Caminos del Sol from near Alicante airport.
 
 <figure style="text-align: center;">
   <img src="20251111_145126.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20251111_170244.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>EV08</i></figcaption>
 </figure>
@@ -49,14 +49,14 @@ A nice easy 40km start to access the Caminos del Sol from near Alicante airport.
 
 <figure style="text-align: center;">
   <img src="20251111_173408.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20251111_180029.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>First night camp, sound of running water and loads of evening cyclists not pictured</i></figcaption>
 </figure>
@@ -68,7 +68,7 @@ I'm not exactly in a hurry but I would like to do more than 55km, which is the m
 
 <figure style="text-align: center;">
   <img src="20251112_074414.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Perfect start to the day</i></figcaption>
 </figure>
@@ -76,7 +76,7 @@ I'm not exactly in a hurry but I would like to do more than 55km, which is the m
 
 <figure style="text-align: center;">
   <img src="20251112_081709.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>EV08</i></figcaption>
 </figure>
@@ -84,35 +84,35 @@ I'm not exactly in a hurry but I would like to do more than 55km, which is the m
 
 <figure style="text-align: center;">
   <img src="20251112_082807.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>EV08</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20251112_120112.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20251112_120513.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20251112_124931.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20251112_125621.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Lunch at the baker's</i></figcaption>
 </figure>
@@ -120,7 +120,7 @@ I'm not exactly in a hurry but I would like to do more than 55km, which is the m
 
 <figure style="text-align: center;">
   <img src="20251112_134436.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -128,14 +128,14 @@ I'm not exactly in a hurry but I would like to do more than 55km, which is the m
 
 <figure style="text-align: center;">
   <img src="20251112_160845.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A bit of tough uphill</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20251112_164522.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A bit of tough downhill</i></figcaption>
 </figure>
@@ -152,7 +152,7 @@ Had to book another hotel because wild camping wasn't going to happen in this va
 
 <figure style="text-align: center;">
   <img src="20251113_094109.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A bit more tough uphill</i></figcaption>
 </figure>
@@ -160,7 +160,7 @@ Had to book another hotel because wild camping wasn't going to happen in this va
 
 <figure style="text-align: center;">
   <img src="20251113_110211.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>On the way to Relleu</i></figcaption>
 </figure>
@@ -168,7 +168,7 @@ Had to book another hotel because wild camping wasn't going to happen in this va
 
 <figure style="text-align: center;">
   <img src="20251113_110615.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Relleu</i></figcaption>
 </figure>
@@ -176,7 +176,7 @@ Had to book another hotel because wild camping wasn't going to happen in this va
 
 <figure style="text-align: center;">
   <img src="20251113_120853.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Good riding between Relleu and Sella</i></figcaption>
 </figure>
@@ -184,7 +184,7 @@ Had to book another hotel because wild camping wasn't going to happen in this va
 
 <figure style="text-align: center;">
   <img src="20251113_122532.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -192,7 +192,7 @@ Had to book another hotel because wild camping wasn't going to happen in this va
 
 <figure style="text-align: center;">
   <img src="20251113_150358.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -200,7 +200,7 @@ Had to book another hotel because wild camping wasn't going to happen in this va
 
 <figure style="text-align: center;">
   <img src="20251113_151708.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The last part of the brutal climb out of Sella, up to the Pas Del Comptador</i></figcaption>
 </figure>
@@ -208,7 +208,7 @@ Had to book another hotel because wild camping wasn't going to happen in this va
 
 <figure style="text-align: center;">
   <img src="20251113_152849.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -216,7 +216,7 @@ Had to book another hotel because wild camping wasn't going to happen in this va
 
 <figure style="text-align: center;">
   <img src="20251113_152908.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Leaving the Pas Del Comptador</i></figcaption>
 </figure>
@@ -224,7 +224,7 @@ Had to book another hotel because wild camping wasn't going to happen in this va
 
 <figure style="text-align: center;">
   <img src="20251113_153630.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -244,7 +244,7 @@ There was lots of road of varying quality today, often road uphill and off-road 
 
 <figure style="text-align: center;">
   <img src="20251114_113126.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The top of the first climb of the day, after I'd taken ages fixing my brakes</i></figcaption>
 </figure>
@@ -252,7 +252,7 @@ There was lots of road of varying quality today, often road uphill and off-road 
 
 <figure style="text-align: center;">
   <img src="20251114_135516.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -260,7 +260,7 @@ There was lots of road of varying quality today, often road uphill and off-road 
 
 <figure style="text-align: center;">
   <img src="20251114_140552.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>A Spanish ploughed field, as nice to ride on as it looks.</i></figcaption>
 </figure>
@@ -268,7 +268,7 @@ There was lots of road of varying quality today, often road uphill and off-road 
 
 <figure style="text-align: center;">
   <img src="20251114_152812.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -276,21 +276,21 @@ There was lots of road of varying quality today, often road uphill and off-road 
 
 <figure style="text-align: center;">
   <img src="20251114_154553.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>hmm, not a well maintained trail.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20251114_174445.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>I will admit that that doesn't look like a great campsite but it was just what I needed.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20251114_182246.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The view out to the coast from near the campsite</i></figcaption>
 </figure>
@@ -301,7 +301,7 @@ There was lots of road of varying quality today, often road uphill and off-road 
 
 <figure style="text-align: center;">
   <img src="20251115_073838.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Same view out to the coast as last night.</i></figcaption>
 </figure>
@@ -315,7 +315,7 @@ After the next village there's a tough climb up a concrete road followed by a we
 
 <figure style="text-align: center;">
   <img src="20251115_114428.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Now this was an interesting crossing for a fully loaded bike.</i></figcaption>
 </figure>
@@ -323,7 +323,7 @@ After the next village there's a tough climb up a concrete road followed by a we
 
 <figure style="text-align: center;">
   <img src="20251115_114451.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Not quite as dodgy as it looks.</i></figcaption>
 </figure>
@@ -331,7 +331,7 @@ After the next village there's a tough climb up a concrete road followed by a we
 
 <figure style="text-align: center;">
   <img src="20251115_114455.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -339,7 +339,7 @@ After the next village there's a tough climb up a concrete road followed by a we
 
 <figure style="text-align: center;">
   <img src="20251115_115428.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -347,7 +347,7 @@ After the next village there's a tough climb up a concrete road followed by a we
 
 <figure style="text-align: center;">
   <img src="20251115_115605.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Gorgeous valley along a great trail</i></figcaption>
 </figure>
@@ -355,7 +355,7 @@ After the next village there's a tough climb up a concrete road followed by a we
 
 <figure style="text-align: center;">
   <img src="20251115_120327.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Easy riding at the start, got chunky towards the end.</i></figcaption>
 </figure>
@@ -363,7 +363,7 @@ After the next village there's a tough climb up a concrete road followed by a we
 
 <figure style="text-align: center;">
   <img src="20251115_120935.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -371,7 +371,7 @@ After the next village there's a tough climb up a concrete road followed by a we
 
 <figure style="text-align: center;">
   <img src="20251115_121349.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -379,7 +379,7 @@ After the next village there's a tough climb up a concrete road followed by a we
 
 <figure style="text-align: center;">
   <img src="20251115_121452.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -387,7 +387,7 @@ After the next village there's a tough climb up a concrete road followed by a we
 
 <figure style="text-align: center;">
   <img src="20251115_120941.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>History of the Alcoi - Gandia railway and the English Harbor Company Limited. </i></figcaption>
 </figure>
@@ -395,14 +395,14 @@ After the next village there's a tough climb up a concrete road followed by a we
 
 <figure style="text-align: center;">
   <img src="20251115_173849.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Now that I look at it, it doesn't look like a good campsite, but it was.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20251115_161528.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>View from the campsite.</i></figcaption>
 </figure>
@@ -422,7 +422,7 @@ I'd spied a potential wildcamp on the map but it turned out to be too busy. Luck
 
 <figure style="text-align: center;">
   <img src="20251116_103642.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Alfafara</i></figcaption>
 </figure>
@@ -430,7 +430,7 @@ I'd spied a potential wildcamp on the map but it turned out to be too busy. Luck
 
 <figure style="text-align: center;">
   <img src="20251116_104732.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -438,7 +438,7 @@ I'd spied a potential wildcamp on the map but it turned out to be too busy. Luck
 
 <figure style="text-align: center;">
   <img src="20251116_111941.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Alfafara</i></figcaption>
 </figure>
@@ -446,14 +446,14 @@ I'd spied a potential wildcamp on the map but it turned out to be too busy. Luck
 
 <figure style="text-align: center;">
   <img src="20251116_114701.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>I really should have renamed the image files as I took them, then I'd know where they were.</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="20251116_120252.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Somewhere very nice.</i></figcaption>
 </figure>
@@ -461,7 +461,7 @@ I'd spied a potential wildcamp on the map but it turned out to be too busy. Luck
 
 <figure style="text-align: center;">
   <img src="20251116_142944.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -469,7 +469,7 @@ I'd spied a potential wildcamp on the map but it turned out to be too busy. Luck
 
 <figure style="text-align: center;">
   <img src="20251116_143151.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -477,7 +477,7 @@ I'd spied a potential wildcamp on the map but it turned out to be too busy. Luck
 
 <figure style="text-align: center;">
   <img src="20251116_143902.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -494,7 +494,7 @@ At the top of the last pass above Alicante, I sat for ages looking at the view a
 
 <figure style="text-align: center;">
   <img src="20251117_095717.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -502,7 +502,7 @@ At the top of the last pass above Alicante, I sat for ages looking at the view a
 
 <figure style="text-align: center;">
   <img src="20251117_100557.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Unexpectedly good singletrack not very well photographed.</i></figcaption>
 </figure>
@@ -510,7 +510,7 @@ At the top of the last pass above Alicante, I sat for ages looking at the view a
 
 <figure style="text-align: center;">
   <img src="20251117_103730.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Medieval castles on a hill, they're bloody everywhere.</i></figcaption>
 </figure>
@@ -518,7 +518,7 @@ At the top of the last pass above Alicante, I sat for ages looking at the view a
 
 <figure style="text-align: center;">
   <img src="20251117_113232.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The last big hill. It's concreted because it's bloody steep and would wash away otherwise.</i></figcaption>
 </figure>
@@ -526,7 +526,7 @@ At the top of the last pass above Alicante, I sat for ages looking at the view a
 
 <figure style="text-align: center;">
   <img src="20251117_115628.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -534,7 +534,7 @@ At the top of the last pass above Alicante, I sat for ages looking at the view a
 
 <figure style="text-align: center;">
   <img src="20251117_124916.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Now that is a big bird.</i></figcaption>
 </figure>

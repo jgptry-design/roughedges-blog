@@ -16,6 +16,7 @@ Usage: python tools/obsidian_to_hugo.py [content_dir]
 import re
 import sys
 from pathlib import Path
+from urllib.parse import unquote
 
 WIKILINK_RE = re.compile(r"\[\[([^\]]+)\]\]")
 
@@ -124,11 +125,67 @@ def process_file(path, changed):
         changed.append((path, "tags/wikilinks"))
 
 
+FRONTMATTER_RE = re.compile(r"\A---[ \t]*\n(.*?)\n---[ \t]*(?:\n|\Z)", re.S)
+# Code and HTML comments may show these things on purpose, so they are not checked.
+CODE_RE = re.compile(r"```.*?```|~~~.*?~~~|`[^`\n]*`|<!--.*?-->", re.S)
+SOURCE_RE = re.compile(
+    r"""<(?:img|video|source)\b[^>]*?\bsrc\s*=\s*["']([^"']*)["']"""
+    r"""|!\[[^\]]*\]\(\s*<?([^)>]+?)>?(?:\s+"[^"]*")?\)"""
+)
+
+
+def exists_exactly(folder, name):
+    """True if the file is there with exactly these capitals."""
+    here = folder
+    for part in name.split("/"):
+        if part in ("", "."):
+            continue
+        if part == "..":
+            here = here.parent
+            continue
+        if not here.is_dir() or part not in {p.name for p in here.iterdir()}:
+            return False
+        here = here / part
+    return here.is_file()
+
+
+def check_posts(content):
+    """Return the mistakes in content/posts that would show up on the blog."""
+    problems = []
+    for md in sorted((content / "posts").rglob("*.md")):
+        text = md.read_text(encoding="utf-8-sig")
+        name = md.relative_to(content).as_posix()
+        frontmatter = FRONTMATTER_RE.match(text)
+        if frontmatter and re.search(r"^draft:[ \t]*true\b", frontmatter[1], re.M | re.I):
+            problems.append(f"{name}: draft is still true")
+        body = CODE_RE.sub("", text[frontmatter.end() if frontmatter else 0:])
+        if "![[" in body:
+            problems.append(f"{name}: has a ![[...]] embed")
+        if "![LOCAL COPY]" in body:
+            problems.append(f"{name}: has a LOCAL COPY video line")
+        for match in SOURCE_RE.finditer(body):
+            source = (match[1] if match[1] is not None else match[2]).strip()
+            if source.startswith(("http:", "https:", "data:", "/", "{{")):
+                continue
+            path = unquote(source.split("?")[0].split("#")[0])
+            if not path or not exists_exactly(md.parent, path):
+                problems.append(f"{name}: missing image or video: {source or '(empty)'}")
+    return problems
+
+
 def main():
     content = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / "content"
     if not content.is_dir():
         print(f"content dir not found: {content}")
         return 1
+    # Check before converting, which would hide ![[...]] embeds.
+    problems = check_posts(content)
+    if problems:
+        print(f"BUILD STOPPED: {len(problems)} problem(s) in posts. The live blog has not changed.")
+        for problem in problems:
+            print(f"  {problem}")
+        return 1
+    print("post check: OK")
     changed = []
     for md in sorted(content.rglob("*.md")):
         try:

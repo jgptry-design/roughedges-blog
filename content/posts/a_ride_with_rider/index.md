@@ -15,7 +15,7 @@ description: A fantastic mountain bike ride in West Yorkshire with Stuart Rider
 
 <figure style="text-align: center;">
   <img src="stuart_on_a_tiny_arched_bridge05.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>The sandbagger himself, Stuart Rider</i></figcaption>
 </figure>
@@ -34,7 +34,7 @@ Now I was worried.
 
 <figure style="text-align: center;">
   <img src="me_in_bronte_country.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Bronte country</i></figcaption>
 </figure>
@@ -45,7 +45,7 @@ The ride turned out to be superb, one of the most enjoyable I've done this year.
 
 <figure style="text-align: center;">
   <img src="berated_by_an_angry_walker.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Berated_by_an_angry_walker</i></figcaption>
 </figure>
@@ -54,14 +54,14 @@ We started in Haworth and rode through Bronte country over flag stones from old 
 Luckily the only militant walker we met was the one in the picture, who berated me and firmly wagged his finger.
 <figure style="text-align: center;">
   <img src="not_knackered_yet_2.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Not knackered yet</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="me_in_hebden_cafe.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>where's my food?</i></figcaption>
 </figure>
@@ -73,7 +73,7 @@ Rant over.
 
 <figure style="text-align: center;">
   <img src="strange_hedge.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Strange Hedge</i></figcaption>
 </figure>
@@ -86,7 +86,7 @@ We were now heading to [Stoodley Pike](http://en.wikipedia.org/wiki/Stoodley_Pi
 
 <figure style="text-align: center;">
   <img src="view_from_stoodley_pike04.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>View from Stoodley Pike</i></figcaption>
 </figure>
@@ -95,14 +95,14 @@ A quick stop at Stoodley Pike for photos and a snack and more saddle fettling fr
 
 <figure style="text-align: center;">
   <img src="fixing_my_brakes04.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="splashing_about_in_a_drainage_gulley03.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>
@@ -111,7 +111,7 @@ I was starting to get tired but luckily the spring in my front disc brake decide
 
 <figure style="text-align: center;">
   <img src="stoodley_pike_ive_just_ridden_from_there.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>I've just ridden from Stoodley Pike, the phallic dot on the horizon.</i></figcaption>
 </figure>

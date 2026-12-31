@@ -18,7 +18,7 @@ It was a chilly but sunny start and the views over Galloway were beautiful but i
 
 <figure style="text-align: center;">
   <img src="near-mabie.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Near Mabie</i></figcaption>
 </figure>
@@ -26,7 +26,7 @@ It was a chilly but sunny start and the views over Galloway were beautiful but i
 
 <figure style="text-align: center;">
   <img src="closed-cafe.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Somewhere between a place with no cafe and a place with a closed cafe.</i></figcaption>
 </figure>
@@ -34,7 +34,7 @@ It was a chilly but sunny start and the views over Galloway were beautiful but i
 
 <figure style="text-align: center;">
   <img src="jim-bike.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Jim, on a bike, outside.</i></figcaption>
 </figure>
@@ -44,7 +44,7 @@ The AirBnB in Ardrossan is fantastic. It's a massive red sandstone Victorian hou
 
 <figure style="text-align: center;">
   <img src="ardrossan.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Atmospheric Ardrossan</i></figcaption>
 </figure>
@@ -52,7 +52,7 @@ The AirBnB in Ardrossan is fantastic. It's a massive red sandstone Victorian hou
 
 <figure style="text-align: center;">
   <img src="accomm.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Our accommodation</i></figcaption>
 </figure>
@@ -60,7 +60,7 @@ The AirBnB in Ardrossan is fantastic. It's a massive red sandstone Victorian hou
 
 <figure style="text-align: center;">
   <img src="dont-ask.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Don't ask</i></figcaption>
 </figure>

@@ -22,7 +22,7 @@ This was said after he soundly beat me on an icy downhill.
 
 <figure style="text-align: center;">
   <img src="rider_hammer.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i></i></figcaption>
 </figure>

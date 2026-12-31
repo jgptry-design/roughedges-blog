@@ -26,7 +26,7 @@ A [Cotic Soul](http://www.cotic.co.uk/product/soul) or [BeFe](http://www.cotic.c
 
 <figure style="text-align: center;">
   <img src="project_new_bike-soul1.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Cotic Soul</i></figcaption>
 </figure>

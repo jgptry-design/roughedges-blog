@@ -31,14 +31,14 @@ There are some excellent [Robbie Shone](https://www.flickr.com/photos/robbieshon
 
 <figure style="text-align: center;">
   <img src="titan_upper_robbie_shone.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Titan</i></figcaption>
 </figure>
 
 <figure style="text-align: center;">
   <img src="titan_lower_half_robbie_shone.jpg" 
-       alt="ALT TEXT" 
+       alt="" 
        style="max-width: 100%; height: auto;">
   <figcaption><i>Lower part of Titan</i></figcaption>
 </figure>
