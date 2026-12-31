@@ -15,3 +15,6 @@ resources/
 .hugo_build.lock
 .obsidian/workspace.json
 .obsidian/workspaces.json
+
+# --- Local video copies (the blog uses YouTube) ---
+*.[mM][pP]4
