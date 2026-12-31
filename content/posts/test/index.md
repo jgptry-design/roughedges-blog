@@ -8,7 +8,7 @@ tags:
 title: There's a reason why Mosedale isn't in many mountain bike guidebooks
 description: An "appreciation" of Mosedale in the eastern Lake District
 draft: false
-date: 2016-10-09
+date: 2026-12-31
 author: Tompkins Jonathan
 published:
 ready_to_publish: true
