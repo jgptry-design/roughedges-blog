@@ -40,9 +40,9 @@ I'd been with Sue a few times and never really liked the place. It was always ra
 
 ![Ellenabeich Bay](20260101_ellenabeich_bay.jpg "Ellenabeich Bay")
 
-![Ellenabeich](20260102_Ellenabeich-1.jpg "Ellenabeich")
+![Ellenabeich](20260102_ellenabeich-1.jpg "Ellenabeich")
 
-![Ellenabeich](20260102_Ellenabeich-2.jpg "Ellenabeich")
+![Ellenabeich](20260102_ellenabeich-2.jpg "Ellenabeich")
 
 ![](20260102_sunset.jpg "")
 
