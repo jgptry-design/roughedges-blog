@@ -2,6 +2,7 @@
 tags:
   - "#what/blog"
   - "#topic/cycling/mtb"
+  - "#where/England/Yorkshire_Dales"
 title: Just a bit too far.
 description: A mountain bike ride in three Yorkshire Dales Three Peaks and Dentdale area.
 draft: false
@@ -11,7 +12,7 @@ author: Tompkins Jonathan
 ready_to_publish: true
 ---
 
-﻿Understandably, [Stuart](https://www.instagram.com/paceline_cycles_mechanic/?utm_source=ig_web_button_share_sheet) wants the Piglet back. Being a reasonable sort of chap I agreed, although I'll be nabbing the 16" frame when he's not looking. I've really enjoyed riding it, even if it is an 18" and a bit too big for me. It's made a lot of difference to my riding and technical bits and downhills are a lot more fun. It just seems to have more flickability. I think I'm a convert and will be looking at getting a Ragley Blue Pig X as soon as the cash is available.
+﻿Understandably, [Stuart](https://www.instagram.com/paceline_cycles_mechanic/?utm_source=ig_web_button_share_sheet) wants the Piglet back. Being a reasonable sort of chap I agreed, although I'll be nabbing the 16" frame when he's not looking. I've really enjoyed riding it, even if it is an 18" and a bit too big for me. It's made a lot of difference to my riding and technical bits and downhills are a lot more fun. It just seems to have more flickability. I think I'm a convert and will be looking at getting a Ragley Blue Pig X as soon as the cash is available.
 
 ![Ragley Piglet](20120304_1758_ragley_piglet.jpg "Ragley Piglet")
 
@@ -31,19 +32,12 @@ I set off from Clapham in cold, crisp conditions with perfect blue skies, almost
 
 There's a short section of bridleway between Clapham and Ingleton that I'd never ridden before so I decided to try it today. It started of as an enticing section of singletrack with no tyre tracks on it. I felt like I'd found a new track that no one else used and I soon found out why. A grassy, cow churned field showed why the locals didn't bother with it. Back on the road and I soon landed in Ingleton where the call of a Fellsman pie from [Pearsons](http://www.facebook.com/pages/PEARSONS-OF-INGLETON-LTD/299188331955) was too strong. Unfortunately they didn't have any today so their championship winning pork pie would have to do instead. Pies are, of course, the perfect food for mountain biking. If you fall off and land on your bag or fall in a stream, your standard Pearsons pie will survive far better than a sarnie. I even have a theory that they are far more flame retardant but being set alight isn't a standard hazard when mountain biking.
 
-{{< carousel images="{20120305_1124_bw_on_twisleton_scar_end-1.jpg,20120305_1128_bw_on_twisleton_scar_end-2.jpg,20120305_1133_ewes_top_twisleton-2.jpg}" aspectRatio="4-3" interval="4000" captions="{20120305_1124_bw_on_twisleton_scar_end-1.jpg:Twisleton Scar End,20120305_1133_ewes_top_twisleton-2.jpg:Ewes Top}" >}}
-
-{{< gallery >}}
-  <img src="20120305_1124_bw_on_twisleton_scar_end-1.jpg" class="grid-w33" />
-  <img src="20120305_1128_bw_on_twisleton_scar_end-2.jpg" class="grid-w33" />
-  <img src="20120305_1133_ewes_top_twisleton-2.jpg" class="grid-w33" />
-  {{< /gallery >}}
-
 {{< gallery >}}
   {{< figure src="20120305_1124_bw_on_twisleton_scar_end-1.jpg" caption="Twisleton Scar End" figureClass="grid-w33" >}}
   {{< figure src="20120305_1128_bw_on_twisleton_scar_end-2.jpg" caption="Twisleton Scar End" figureClass="grid-w33" >}}
   {{< figure src="20120305_1133_ewes_top_twisleton-2.jpg" caption="Ewes Top" figureClass="grid-w33" >}}
 {{< /gallery >}}
+
 
 By now it was quite warm so after removing a few layers I set off for the first steep climb of the day. Oddies Lane is the back road out of Ingleton up Chapel le Dale and is fairly steep. Luckily it's tarmac and leads to the first off-road climb of the ride up Twisleton Scar End. It's not too steep to start with and the grassy, compacted soil could be ridden out of the saddle if it wasn't for those pesky High Rollers. The limestone base soon starts to poke through and then it gets steep, too steep for my legs. When it levels off it's an interesting ride with techie bits over limestone pavement. Once up on the plateau, from here to Ribblehead which is up valley is actually downhill by 75 metres. Doesn't feel like it though. It's starts weaving through grass covered limestone lumps, then enters the exposed pavement but unfortunately reverts to a grass path. Slow going today due to the saturated ground. It would be easy to get lost here in mist but today it was perfect and the views of Whernside up ahead and Ingleborough to the right, with their light dustings of snow, were fantastic. 
 
