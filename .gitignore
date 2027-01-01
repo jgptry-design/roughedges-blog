@@ -18,3 +18,8 @@ resources/
 
 # --- Local video copies (the blog uses YouTube) ---
 *.[mM][pP]4
+
+# Obsidian files must never be published
+.obsidian/
+.trash/
+*.base
