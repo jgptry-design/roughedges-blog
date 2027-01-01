@@ -59,6 +59,13 @@ article .max-w-prose {
     border-radius: 0.5rem;
 }
 
+/* Let the gallery shortcode control its own image sizes (three across) */
+.prose .gallery img.grid-w33 {
+    width: calc(33% - 5px);
+    max-width: none;
+    max-height: none;
+}
+
 /* Centre image captions */
 .prose figure figcaption {
     text-align: center;
