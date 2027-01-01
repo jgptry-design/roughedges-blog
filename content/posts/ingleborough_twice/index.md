@@ -39,7 +39,7 @@ At Sulber Nick we joined the Pennine bridleway and headed towards Selside and th
 It's the south, in case you've forgotten.
 
 
-![Cam End High road](20111122_1419_cam_end_from_b6255-2.jpg "Cam End High road)
+![Cam End High road](20111122_1419_cam_end_from_b6255-2.jpg "Cam End High road")
 
 Just above the Hill Inn we turned onto the only other bridleway that climbs up Ingleborough although it does stop after 1km. Most of the trail is hardpack or flagstones and perfectly capable of taking mountain bike traffic. Not on a busy weekend as it's quite narrow in places but perfect midweek. Up to now we had met two people on the trails and would only meet another three. Looking west we could see that the cloud was lifting and the front was passing through. There were clear skies over the coast and I figured we would have a great view from the summit. We were both enthused by the thought of actually seeing something. There is no finer sight from the summit of Ingleborough than gazing out to the west, looking over the Lancastrian hills to the sea and wondering what it would be like if Heysham nuclear power station blew up at that precise moment. Nice to know it's so close. 
 
