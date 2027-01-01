@@ -37,6 +37,19 @@
     object-fit: contain;
 }
 
+/* ...but not inside carousels, where the theme positions the images itself */
+:is(main, section) article div[data-twe-carousel-item] img.not-prose.absolute.object-cover {
+    position: absolute;
+    inset: auto;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    object-fit: cover;
+}
+
 /* --- Full-Width Prose Container --- */
 .prose .max-w-prose,
 article .max-w-prose {
@@ -59,10 +72,21 @@ article .max-w-prose {
     border-radius: 0.5rem;
 }
 
-/* Let the gallery shortcode control its own image sizes (three across) */
+/* Let the gallery shortcode control its own layout (three across).
+   Neutralise the prose image rules so Packery sizes things correctly. */
 .prose .gallery img.grid-w33 {
     width: calc(33% - 5px);
     max-width: none;
+    max-height: none;
+}
+
+.prose .gallery figure {
+    margin: 0 !important;
+}
+
+.prose .gallery figure img {
+    max-width: 100% !important;
+    margin: 0 !important;
     max-height: none;
 }
 
