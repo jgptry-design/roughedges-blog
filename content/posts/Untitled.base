@@ -1,0 +1,10 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - '!file.folder.contains("index.md")'
+    order:
+      - file.name
+      - file.folder
+      - ready_to_publish
