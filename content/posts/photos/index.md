@@ -1,7 +1,7 @@
 ---
 title: Photos that I like or haven't posted elsewhere
 description: Just some photos I've taken that I like
-draft: true
+draft: false
 date: 2027-01-01
 created: 2027-01-01
 updated: 2027-01-01
@@ -9,7 +9,7 @@ author: Tompkins Jonathan
 tags:
   - "#what/blog"
 published: 2027-01-01
-ready_to_publish: false
+ready_to_publish: true
 ---
 {{< gallery >}}
   <img src="20101225_gordale_frozen.JPG" class="grid-w33" />
