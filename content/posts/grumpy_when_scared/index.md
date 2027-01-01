@@ -1,6 +1,6 @@
 ---
 tags:
-- "#topic/climbing"
+- "#topic/climbing/rock-climbing"
 - "#where/England/Lake_District"
 - "#where/England"
 title: Grumpy when scared.

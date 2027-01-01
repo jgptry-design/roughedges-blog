@@ -5,7 +5,7 @@ draft: false
 date: 2026-03-25
 author: Tompkins Jonathan
 tags:
-- "#topic/climbing"
+- "#topic/climbing/rock-climbing"
 - "#topic/rescue_practice"
 - "#where/Wales"
 - "#where/Wales/North_Wales"

@@ -6,7 +6,7 @@ date: 2026-06-15
 author: Tompkins Jonathan
 tags:
 - "#where/Italy"
-- "#topic/viaferrata"
+- "#topic/climbing/viaferrata"
 ---
 
 ---

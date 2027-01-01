@@ -10,8 +10,8 @@
 {{- end -}}
 
 {{- /* Tag -> bucket mapping. Unlisted tags fall into "Other". Keep tag names lowercase here. */ -}}
-{{- $places := slice "england" "yorkshire-dales" "lake-district" "north-pennines" "peak-district" "lancashire" "northumberland" "nidderdale" "scotland" "cairngorms" "orkneys" "grampians" "wales" "north-wales" "south-wales" "spain" "costa-blanca" "france" "italy" "denmark" "ireland" "norway" "sweden" "morocco" "north-downs" "south-downs" -}}
-{{- $activities := slice "bikepacking" "mtb" "road-cycling" "cycling" "gravel-riding" "caving" "climbing" "winter-climbing" "viaferrata" "mines" "backpacking" "wildcamping" "rescue-practice" "underground" "cic" -}}
+{{- $places := slice "england" "yorkshire-dales" "lake-district" "north-pennines" "peak-district" "lancashire" "northumberland" "nidderdale" "scotland" "cairngorms" "orkneys" "grampians" "wales" "north-wales" "south-wales" "spain" "costa-blanca" "france" "italy" "denmark" "ireland" "norway" "sweden" "morocco" "north-downs" "south-downs" "argyll-bute" "skye" "canary-islands" "africa" "belgium" "portugal" "derbyshire" "durham" "norfolk" "north-york-moors" -}}
+{{- $activities := slice "bikepacking" "mtb" "road-cycling" "cycling" "gravel-riding" "caving" "climbing" "winter-climbing" "viaferrata" "mines" "backpacking" "wildcamping" "rescue-practice" "underground" "cic" "rock-climbing" "walking" -}}
 
 <div id="tag-explorer"
      data-places="{{ delimit $places "," }}"

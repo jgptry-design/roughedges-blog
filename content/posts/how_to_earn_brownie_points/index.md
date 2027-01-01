@@ -5,7 +5,7 @@ draft: false
 tags:
 - "#where/England"
 - "#where/England/Lake_District"
-- "#topic/climbing"
+- "#topic/climbing/rock-climbing"
 - "#topic/motivation"
 description: A reluctant climbing trip to the Lake District
 ---

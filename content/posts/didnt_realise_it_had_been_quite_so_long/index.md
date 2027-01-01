@@ -1,6 +1,6 @@
 ---
 tags:
-- "#topic/climbing"
+- "#topic/climbing/rock-climbing"
 - "#where/England/Lancashire"
 - "#where/England"
 title: Didn't realise it had been quite so long....
