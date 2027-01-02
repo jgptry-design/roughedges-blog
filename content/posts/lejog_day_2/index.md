@@ -1,8 +1,9 @@
 ---
 tags:
-- "#topic/cycling/road_cycling"
-- "#topic/cycling/bikepacking"
-- "#where/England"
+- cycling
+- road-cycling
+- bikepacking
+- England
 title: LEJOG, day 2
 description: Land's End to John O'Groats day 2 Penzance to Wheal Tor, Liskeard.
 draft: false

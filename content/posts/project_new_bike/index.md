@@ -4,9 +4,9 @@ draft: false
 date: 2011-11-07
 description: it's time for a new mountain bike
 tags:
-- "#topic/cycling"
-- "#topic/kit"
-- "#topic/cycling/mtb"
+- cycling
+- kit
+- mtb
 ---
 
 ---

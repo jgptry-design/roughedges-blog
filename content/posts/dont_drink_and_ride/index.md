@@ -1,8 +1,9 @@
 ---
 tags:
-- "#topic/cycling/mtb"
-- "#where/England/Yorkshire_Dales"
-- "#where/England"
+- cycling
+- mtb
+- England
+- Yorkshire-Dales
 title: Don't drink and ride
 description: Drinking and mountain biking don't mix
 draft: false

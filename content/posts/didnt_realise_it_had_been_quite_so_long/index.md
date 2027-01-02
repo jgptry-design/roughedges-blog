@@ -1,8 +1,9 @@
 ---
 tags:
-- "#topic/climbing/rock-climbing"
-- "#where/England/Lancashire"
-- "#where/England"
+- climbing
+- rock-climbing
+- England
+- Lancashire
 title: Didn't realise it had been quite so long....
 description: A climbing trip to Lancashire of all places!
 draft: false

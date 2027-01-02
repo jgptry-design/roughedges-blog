@@ -3,8 +3,9 @@ title: Another day, another change to the bike
 date: 2012-11-21
 author: Tompkins Jonathan
 tags:
-- "#topic/cycling/mtb"
-- "#topic/kit"
+- cycling
+- mtb
+- kit
 draft: false
 description: More bike part decisions
 ---

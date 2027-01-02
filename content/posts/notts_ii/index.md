@@ -1,8 +1,9 @@
 ---
 tags:
-- "#topic/underground/caving"
-- "#where/England/Yorkshire_Dales"
-- "#where/England"
+- underground
+- caving
+- England
+- Yorkshire-Dales
 title: Notts II
 description: A caving trip down the beautiful Notts II
 draft: false

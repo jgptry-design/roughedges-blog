@@ -3,12 +3,13 @@ title: Double C2C, day 1
 date: 2019-09-02
 author: Tompkins Jonathan
 tags:
-- "#where/England"
-- "#topic/cycling/bikepacking"
-- "#topic/cycling/road_cycling"
-- "#where/England/Lancashire"
-- "#where/England/Yorkshire_Dales"
-- "#where/England/Lake_District"
+- England
+- cycling
+- bikepacking
+- road-cycling
+- Lancashire
+- Yorkshire-Dales
+- Lake-District
 topic:
   - road cycling
   - bikepacking

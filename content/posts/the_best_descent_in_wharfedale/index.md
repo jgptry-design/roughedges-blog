@@ -3,10 +3,10 @@ title: The best descent in Wharfedale
 date: 2011-10-31
 draft: false
 tags:
-- "#where/England"
-- "#where/England/Yorkshire_Dales"
-- "#topic/cycling"
-- "#topic/cycling/mtb"
+- England
+- Yorkshire-Dales
+- cycling
+- mtb
 description: A ride with Stuart Rider to find the best descent on a mountain bike in Wharfedale, Yorkshire Dales
 ---
 

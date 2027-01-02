@@ -4,8 +4,9 @@ date: 2011-12-06
 author: Tompkins Jonathan
 draft: false
 tags:
-- "#topic/cycling/mtb"
-- "#topic/cycling/bikepacking"
+- cycling
+- mtb
+- bikepacking
 description: Goals for 2012
 ---
 Years ago I did the mountain bike Coast to Coast solo from St Bees to Scarborough, stopping in B&Bs and youth hostels along the way. I vaguely remember the Lakes bit being superb but hard and the eastern bit being a little bit boring.

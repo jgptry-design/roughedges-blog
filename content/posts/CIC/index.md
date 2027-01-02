@@ -3,9 +3,11 @@ title: CIC
 date: 2018-11-05
 author: Tompkins Jonathan
 tags:
-- "#topic/underground/caving"
-- "#topic/work/CIC"
-- "#topic/dont-bother-reading-this"
+- underground
+- caving
+- work
+- CIC
+- dont-bother-reading-this
 description: Don't bother reading this
 draft: false
 ---

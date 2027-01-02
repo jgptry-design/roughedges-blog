@@ -1,9 +1,10 @@
 ---
 tags:
-- "#where/Scotland"
-- "#topic/cycling/mtb"
-- "#topic/wildcamping"
-- "#topic/cycling/bikepacking"
+- Scotland
+- cycling
+- mtb
+- wildcamping
+- bikepacking
 title: Deeside Trail & Cairngorms Outer Loop, day 3
 description: A mountain bike bikepacking trip on a self made Deeside Cairngorms Outer loop route
 draft: false

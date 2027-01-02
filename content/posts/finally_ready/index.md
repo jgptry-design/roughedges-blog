@@ -5,8 +5,9 @@ draft: false
 date: 2012-03-27
 author: Tompkins Jonathan
 tags:
-- "#topic/cycling/mtb"
-- "#topic/kit"
+- cycling
+- mtb
+- kit
 ---
 <figure style="text-align: center;">
   <img src="blue_pig_x_04.jpg" 

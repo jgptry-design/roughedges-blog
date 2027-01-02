@@ -1,8 +1,9 @@
 ---
 tags:
-- "#topic/cycling/road_cycling"
-- "#topic/cycling/bikepacking"
-- "#where/England"
+- cycling
+- road-cycling
+- bikepacking
+- England
 title: LEJOG, day 6
 description: Land's End to John O'Groats day 6, Bridges, Shropshire to Wigan
 draft: false

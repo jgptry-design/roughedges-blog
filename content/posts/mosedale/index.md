@@ -1,10 +1,11 @@
 ---
 tags:
-  - "#what/blog"
-  - "#topic/cycling/mtb"
-  - "#where/England/Lake_District"
-  - "#topic/wildcamping"
-  - "#topic/cycling/bikepacking"
+  - cycling
+  - mtb
+  - England
+  - Lake-District
+  - wildcamping
+  - bikepacking
 title: There's a reason why Mosedale isn't in many mountain bike guidebooks
 description: An "appreciation" of Mosedale in the eastern Lake District
 draft: false

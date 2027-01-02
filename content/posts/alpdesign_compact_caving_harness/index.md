@@ -3,8 +3,9 @@ title: AlpDesign Compact caving harness
 date: 2012-12-07
 author: Tompkins Jonathan
 tags:
-- "#topic/underground/caving"
-- "#topic/kit"
+- underground
+- caving
+- kit
 draft: false
 description: Caving harness choices
 ---

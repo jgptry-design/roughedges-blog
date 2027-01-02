@@ -4,11 +4,11 @@ draft: false
 date: 2011-11-11
 description: A last minute bikepacking trip in Wharfedale and Bishopdale in the Yorkshire Dales
 tags:
-- "#where/England"
-- "#where/England/Yorkshire_Dales"
-- "#topic/cycling/bikepacking"
-- "#topic/cycling"
-- "#topic/cycling/mtb"
+- England
+- Yorkshire-Dales
+- cycling
+- bikepacking
+- mtb
 ---
 
 In late August [Stuart](http://yorkshirebiking.com/) and I decided to go on a two day bikepacking trip from Malhamdale to Nidderdale where we would bivvy overnight. The next day we would watch a downhill race and then ride back.

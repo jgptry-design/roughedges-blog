@@ -6,9 +6,10 @@ date: 2026-02-28
 lastmod:
 author: Tompkins Jonathan
 tags:
-- "#where/Scotland"
-- "#where/Scotland/Cairngorms"
-- "#topic/climbing/winter_climbing"
+- Scotland
+- Cairngorms
+- climbing
+- winter-climbing
 ---
 Hmm, winter climbing in Scotland. It's great, rubbish and scary. Great because it's such an adventure, rubbish because the conditions are so fickle and scary because there's generally less protection, or it needs digging out to start with, or the rock you put a sling around is only frozen in rather than physically attached to the rest of the hillside.
 

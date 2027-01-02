@@ -5,9 +5,10 @@ draft: false
 date: 2026-02-11
 author: Tompkins Jonathan
 tags:
-- "#where/England/Yorkshire_Dales"
-- "#where/England"
-- "#topic/underground/caving"
+- England
+- Yorkshire-Dales
+- underground
+- caving
 ---
 Jonathan Tompkins & John Martin
 

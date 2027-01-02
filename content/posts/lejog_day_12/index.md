@@ -1,8 +1,9 @@
 ---
 tags:
-- "#where/Scotland"
-- "#topic/cycling/bikepacking"
-- "#topic/cycling/road_cycling"
+- Scotland
+- cycling
+- bikepacking
+- road-cycling
 title: LEJOG, day 12
 description: Land's End to John O'Groats day 12 Loch Ness to Invershin
 draft: false

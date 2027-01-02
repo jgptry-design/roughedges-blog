@@ -5,9 +5,10 @@ draft: false
 date: 2026-12-04
 author: Tompkins Jonathan
 tags:
-- "#topic/underground/caving"
-- "#where/England/Yorkshire_Dales"
-- "#where/England"
+- underground
+- caving
+- England
+- Yorkshire-Dales
 ---
 Our original plan, John Martin and I, was to do high Hull Pot, Hunt Pot and Shrapnel Pot on Pen-y-Ghent  https://cncc.org.uk/cave/high-hull-pot .  We did Hunt Pot, ran away from Shrapnel Pot as it's very well named and avoided High Hull Pot because there was a lot of water going down it and the diversion stream passage looked very insubstantial.
 

@@ -1,8 +1,9 @@
 ---
 tags:
-- "#topic/underground/caving"
-- "#where/England/Yorkshire_Dales"
-- "#where/England"
+- underground
+- caving
+- England
+- Yorkshire-Dales
 description: A "follow your nose" caving trip down Gavel Pot on the Yorkshire Dales
 draft: false
 date: 2013-03-14

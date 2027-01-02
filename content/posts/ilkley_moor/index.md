@@ -1,8 +1,9 @@
 ---
 tags:
-- "#topic/cycling/mtb"
-- "#where/England/Yorkshire_Dales"
-- "#where/England"
+- cycling
+- mtb
+- England
+- Yorkshire-Dales
 title: Ilkley Moor
 description: Mountain biking on Ilkley Moor
 draft: false

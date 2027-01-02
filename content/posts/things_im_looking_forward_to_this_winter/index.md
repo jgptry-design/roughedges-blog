@@ -6,8 +6,7 @@ date: 2010-01-17
 published:
 author: Tompkins Jonathan
 tags:
-  - "#what/blog"
-  - "#who/Molly"
+  - Molly
 ready_to_publish: true
 ---
 

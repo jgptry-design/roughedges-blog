@@ -4,13 +4,14 @@ aliases:
   - /posts/3_national_park_tour_day_1_4th_july_airton_to_leighton_hall/
 description: Bikepacking round the Yorkshire Dales, North Pennines and the Lake District
 tags:
-- "#topic/cycling/bikepacking"
-- "#topic/cycling/mtb"
-- "#topic/wildcamping"
-- "#where/England/Yorkshire_Dales"
-- "#where/England/Lake_District"
-- "#where/England/North_Pennines"
-- "#where/England"
+- cycling
+- bikepacking
+- mtb
+- wildcamping
+- England
+- Yorkshire-Dales
+- Lake-District
+- North-Pennines
 draft: false
 date: 2020-07-04
 author: Tompkins Jonathan

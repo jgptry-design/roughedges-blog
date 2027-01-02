@@ -5,9 +5,10 @@ draft: false
 date: 2025-09-30
 author: Tompkins Jonathan
 tags:
-- "#topic/underground/caving"
-- "#where/England/Peak_District"
-- "#where/England"
+- underground
+- caving
+- England
+- Peak-District
 ---
 This was the second time I'd been here and my memories were of less than ideal bolts, lots of dodgy deads and a general feeling of "can we go now".
 

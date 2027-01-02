@@ -3,10 +3,11 @@ title: How to earn brownie points - lesson one.
 date: 2011-10-28
 draft: false
 tags:
-- "#where/England"
-- "#where/England/Lake_District"
-- "#topic/climbing/rock-climbing"
-- "#topic/motivation"
+- England
+- Lake-District
+- climbing
+- rock-climbing
+- motivation
 description: A reluctant climbing trip to the Lake District
 ---
 

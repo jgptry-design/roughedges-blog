@@ -5,8 +5,10 @@ draft: false
 date: 2026-08-16
 author: Tompkins Jonathan
 tags:
-- "#topic/underground/caving"
-- "#where/England/Yorkshire_Dales"
+- underground
+- caving
+- England
+- Yorkshire-Dales
 ---
 Another long dry summer and John Martin and I still hadn't done the Easegill through trip. We each had the same day free during the August Gaping Gill winch meet, organised by the [Craven Pothole Club](https://www.cravenpotholeclub.org). We didn't really plan anything in advance and ended up going down Marilyn (I'd forgotten how snug it was in places), romping around Henslers (I'd also forgotten how big this was) and then went to look at the Far Country. 
 

@@ -5,8 +5,9 @@ draft: false
 date: 2012-07-01
 author: Tompkins Jonathan
 tags:
-- "#topic/kit"
-- "#topic/cycling/mtb"
+- kit
+- cycling
+- mtb
 ---
 ﻿I'd fitted some new parts before my Pennine Bridleway ride and as 290km seems a reasonable test period, I thought I'd write them up.
 

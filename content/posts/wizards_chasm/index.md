@@ -4,9 +4,10 @@ date: 2012-10-25
 author: Tompkins Jonathan
 draft: false
 tags:
-- "#topic/underground/caving"
-- "#where/England/Yorkshire_Dales"
-- "#where/England"
+- underground
+- caving
+- England
+- Yorkshire-Dales
 description: Wizard's Chasm, an obscure and novel cave in the Yorkshire Dales
 ---
 **Jonathan Tompkins, Henry Exxon**

@@ -5,9 +5,10 @@ draft: false
 date: 2012-01-19
 author: Tompkins Jonathan
 tags:
-- "#topic/underground/caving"
-- "#where/England/Yorkshire_Dales"
-- "#where/England"
+- underground
+- caving
+- England
+- Yorkshire-Dales
 ---
 **Grade III    Depth 67m  Length 61m**
 

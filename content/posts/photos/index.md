@@ -6,8 +6,7 @@ date: 2027-01-01
 created: 2027-01-01
 updated: 2027-01-01
 author: Tompkins Jonathan
-tags:
-  - "#what/blog"
+tags: []
 published: 2027-01-01
 ready_to_publish: true
 ---

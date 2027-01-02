@@ -1,8 +1,9 @@
 ---
 tags:
-- "#topic/underground/caving"
-- "#where/England/Yorkshire_Dales"
-- "#where/England"
+- underground
+- caving
+- England
+- Yorkshire-Dales
 title: Small Mammal Pot
 description: A caving trip down Small Mammal Pot near Gaping Gill
 draft: false

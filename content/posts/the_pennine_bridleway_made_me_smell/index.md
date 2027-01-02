@@ -1,11 +1,12 @@
 ---
 tags:
-- "#topic/cycling/bikepacking"
-- "#topic/cycling/mtb"
-- "#topic/wildcamping"
-- "#where/England/Yorkshire_Dales"
-- "#where/England/Peak_District"
-- "#where/England"
+- cycling
+- bikepacking
+- mtb
+- wildcamping
+- England
+- Yorkshire-Dales
+- Peak-District
 title: The Pennine Bridleway.
 description: Bikepacking the Pennine Bridleway from north to south.
 draft: false

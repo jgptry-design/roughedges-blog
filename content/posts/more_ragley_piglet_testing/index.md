@@ -1,9 +1,10 @@
 ---
 tags:
-- "#topic/cycling/mtb"
-- "#topic/kit"
-- "#where/England/Lake_District"
-- "#where/England"
+- cycling
+- mtb
+- kit
+- England
+- Lake-District
 title: More Ragley Piglet testing
 description: The still continuing saga of choosing a new bike
 draft: false

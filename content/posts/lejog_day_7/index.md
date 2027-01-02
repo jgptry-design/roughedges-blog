@@ -1,8 +1,9 @@
 ---
 tags:
-- "#topic/cycling/road_cycling"
-- "#topic/cycling/bikepacking"
-- "#where/England"
+- cycling
+- road-cycling
+- bikepacking
+- England
 title: LEJOG, day 7
 description: Land's End to John O'Groats day 7, Wigan to Windermere
 draft: false

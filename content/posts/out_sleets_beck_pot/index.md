@@ -3,9 +3,10 @@ title: Out Sleets Beck Pot
 date: 2011-10-30
 draft: false
 tags:
-- "#where/England"
-- "#where/England/Yorkshire_Dales"
-- "#topic/underground/caving"
+- England
+- Yorkshire-Dales
+- underground
+- caving
 description: A caving trip down Out Sleets Beck Pot in the Yorkshire Dales
 ---
 

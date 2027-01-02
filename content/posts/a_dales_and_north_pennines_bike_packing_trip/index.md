@@ -3,12 +3,13 @@ title: A Dales and North Pennines bikepacking trip
 date: 2021-05-19
 author: Tompkins Jonathan
 tags:
-- "#where/England/Yorkshire_Dales"
-- "#where/England/North_Pennines"
-- "#topic/cycling/mtb"
-- "#topic/cycling/bikepacking"
-- "#topic/wildcamping"
-- "#where/England"
+- England
+- Yorkshire-Dales
+- North-Pennines
+- cycling
+- mtb
+- bikepacking
+- wildcamping
 draft: false
 description: A bikepacking trip through the Yorkshire Dales and North Pennines
 ---

@@ -1,8 +1,9 @@
 ---
 tags:
-- "#topic/underground/caving"
-- "#where/England/Yorkshire_Dales"
-- "#where/England"
+- underground
+- caving
+- England
+- Yorkshire-Dales
 title: Wade's Entrance, Sand Cavern and Stream Passage
 description: A great way into Gaping Gill via Wade's Entrance
 draft: false

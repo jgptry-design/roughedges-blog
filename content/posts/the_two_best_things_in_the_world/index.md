@@ -4,8 +4,8 @@ featureimagecaption: Molly
 date: 2011-11-19
 draft: false
 tags:
-- "#who/Molly"
-- "#topic/motivation"
+- Molly
+- motivation
 description: A dog and a frisbee
 ---
 
@@ -33,7 +33,7 @@ description: A dog and a frisbee
 </figure>
 
 
-# <center>** Equals**</center>
+# <center>**Equals**</center>
 
 
 <figure style="text-align: center;">

@@ -1,8 +1,9 @@
 ---
 tags:
-- "#topic/cycling/road_cycling"
-- "#topic/cycling/bikepacking"
-- "#where/England"
+- cycling
+- road-cycling
+- bikepacking
+- England
 title: LEJOG, day 4
 description: Land's End to John O'Groats day 4, Taunton to Ross-on-Wye YHA
 draft: false

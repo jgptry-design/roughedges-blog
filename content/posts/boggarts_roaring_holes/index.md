@@ -4,9 +4,10 @@ date: 2020-12-23
 author: Tompkins Jonathan
 draft: false
 tags:
-- "#topic/underground/caving"
-- "#where/England/Yorkshire_Dales"
-- "#where/England"
+- underground
+- caving
+- England
+- Yorkshire-Dales
 description: A tough caving trip down Boggarts Roaring Holes in the Yorkshire Dales.
 ---
 **John Martin and Mick Ellerton**

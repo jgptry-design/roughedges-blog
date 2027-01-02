@@ -4,9 +4,10 @@ date: 2018-11-05
 author: Tompkins Jonathan
 draft: false
 tags:
-- "#topic/underground/caving"
-- "#where/England/Yorkshire_Dales"
-- "#where/England"
+- underground
+- caving
+- England
+- Yorkshire-Dales
 description: A return to caving after too long away.
 ---
 

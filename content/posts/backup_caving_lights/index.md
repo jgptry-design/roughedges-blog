@@ -3,8 +3,9 @@ title: Backup caving lights
 date: 2012-11-27
 author: Tompkins Jonathan
 tags:
-- "#topic/kit"
-- "#topic/underground/caving"
+- kit
+- underground
+- caving
 draft: false
 description: The tedious, over complicated process of choosing a backup light for caving
 ---

@@ -1,8 +1,9 @@
 ---
 tags:
-  - "#what/blog"
-  - "#topic/cycling/mtb"
-  - "#where/England/Yorkshire_Dales"
+  - cycling
+  - mtb
+  - England
+  - Yorkshire-Dales
 title: Just a bit too far.
 description: A mountain bike ride in three Yorkshire Dales Three Peaks and Dentdale area.
 draft: false

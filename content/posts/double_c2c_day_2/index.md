@@ -3,11 +3,12 @@ title: Double C2C, day 2
 date: 2019-09-02
 author: Tompkins Jonathan
 tags:
-- "#where/England"
-- "#topic/cycling/bikepacking"
-- "#topic/cycling/road_cycling"
-- "#where/England/Lake_District"
-- "#where/England/Yorkshire_Dales"
+- England
+- cycling
+- bikepacking
+- road-cycling
+- Lake-District
+- Yorkshire-Dales
 description: A bikepacking road trip on 2 Coast to Coast routes across Lancashire, Yorkshire and Cumbria.
 draft: false
 ---

@@ -4,10 +4,10 @@ draft: false
 date: 2011-11-04
 description: mountain biking with my local mtb club
 tags:
-- "#where/England"
-- "#where/England/Yorkshire_Dales"
-- "#topic/cycling"
-- "#topic/cycling/mtb"
+- England
+- Yorkshire-Dales
+- cycling
+- mtb
 ---
 
 ---

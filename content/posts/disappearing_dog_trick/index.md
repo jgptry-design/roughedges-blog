@@ -5,8 +5,8 @@ draft: false
 date: 2013-03-21
 author: Tompkins Jonathan
 tags:
-- "#who/Molly"
-- "#where/England"
+- Molly
+- England
 ---
 
 <div style="text-align: center; margin: 2rem 0;">

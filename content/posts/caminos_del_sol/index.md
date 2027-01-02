@@ -5,11 +5,12 @@ date: 2025-11-11
 author: Tompkins Jonathan
 draft: false
 tags:
-- "#where/Spain"
-- "#where/Spain/Costa_Blanca"
-- "#topic/cycling/bikepacking"
-- "#topic/cycling/mtb"
-- "#topic/wildcamping"
+- Spain
+- Costa-Blanca
+- cycling
+- bikepacking
+- mtb
+- wildcamping
 ---
 Sue and I had a walking holiday based round Calpe and then I had a bikepacking trip on the Camino del Sol in November 2025.
 

@@ -6,10 +6,10 @@ date: 2026-01-05
 published: 2026-12-31
 author: Tompkins Jonathan
 tags:
-  - "#when/late-writeup"
-  - "#what/blog"
-  - "#topic/walking"
-  - "#where/Scotland/Argyll-Bute"
+  - late-writeup
+  - walking
+  - Scotland
+  - Argyll-Bute
 ready_to_publish: true
 ---
 

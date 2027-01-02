@@ -1,8 +1,9 @@
 ---
 tags:
-  - "#what/blog"
-  - "#topic/cycling/mtb"
-  - "#where/England/Yorkshire_Dales"
+  - cycling
+  - mtb
+  - England
+  - Yorkshire-Dales
 title: Ingleborough. Twice
 description: A cheeky ride
 draft: false

@@ -1,7 +1,8 @@
 ---
 tags:
-- "#topic/kit"
-- "#topic/cycling/mtb"
+- kit
+- cycling
+- mtb
 title: Project new bike - the Ragley Piglet test.
 description: The continuing saga of choosing a new bike
 draft: false

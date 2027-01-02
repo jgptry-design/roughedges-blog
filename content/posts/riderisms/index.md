@@ -4,7 +4,7 @@ draft: false
 date: 2012-03-25
 description: An avid cyclist's little sayings
 tags:
-- "#topic/motivation"
+- motivation
 ---
 
 ---

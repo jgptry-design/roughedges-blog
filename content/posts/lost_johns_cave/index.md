@@ -4,9 +4,10 @@ draft: false
 date: 2011-11-18
 description: A trip down the very popular Lost John's Cave in the Yorkshire Dales
 tags:
-- "#where/England"
-- "#where/England/Yorkshire_Dales"
-- "#topic/underground/caving"
+- England
+- Yorkshire-Dales
+- underground
+- caving
 ---
 
 ---

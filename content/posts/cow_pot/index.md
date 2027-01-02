@@ -3,9 +3,10 @@ title: Cow Pot
 date: 2013-02-27
 author: Tompkins Jonathan
 tags:
-- "#topic/underground/caving"
-- "#where/England"
-- "#where/England/Yorkshire_Dales"
+- underground
+- caving
+- England
+- Yorkshire-Dales
 draft: false
 description: A caving trip down the impressive Cow Pot on the Yorkshire Dales
 ---

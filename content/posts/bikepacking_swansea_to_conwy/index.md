@@ -3,12 +3,13 @@ title: Bikepacking Swansea to Conwy
 date: 2016-10-10
 author: Tompkins Jonathan
 tags:
-- "#where/Wales"
-- "#topic/cycling/mtb"
-- "#topic/cycling/bikepacking"
-- "#topic/wildcamping"
-- "#where/Wales/North_Wales"
-- "#where/Wales/South_Wales"
+- Wales
+- cycling
+- mtb
+- bikepacking
+- wildcamping
+- North-Wales
+- South-Wales
 draft: false
 description: A self planned bikepacking trip through Wales, south to north
 ---
