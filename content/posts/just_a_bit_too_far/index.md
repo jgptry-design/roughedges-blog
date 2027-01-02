@@ -1,9 +1,8 @@
 ---
 tags:
-  - cycling
-  - mtb
-  - England
-  - Yorkshire-Dales
+  - "#what/blog"
+  - "#topic/cycling/mtb"
+  - "#where/England/Yorkshire_Dales"
 title: Just a bit too far.
 description: A mountain bike ride in three Yorkshire Dales Three Peaks and Dentdale area.
 draft: false
@@ -13,7 +12,11 @@ author: Tompkins Jonathan
 ready_to_publish: true
 ---
 
-﻿Understandably, [Stuart](https://www.instagram.com/paceline_cycles_mechanic/?utm_source=ig_web_button_share_sheet) wants the Piglet back. Being a reasonable sort of chap I agreed, although I'll be nabbing the 16" frame when he's not looking. I've really enjoyed riding it, even if it is an 18" and a bit too big for me. It's made a lot of difference to my riding and technical bits and downhills are a lot more fun. It just seems to have more flickability. I think I'm a convert and will be looking at getting a Ragley Blue Pig X as soon as the cash is available.
+﻿
+![A Piglet in front of Ingleborough](120305_1053_piglet_ingleborough.jpg "A Piglet in front of Ingleborough")
+
+﻿
+﻿Understandably, [Stuart](https://www.instagram.com/paceline_cycles_mechanic/?utm_source=ig_web_button_share_sheet) wants the Piglet back. Being a reasonable sort of chap I agreed, although I'll be nabbing the 16" frame when he's not looking. I've really enjoyed riding it, even if it is an 18" and a bit too big for me. It's made a lot of difference to my riding and technical bits and downhills are a lot more fun. It just seems to have more flickability. I think I'm a convert and will be looking at getting a Ragley Blue Pig X as soon as the cash is available.
 
 ![Ragley Piglet](20120304_1758_ragley_piglet.jpg "Ragley Piglet")
 
@@ -39,7 +42,6 @@ There's a short section of bridleway between Clapham and Ingleton that I'd never
   {{< figure src="20120305_1133_ewes_top_twisleton-2.jpg" caption="Ewes Top" figureClass="grid-w33" >}}
 {{< /gallery >}}
 
-
 By now it was quite warm so after removing a few layers I set off for the first steep climb of the day. Oddies Lane is the back road out of Ingleton up Chapel le Dale and is fairly steep. Luckily it's tarmac and leads to the first off-road climb of the ride up Twisleton Scar End. It's not too steep to start with and the grassy, compacted soil could be ridden out of the saddle if it wasn't for those pesky High Rollers. The limestone base soon starts to poke through and then it gets steep, too steep for my legs. When it levels off it's an interesting ride with techie bits over limestone pavement. Once up on the plateau, from here to Ribblehead which is up valley is actually downhill by 75 metres. Doesn't feel like it though. It's starts weaving through grass covered limestone lumps, then enters the exposed pavement but unfortunately reverts to a grass path. Slow going today due to the saturated ground. It would be easy to get lost here in mist but today it was perfect and the views of Whernside up ahead and Ingleborough to the right, with their light dustings of snow, were fantastic. 
 
 ![Whernside north shore](20120305_1239_whernside_north_shore-2.jpg "Whernside north shore")
@@ -50,29 +52,38 @@ Eventually I got to the hardpack track at Ellerbeck and made up some time, follo
 
 ![Great Wold, Whernside](20120305_1326_great_wold_whernside.jpg "Great Wold, Whernside")
 
+
+![Whernside descent to Dentdale](20120305_1341_whernside_descent_to_dentdale.jpg "Whernside descent to Dentdale")
+
+
 The level section at the top was as good as I remembered it, cruising along a perfect grass track with great views far into the distance. The descent to Dentdale was not as good as I remembered, again the very wet weather had made parts of it very boggy whereas I remembered a hardpack track. It was certainly interesting though, alternating between rocky, muddy and rutted sections. It wasn't easy and it was the first section where I thought my Blur might be a better choice although to be honest I think I would have been slow on anything. Having to absorb the bumps on the Piglet was definitely more tiring than on my Blur, but as Stuart would say, MTFU.
 
-![Descent to Dentdale](20120305_1341_whernside_descent_to_dentdale.jpg "Descent to Dentdale")
 
-![Coal Road](20120305_1407_cowgill_sign-2.jpg "Coal Road")
+![Dent Station](20120305_1434_dent_station.jpg "Dent Station")
 
-In Dentdale I turned right and headed up valley to Cowgill and the ascent to Dent Station and eventually the Coal Road. God this hill is steep! Even in granny gear it was tough, I'd hate to do it on a road bike! It's the type of road where even cars finish with a burning clutch. My legs where starting to feel it now so taking a few photos of Dent Station was a welcome rest. Turning away from views of the Lakes I started on the Coal Road, one of those tracks that the Dales does best; a high contouring, all weather route with awesome views. Not technical at all but an absolute delight. At the crossroads with Arten Gill I came to the section I'd never ridden before. The path from here up Swinely Cowm is unmarked on my map but is now classified as a restricted byway, thanks to the Pennine Bridleway. It's an easyish grassy climb although it starts a bit soft. The descent down the other side to Newby Head Moss is fantastic. It should be boring though; it's wide, smooth hardpack with no technical sections and only a few rocks and bumps to launch off. But it's fast and the Piglet was so confidence inspiring that the bends can be taken flat out, no brakes required at all until the gate finally appears. One of the most enjoyable descents I've done in a while, although it really shouldn't be.
+
+
+![](20120305_1407_cowgill_sign-2.jpg "")
+
+
+![Coal Road](20120305_1508_coal_road.jpg "Coal Road")
+
+
+In Dentdale I turned right and headed up valley to Cowgill and the ascent to Dent Station and eventually the Coal Road. God this hill is steep! Even in granny gear it was tough, I'd hate to do it on a road bike! It's the type of road where even cars finish with a burning clutch. My legs were starting to feel it now so taking a few photos of Dent Station was a welcome rest. Turning away from views of the Lakes I started on the Coal Road, one of those tracks that the Dales does best; a high contouring, all weather route with awesome views. Not technical at all but an absolute delight. At the crossroads with Arten Gill I came to the section I'd never ridden before. The path from here up Swinely Cowm is unmarked on my map but is now classified as a restricted byway, thanks to the Pennine Bridleway. It's an easyish grassy climb although it starts a bit soft. The descent down the other side to Newby Head Moss is fantastic. It should be boring though; it's wide, smooth hardpack with no technical sections and only a few rocks and bumps to launch off. But it's fast and the Piglet was so confidence inspiring that the bends can be taken flat out, no brakes required at all until the gate finally appears. One of the most enjoyable descents I've done in a while, although it really shouldn't be.
 
 The lightly snow capped Ingleborough and Pen-y-Ghent where now back in view, and although the van was still 20km away it felt closer. Unfortunately my legs didn't agree. The climb up to Cam High Road is a footpath on my map but has also been improved thanks to the Pennine Bridleway. It starts as a smooth hardpack track and turns into a grassy path near the top. What should have been a toughish but doable climb became a battle between my legs telling me to turn round and take the road back and my head telling me that Stuart would take the mickey far too much. So I carried on, pushing the steeper sections and looking at the views a lot. There was a lot of view to look at! I think there would have been a lot more pushing if I'd had to get the Blur up the hill.
 
 ![My saviour!](20120305_1628_pearsons_pie.jpg "My saviour!")
 
-The Cam High Road was the highest point on my route and it was also getting late. The sun was a lot lower, the wind had picked up and it was getting cold. My legs were tired so I had a rest and brought out my secret weapon. The pie. Good job I'd bought it as I wouldn't have had enough food otherwise. It was all downhill from here, except for the last 100 metres of climbing which I was conveniently ignoring. Once off the summit ridge the Cam High Road is very fast hardpack with no real technical difficulties. People have come a cropper on it though. You end up going so fast that it's easy to miss judge the humps and rocks. By Ling Gill the track levels and it was here that I wish I was on my Blur. It was just rough enough to need to stand up but I was tired and wanted to sit down. At Birkwith I met the dead end road and followed it towards Horton in Ribblesdale, turned off onto the new part of the Pennine Bridleway that crosses the Ribble, crossed the Horton to Ribblehead road and started to climb up to Sulber Gate on the flanks of Ingleborough. It's slow going here, not because it's steep but because it's all grass. Plus my legs were now really unhappy. If there had been one more real hill I would have ended up walking back in the dark. As it was I reached the top of final descent at sunset, glad that it definitely was all downhill now.
+The Cam High Road was the highest point on my route and it was also getting late. The sun was a lot lower, the wind had picked up and it was getting cold. My legs were tired so I had a rest and brought out my secret weapon. The pie. Good job I'd bought it as I wouldn't have had enough food otherwise. It was all downhill from here, except for the last 100 metres of climbing which I was conveniently ignoring. Once off the summit ridge the Cam High Road is very fast hardpack with no real technical difficulties. People have come a cropper on it though. You end up going so fast that it's easy to miss judge the humps and rocks. By Ling Gill the track levels and it was here that I wish I was on my Blur. It was just rough enough to need to stand up but I was tired and wanted to sit down. At Birkwith I met the dead end road and followed it towards Horton in Ribblesdale, turned off onto the new part of the Pennine Bridleway that crosses the Ribble, crossed the Horton to Ribblehead road and started to climb up to Sulber Gate on the flanks of Ingleborough. It's slow-going here, not because it's steep but because it's all grass. Plus my legs were now really unhappy. If there had been one more real hill I would have ended up walking back in the dark. As it was I reached the top of final descent at sunset, glad that it definitely was all downhill now.
+
+
+![Newby Head to Cam High Road](20120305_1606_newby_head_to_cam_high_road.jpg "Newby Head to Cam High Road")
+
 
 This descent, from the top of Crummack Dale, down Long Lane to Clapham, is one of my favourites. It starts off on a fast, wide grass track with plenty of grip, with enough exposed limestone rocks to keep you on your toes. If you hit one of these at speed, at best you'll destroy a rim, at worst yourself. After the gate it starts as a steep rocky walled lane with a few football sized boulders to maintain attention, levels out for a while and then starts to drop again. This can be ridden at full speed but the track does drop away suddenly every so often and the landing is hard. It then drops steeply and you really pick up speed. Get your position right on the bike and you'll not need to slow down for the limestone cobbles in the middle and after losing your stomach at the bottom, you'll fly most of the way up the short climb that follows. All this is best done without your sunglasses on when it's getting dark! All that remains are the two tunnels, the first of which is very dark, and I was back at my van. Knackered. 
 
-This a great day out. Not a lot of technical riding but it crosses some great terrain, has fantastic views of all three peaks, parts of the Howgills and the Lakes and completely encircles Ingleborough. It crosses enough roads to be able to start it at various locations and could be started at Dent Station, assuming you can book your bike on the train. A completely wasted trip on a wet, cloudy day. It took me eight hours but I stopped for a lot of photos. Probably closer to six if I didn't fafff around.
+This a great day out. Not a lot of technical riding but it crosses some great terrain, has fantastic views of all three peaks, parts of the Howgills and the Lakes and completely encircles Ingleborough. It crosses enough roads to be able to start it at various locations and could be started at Dent Station, assuming you can book your bike on the train but is a completely wasted trip on a wet, cloudy day. It took me eight hours but I stopped for a lot of photos. Probably closer to six if I didn't faff around.
 
-{{< gallery >}}
-  {{< figure src="120305_1053_piglet_ingleborough.jpg" caption="" figureClass="grid-w33" >}}
-  {{< figure src="20120305_1341_whernside_descent_to_dentdale.jpg" caption="Whernside descent to Dentdale" figureClass="grid-w33" >}}
-  {{< figure src="20120305_1434_dent_station.jpg" caption="Dent station" figureClass="grid-w33" >}}
-   {{< figure src="20120305_1508_coal_road.jpg" caption="Coal road" figureClass="grid-w33" >}}
-    {{< figure src="20120305_1606_newby_head_to_cam_high_road.jpg" caption="Newby Head to Cam High Road" figureClass="grid-w33" >}}
-     {{< figure src="fossil.jpg" caption="" figureClass="grid-w33" >}}
-{{< /gallery >}}
+
+![](fossil.jpg "")
