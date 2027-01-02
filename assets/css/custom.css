@@ -58,6 +58,26 @@
     transition-duration: 600ms !important;
 }
 
+/* Make the carousel arrows easier to see */
+div[data-twe-carousel-init] button[data-twe-slide] {
+    opacity: 0.9;
+}
+
+div[data-twe-carousel-init] button[data-twe-slide] > span:first-child {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+div[data-twe-carousel-init] button[data-twe-slide] > span:first-child svg {
+    width: 1.75rem;
+    height: 1.75rem;
+}
+
 /* --- Full-Width Prose Container --- */
 .prose .max-w-prose,
 article .max-w-prose {
